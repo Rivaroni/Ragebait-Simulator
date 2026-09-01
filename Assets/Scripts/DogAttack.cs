@@ -20,20 +20,17 @@ public class DogAttack : MonoBehaviour
     // The player's reaction window, counted from the lunge frame (see
     // StartAttackWindow). Keep it short for a snappy, mobile-friendly feel.
     public float attackWindow = 0.6f;
-    // Safety net: if the lunge Animation Event never fires (e.g. not wired up
-    // yet), open the window anyway after this long so the loop never stalls.
-    public float lungeSafetyTimeout = 1f;
 
     [Header("Juice (PrimeTween)")]
     // Lunge: a forward pop as the dog commits to the attack.
     public Vector3 lungeStrength = new Vector3(0.25f, 0.25f, 0f);
     public float lungeDuration = 0.25f;
-    // Recoil: micro punch when the player blocks the lunge.
+    // Recoil: micro punch on the dog when the player blocks the lunge.
     public Vector3 blockPunchStrength = new Vector3(0.12f, 0.12f, 0f);
     public float blockPunchDuration = 0.2f;
-    // Success wiggle: happy little rotation shake when the dog gets the treat.
-    public float successWiggle = 18f;   // degrees
-    public float successDuration = 0.4f;
+
+    // Raised when an attack resolves unblocked — the dog got the treat.
+    public event System.Action OnTreatStolen;
 
     bool blockedThisAttack = false; // true if the player blocked the current lunge
     bool attackActive = false;      // an attack sequence is underway (lunge → resolve)
@@ -77,9 +74,6 @@ public class DogAttack : MonoBehaviour
         blockedThisAttack = false;
 
         animator.SetBool("isAttacking", true);
-
-        // Safety net in case the lunge Animation Event isn't wired up.
-        StartCoroutine(LungeSafety());
     }
 
     // === Call this from an Animation Event on the exact lunge frame. ===
@@ -104,15 +98,6 @@ public class DogAttack : MonoBehaviour
         Resolve();
     }
 
-    // If the lunge frame event never fires, open the window anyway so the game
-    // stays playable and the attack loop never stalls.
-    IEnumerator LungeSafety()
-    {
-        yield return new WaitForSeconds(lungeSafetyTimeout);
-        if (attackActive && !windowActive)
-            StartAttackWindow();
-    }
-
     // Close the window and report the outcome.
     void Resolve()
     {
@@ -126,8 +111,7 @@ public class DogAttack : MonoBehaviour
         if (!blockedThisAttack)
         {
             Debug.Log("MISS — dog got the treat!");
-            // Juice: happy wiggle when the dog scores the treat.
-            PlayJuice(Tween.ShakeLocalRotation(transform, new Vector3(0f, 0f, successWiggle), successDuration));
+            OnTreatStolen?.Invoke();
         }
 
         attackActive = false;
