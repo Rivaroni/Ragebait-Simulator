@@ -1,10 +1,13 @@
 using System.Collections;
 using UnityEngine;
-using PrimeTween;
 
 // Attach this to your dog GameObject (the one with the Animator).
 // Drives the "isAttacking" / "isSuccessful" parameters so the dog lunges
 // at random intervals and the player has to block in time.
+//
+// Owns timing and state only — the visual feel comes from the shared
+// ScaleJuice component, same one the hand uses.
+[RequireComponent(typeof(ScaleJuice))]
 public class DogAttack : MonoBehaviour
 {
     [Header("References")]
@@ -21,7 +24,9 @@ public class DogAttack : MonoBehaviour
     // StartAttackWindow). Keep it short for a snappy, mobile-friendly feel.
     public float attackWindow = 0.6f;
 
-    [Header("Juice (PrimeTween)")]
+    [Header("Juice")]
+    [Tooltip("Defaults to the ScaleJuice on this GameObject.")]
+    public ScaleJuice juice;
     // Lunge: a forward pop as the dog commits to the attack.
     public Vector3 lungeStrength = new Vector3(0.25f, 0.25f, 0f);
     public float lungeDuration = 0.25f;
@@ -35,22 +40,16 @@ public class DogAttack : MonoBehaviour
     bool blockedThisAttack = false; // true if the player blocked the current lunge
     bool attackActive = false;      // an attack sequence is underway (lunge → resolve)
     bool windowActive = false;      // the block window is open (lunge frame → resolve)
-    Tween juiceTween;               // active punch/shake (so we can interrupt cleanly)
+
+    void Awake()
+    {
+        if (animator == null) animator = GetComponent<Animator>();
+        if (juice == null) juice = GetComponent<ScaleJuice>();
+    }
 
     void Start()
     {
-        if (animator == null)
-            animator = GetComponent<Animator>();
-
         StartCoroutine(AttackLoop());
-    }
-
-    // Complete any in-flight juice (snaps transform back to rest) before the next,
-    // so overlapping punches never drift the dog's scale/rotation.
-    void PlayJuice(Tween next)
-    {
-        if (juiceTween.isAlive) juiceTween.Complete();
-        juiceTween = next;
     }
 
     // Main loop: wait a random beat, throw a lunge, wait for it to resolve, repeat.
@@ -86,7 +85,7 @@ public class DogAttack : MonoBehaviour
         windowActive = true;
 
         // Juice: pop forward as the lunge commits, right on the lunge frame.
-        PlayJuice(Tween.PunchScale(transform, lungeStrength, lungeDuration));
+        if (juice != null) juice.Punch(lungeStrength, lungeDuration);
 
         StartCoroutine(WindowTimer());
     }
@@ -126,7 +125,7 @@ public class DogAttack : MonoBehaviour
         {
             blockedThisAttack = true;
             // Juice: micro recoil punch on contact when the block lands.
-            PlayJuice(Tween.PunchScale(transform, blockPunchStrength, blockPunchDuration));
+            if (juice != null) juice.Punch(blockPunchStrength, blockPunchDuration);
             return true;
         }
 

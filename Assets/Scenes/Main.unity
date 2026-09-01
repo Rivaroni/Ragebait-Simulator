@@ -130,6 +130,9 @@ GameObject:
   - component: {fileID: 321198202}
   - component: {fileID: 321198201}
   - component: {fileID: 321198203}
+  - component: {fileID: 321198205}
+  - component: {fileID: 321198204}
+  - component: {fileID: 321198206}
   m_Layer: 0
   m_Name: Hand
   m_TagString: Untagged
@@ -228,24 +231,74 @@ MonoBehaviour:
   handRenderer: {fileID: 321198201}
   treat: {fileID: 1562561091}
   dog: {fileID: 1658313187}
+  flasher: {fileID: 321198205}
+  juice: {fileID: 0}
+  popups: {fileID: 321198204}
   reopenDelay: 0.45
+  blockOutcome:
+    text: Nice!
+    color: {r: 0.96862745, g: 0.94509804, b: 0.8901961, a: 1}
+    flash: 1
+  missOutcome:
+    text: Too early!
+    color: {r: 1, g: 0.85490197, b: 0.4745098, a: 1}
+    flash: 0
+  lostOutcome:
+    text: You lost!
+    color: {r: 1, g: 0.32156864, b: 0.32156864, a: 1}
+    flash: 0
   closeSquash: {x: 1.15, y: 0.8, z: 1}
   closeDuration: 0.08
-  openDuration: 0.32
+  blockScaleUp: {x: 1.4, y: 0.75, z: 1}
+  blockScaleDuration: 0.15
+--- !u!114 &321198204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321198200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bccc0908126f491780e53818bc81678, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PopupSpawner
   popupPrefab: {fileID: 713433693}
+  spawnPoint: {fileID: 321198202}
   popupParent: {fileID: 1153466300}
   popupOffset: {x: 1.25, y: 1.85, z: 0}
-  blockText: Nice!
-  missText: Too early!
-  blockColor: {r: 0.96862745, g: 0.94509804, b: 0.8901961, a: 1}
-  missColor: {r: 1, g: 0.85490197, b: 0.4745098, a: 1}
-  lostText: You lost!
-  lostColor: {r: 1, g: 0.32156864, b: 0.32156864, a: 1}
+--- !u!114 &321198205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321198200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df0e76260762b429f8b25f3053df53a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFlasher
+  targetRenderer: {fileID: 321198201}
   flashShader: {fileID: 4800000, guid: bc07515932fff4048aa745c6a88710bd, type: 3}
   flashColor: {r: 1, g: 1, b: 1, a: 1}
   flashDuration: 0.2
-  blockScaleUp: {x: 1.4, y: 0.75, z: 1}
-  blockScaleDuration: 0.15
+  ease: 6
+--- !u!114 &321198206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321198200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d5c3336b1694d6fb76f30580bae45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleJuice
+  target: {fileID: 0}
+  returnDuration: 0.32
+  returnEase: 27
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -494,7 +547,7 @@ GameObject:
   - component: {fileID: 972244166}
   - component: {fileID: 972244165}
   m_Layer: 0
-  m_Name: BG
+  m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -674,6 +727,10 @@ PrefabInstance:
       propertyPath: m_fontSizeBase
       value: 24
       objectReference: {fileID: 0}
+    - target: {fileID: 8187267401470010503, guid: 1fa8c41e4d503498f90cade49cfdf152, type: 3}
+      propertyPath: jumpDuration
+      value: 0.35
+      objectReference: {fileID: 0}
     - target: {fileID: 8332829039977975508, guid: 1fa8c41e4d503498f90cade49cfdf152, type: 3}
       propertyPath: m_Name
       value: PopupText
@@ -700,7 +757,7 @@ GameObject:
   - component: {fileID: 1153466298}
   - component: {fileID: 1153466297}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: WorldSpaceCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -892,6 +949,7 @@ GameObject:
   - component: {fileID: 1658313184}
   - component: {fileID: 1658313186}
   - component: {fileID: 1658313187}
+  - component: {fileID: 1658313188}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -1011,10 +1069,26 @@ MonoBehaviour:
   minDelay: 1.2
   maxDelay: 3
   attackWindow: 0.15
+  juice: {fileID: 0}
   lungeStrength: {x: 0.25, y: 0.25, z: 0}
   lungeDuration: 0.25
   blockPunchStrength: {x: 0.12, y: 0.12, z: 0}
   blockPunchDuration: 0.2
+--- !u!114 &1658313188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658313183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d5c3336b1694d6fb76f30580bae45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleJuice
+  target: {fileID: 0}
+  returnDuration: 0.32
+  returnEase: 27
 --- !u!1 &1996136203
 GameObject:
   m_ObjectHideFlags: 0
