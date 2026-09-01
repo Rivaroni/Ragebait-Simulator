@@ -8,10 +8,11 @@ using PrimeTween;
 // Usage:
 //     juice.ScaleTo(new Vector3(1.15f, 0.8f, 1f), 0.08f);   // squash and hold
 //     juice.PopAndReturn(new Vector3(1.25f, 1.25f, 1f), 0.12f); // out and back
+//     juice.Hop(new Vector3(1.3f, 1.3f, 1f), 0.1f, 0.22f);   // fake a jump
 //     juice.ReturnToRest();                                  // springy settle
 //
-// Only one tween runs at a time — a new call interrupts the old one, so rapid
-// input can never stack tweens and drift the object's scale.
+// Only one animation runs at a time — a new call interrupts the old one, so
+// rapid input can never stack tweens and drift the object's scale.
 [DisallowMultipleComponent]
 public class ScaleJuice : MonoBehaviour
 {
@@ -23,8 +24,9 @@ public class ScaleJuice : MonoBehaviour
     public float returnDuration = 0.32f;
     public Ease returnEase = Ease.OutBack;
 
-    Vector3 baseScale;  // the authored resting scale
-    Tween scaleTween;   // the single active scale tween
+    Vector3 baseScale;    // the authored resting scale
+    Tween scaleTween;     // the single active scale tween
+    Sequence scaleSeq;    // ...or the single active multi-step scale sequence
 
     // The resting scale everything is measured against.
     public Vector3 BaseScale => baseScale;
@@ -37,7 +39,7 @@ public class ScaleJuice : MonoBehaviour
 
     void OnDestroy()
     {
-        if (scaleTween.isAlive) scaleTween.Stop();
+        StopCurrent();
     }
 
     // Overwrite the remembered resting scale (e.g. after a permanent size change).
@@ -61,30 +63,70 @@ public class ScaleJuice : MonoBehaviour
     // never drift the object's scale.
     public Tween Punch(Vector3 strength, float duration)
     {
-        // Finish the previous tween BEFORE creating the punch — PunchScale
+        // Finish the previous animation BEFORE creating the punch — PunchScale
         // captures the current scale on creation, so punching mid-tween would
         // otherwise anchor to a half-finished scale and drift.
         if (scaleTween.isAlive) scaleTween.Complete();
+        if (scaleSeq.isAlive) scaleSeq.Complete();
         return Play(Tween.PunchScale(target, strength, duration));
+    }
+
+    // A hop faked entirely in scale — for top-down views, where lifting the
+    // object up the Y axis would just slide it across the ground instead of
+    // reading as a jump. Swelling means "closer to the camera", so a quick
+    // scale up and a bouncy landing sells the hop from directly above.
+    //
+    // The landing uses OutBack, which undershoots past the resting scale before
+    // settling — that dip is the squash of hitting the floor.
+    public Sequence Hop(Vector3 peakMultiplier, float riseDuration, float landDuration,
+                        Ease riseEase = Ease.OutQuad, Ease landEase = Ease.OutBack)
+    {
+        Vector3 peak = Vector3.Scale(baseScale, peakMultiplier);
+
+        return Play(Sequence.Create(Tween.Scale(target, peak, riseDuration, riseEase))
+            .Chain(Tween.Scale(target, baseScale, landDuration, landEase)));
     }
 
     // Springy settle back to the resting scale.
     public Tween ReturnToRest()
     {
-        return Play(Tween.Scale(target, baseScale, returnDuration, returnEase));
+        return ReturnToRest(returnDuration, returnEase);
+    }
+
+    // Settle back to the resting scale with a one-off duration / ease.
+    public Tween ReturnToRest(float duration, Ease ease)
+    {
+        return Play(Tween.Scale(target, baseScale, duration, ease));
     }
 
     // Snap to rest with no tween.
-    public void SnapToRest()
+    public void SnapToRest() => SnapTo(Vector3.one);
+
+    // Snap instantly to a multiple of the resting scale (no tween).
+    public void SnapTo(Vector3 multiplier)
     {
-        if (scaleTween.isAlive) scaleTween.Stop();
-        target.localScale = baseScale;
+        StopCurrent();
+        target.localScale = Vector3.Scale(baseScale, multiplier);
     }
 
     Tween Play(Tween next)
     {
-        if (scaleTween.isAlive) scaleTween.Stop();
+        StopCurrent();
         scaleTween = next;
         return scaleTween;
+    }
+
+    Sequence Play(Sequence next)
+    {
+        StopCurrent();
+        scaleSeq = next;
+        return scaleSeq;
+    }
+
+    // Only one thing may drive the scale at a time, tween or sequence.
+    void StopCurrent()
+    {
+        if (scaleTween.isAlive) scaleTween.Stop();
+        if (scaleSeq.isAlive) scaleSeq.Stop();
     }
 }

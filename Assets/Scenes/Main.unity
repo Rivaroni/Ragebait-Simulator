@@ -230,11 +230,15 @@ MonoBehaviour:
   closedHand: {fileID: 21300000, guid: eceb8a27b4a4e488d81bf01c22dfb95a, type: 3}
   handRenderer: {fileID: 321198201}
   treat: {fileID: 1562561091}
+  treatPop: {fileID: 0}
   dog: {fileID: 1658313187}
   flasher: {fileID: 321198205}
   juice: {fileID: 0}
   popups: {fileID: 321198204}
   reopenDelay: 0.45
+  stealTarget: {fileID: 0}
+  treatRespawnDelay: 0.8
+  lockInputWhileStolen: 1
   blockOutcome:
     text: Nice!
     color: {r: 0.96862745, g: 0.94509804, b: 0.8901961, a: 1}
@@ -267,6 +271,8 @@ MonoBehaviour:
   spawnPoint: {fileID: 321198202}
   popupParent: {fileID: 1153466300}
   popupOffset: {x: 1.25, y: 1.85, z: 0}
+  usePooling: 1
+  prewarmCount: 8
 --- !u!114 &321198205
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -856,6 +862,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1562561093}
   - component: {fileID: 1562561092}
+  - component: {fileID: 1562561095}
+  - component: {fileID: 1562561094}
   m_Layer: 0
   m_Name: Treat
   m_TagString: Untagged
@@ -937,6 +945,44 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 28.281}
+--- !u!114 &1562561094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1562561091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4ad8da9b8b1846b9a83e3c2abcc286c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PopVisibility
+  juice: {fileID: 0}
+  hideDuration: 0.03
+  hideEase: 26
+  deactivateWhenHidden: 1
+  showDuration: 0.05
+  showEase: 27
+  showDelay: 0
+  yankDuration: 0.2
+  yankTravel: 0.7
+  yankSpin: 200
+  yankMoveEase: 5
+--- !u!114 &1562561095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1562561091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d5c3336b1694d6fb76f30580bae45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleJuice
+  target: {fileID: 0}
+  returnDuration: 0.32
+  returnEase: 27
 --- !u!1 &1658313183
 GameObject:
   m_ObjectHideFlags: 0
@@ -950,6 +996,8 @@ GameObject:
   - component: {fileID: 1658313186}
   - component: {fileID: 1658313187}
   - component: {fileID: 1658313188}
+  - component: {fileID: 1658313189}
+  - component: {fileID: 1658313190}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -1068,12 +1116,25 @@ MonoBehaviour:
   animator: {fileID: 1658313186}
   minDelay: 1.2
   maxDelay: 3
-  attackWindow: 0.15
+  attackWindow: 0.13
+  audioSource: {fileID: 0}
+  minPitch: 0.95
+  maxPitch: 1.05
+  barkSfx: AWURRR-badquality
+  barkClip: {fileID: 0}
+  barkVolume: 1
+  barkOnBlock: 1
+  eatSfx: eating-treat
+  eatClip: {fileID: 0}
+  eatVolume: 1
+  eatOnSteal: 1
   juice: {fileID: 0}
   lungeStrength: {x: 0.25, y: 0.25, z: 0}
   lungeDuration: 0.25
-  blockPunchStrength: {x: 0.12, y: 0.12, z: 0}
-  blockPunchDuration: 0.2
+  hopScale: {x: 1.22, y: 1.22, z: 1}
+  hopRiseDuration: 0.09
+  hopLandDuration: 0.24
+  hopOnBark: 1
 --- !u!114 &1658313188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1089,6 +1150,172 @@ MonoBehaviour:
   target: {fileID: 0}
   returnDuration: 0.32
   returnEase: 27
+--- !u!82 &1658313189
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658313183}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -3165942800488051908, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: a3b6b2726bb154322b21ca2c56360dfb, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1658313190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658313183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f06637ea900548b29d386b962c3493b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HopJuice
+  target: {fileID: 0}
+  hopHeight: 0.35
+  hopDuration: 0.12
+  hopEase: 6
+  tiltAngle: 12
+  tiltDuration: 0.28
+  homeLocalPosition: {x: 0, y: 0, z: 0}
+--- !u!1 &1900966053
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900966055}
+  - component: {fileID: 1900966054}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1900966054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900966053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1efb6dab0a7462dba36e9cf1c96d6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  sfxSource: {fileID: 0}
+  musicSource: {fileID: 0}
+  sfxClips:
+  - {fileID: 8300000, guid: a3b6b2726bb154322b21ca2c56360dfb, type: 3}
+  - {fileID: 8300000, guid: 05ceb4b62e3bc45d8a42bb7996aff552, type: 3}
+  musicClips: []
+--- !u!4 &1900966055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900966053}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.29, y: -3.75, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1996136203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1180,3 +1407,4 @@ SceneRoots:
   - {fileID: 972244166}
   - {fileID: 1153466300}
   - {fileID: 1996136206}
+  - {fileID: 1900966055}

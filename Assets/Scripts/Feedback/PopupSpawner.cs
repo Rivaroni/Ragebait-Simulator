@@ -22,9 +22,23 @@ public class PopupSpawner : MonoBehaviour
     [Tooltip("Where the text arcs to from the spawn point.")]
     public Vector3 popupOffset = new Vector3(0f, 0.5f, 0f);
 
+    [Header("Pooling")]
+    [Tooltip("Recycle popups instead of Instantiate/Destroy — avoids GC hitches on mobile.")]
+    public bool usePooling = true;
+    [Tooltip("Instances built during Start so the first popups don't cost a frame. " +
+             "Set it a little above the most popups you expect on screen at once.")]
+    public int prewarmCount = 8;
+
     void Awake()
     {
         if (spawnPoint == null) spawnPoint = transform;
+    }
+
+    void Start()
+    {
+        // Pay the Instantiate cost now, while nothing is happening on screen.
+        if (usePooling && popupPrefab != null)
+            Pooling.Prewarm(popupPrefab, prewarmCount);
     }
 
     // Spawn at the configured spawn point using the configured offset.
@@ -51,9 +65,19 @@ public class PopupSpawner : MonoBehaviour
         if (popupPrefab == null) return null;
 
         Transform parent = popupParent != null ? popupParent : transform.parent;
-        PopupText popup = Instantiate(popupPrefab, parent);
-        popup.transform.position = worldPosition;
-        popup.Show(message, offset, color);
+
+        PopupText popup;
+        if (usePooling)
+        {
+            popup = Pooling.Spawn(popupPrefab, worldPosition, parent);
+        }
+        else
+        {
+            popup = Instantiate(popupPrefab, parent);
+            popup.transform.position = worldPosition;
+        }
+
+        if (popup != null) popup.Show(message, offset, color);
         return popup;
     }
 }
