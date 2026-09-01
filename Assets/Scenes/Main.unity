@@ -186,12 +186,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 0097c6a9f1a1d4f2cab07a1707ca78cb, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dffe60fd2d9de43328f79cd710096192, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 12, y: 12}
+  m_Size: {x: 10, y: 10}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -205,8 +205,8 @@ Transform:
   m_GameObject: {fileID: 321198200}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.14806928, w: 0.988977}
-  m_LocalPosition: {x: 0.09, y: -2.42, z: 0}
-  m_LocalScale: {x: 0.5008085, y: 0.5008085, z: 0.5008085}
+  m_LocalPosition: {x: 0.29, y: -3.7499998, z: 0}
+  m_LocalScale: {x: 0.5672157, y: 0.5672157, z: 0.5672157}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -223,10 +223,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 588fa4e64a5ef4c0f8c325f89feea605, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HandTap
-  openHand: {fileID: 21300000, guid: 0097c6a9f1a1d4f2cab07a1707ca78cb, type: 3}
-  closedHand: {fileID: 21300000, guid: 8223c9c9a3df143b186111b2c54c92f7, type: 3}
+  openHand: {fileID: 21300000, guid: dffe60fd2d9de43328f79cd710096192, type: 3}
+  closedHand: {fileID: 21300000, guid: eceb8a27b4a4e488d81bf01c22dfb95a, type: 3}
   handRenderer: {fileID: 321198201}
   treat: {fileID: 1562561091}
+  dog: {fileID: 1658313187}
+  reopenDelay: 0.5
+  closeSquash: {x: 1.15, y: 0.8, z: 1}
+  closeDuration: 0.08
+  openDuration: 0.32
+  flashDuration: 0.5
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -623,13 +629,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1562561091}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.25, y: -3.11, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.24429858, w: 0.9697001}
+  m_LocalPosition: {x: -0.01, y: -2.5, z: 0}
   m_LocalScale: {x: 0.36454466, y: 0.36454466, z: 0.36454466}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 28.281}
 --- !u!1 &1658313183
 GameObject:
   m_ObjectHideFlags: 0
@@ -641,6 +647,7 @@ GameObject:
   - component: {fileID: 1658313185}
   - component: {fileID: 1658313184}
   - component: {fileID: 1658313186}
+  - component: {fileID: 1658313187}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -695,7 +702,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: e28e0eb4aad11411ca65f498b90fafad, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -744,6 +751,29 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1658313187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658313183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc28bec8698944acca536c05e2002b32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DogAttack
+  animator: {fileID: 1658313186}
+  minDelay: 1.2
+  maxDelay: 3
+  attackWindow: 0.15
+  lungeSafetyTimeout: 1
+  lungeStrength: {x: 0.25, y: 0.25, z: 0}
+  lungeDuration: 0.25
+  blockPunchStrength: {x: 0.12, y: 0.12, z: 0}
+  blockPunchDuration: 0.2
+  successWiggle: 18
+  successDuration: 0.4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
