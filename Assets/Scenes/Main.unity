@@ -1122,11 +1122,11 @@ MonoBehaviour:
   maxPitch: 1.05
   barkSfx: AWURRR-badquality
   barkClip: {fileID: 0}
-  barkVolume: 1
+  barkVolume: 0.5
   barkOnBlock: 1
   eatSfx: eating-treat
   eatClip: {fileID: 0}
-  eatVolume: 1
+  eatVolume: 0.5
   eatOnSteal: 1
   juice: {fileID: 0}
   lungeStrength: {x: 0.25, y: 0.25, z: 0}
