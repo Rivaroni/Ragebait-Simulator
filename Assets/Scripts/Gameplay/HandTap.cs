@@ -1,7 +1,7 @@
 using UnityEngine;
 
-// The hand: reads a tap, closes the palm, asks DogAttack whether that blocked
-// the lunge, and fires the matching feedback.
+// The hand: reads a tap, closes the palm, asks DogAttack how well that blocked
+// the lunge (Perfect / Weak / nothing at all), and fires the matching feedback.
 //
 // All the *feel* lives in reusable components on the same GameObject:
 //   SpriteFlasher  - the white block flash
@@ -45,6 +45,44 @@ public class HandTap : MonoBehaviour
     [Header("Timing")]
     public float reopenDelay = 0.45f;    // seconds the palm stays closed
 
+    [Header("Whiff Punish (stun)")]
+    // Tapping with no lunge to block doesn't just score nothing — it takes you
+    // out of the fight for a moment. This is the anti-mash rule, and it's the
+    // reason the game can't be beaten by tapping continuously.
+    //
+    // The important detail is that the hand snaps back OPEN almost immediately
+    // and stays open. A closed fist hides the treat, so punishing a whiff by
+    // keeping the fist shut would accidentally protect the player — the exact
+    // opposite of a punish. Instead the hand flails open, the treat sits fully
+    // exposed, and input is dead. If a lunge lands during that, it's a clean
+    // loss and the player can see exactly why.
+    [Tooltip("Seconds before the whiffed hand flails back open. Keep it tiny — " +
+             "just long enough for the clench to read.")]
+    public float whiffReopenDelay = 0.08f;
+
+    // The stun grows with the dog's difficulty, which is what turns a single
+    // mistake from survivable into fatal as the run goes on.
+    //
+    // Early, the gap between attacks is 1.2-2.5s, so a 0.9s stun usually wears
+    // off before the next lunge — but only just. You flinch, you probably get
+    // away with it, and you feel how close that was.
+    // Late, the gaps compress toward minGapFloor while the stun stretches past
+    // 1.4s, so it spans more than one attack and a whiff is effectively a loss.
+    // Same mistake, different sentence, and the player feels the noose tighten
+    // without any new rule to learn.
+    [Tooltip("Stun length on the first attack of a run. Should be shorter than " +
+             "the minimum gap between attacks so early mistakes are survivable.")]
+    public float stunAtEasiest = 0.9f;
+
+    [Tooltip("Stun length once difficulty is maxed. Should exceed the gap " +
+             "between attacks so a late whiff usually costs the treat.")]
+    public float stunAtHardest = 1.5f;
+
+    [Header("Debug (temporary)")]
+    [Tooltip("TESTING ONLY: draws the remaining stun time under the hand so you " +
+             "can feel out the numbers. Editor and development builds only.")]
+    public bool showStunTimer = true;
+
     [Header("Treat Steal")]
     [Tooltip("What the treat gets yanked toward. Defaults to the dog.")]
     public Transform stealTarget;
@@ -54,17 +92,28 @@ public class HandTap : MonoBehaviour
     public bool lockInputWhileStolen = true;
 
     [Header("Outcomes")]
-    public Outcome blockOutcome = new Outcome
+    // Blocked in the last moment of the window — the nerve-holding read.
+    public Outcome perfectOutcome = new Outcome
     {
-        text = "Nice!",
-        color = new Color32(0xF7, 0xF1, 0xE3, 0xFF),
+        text = "PERFECT!",
+        color = new Color32(0xFF, 0xC3, 0x12, 0xFF),  // gold
         flash = true
     };
-    public Outcome missOutcome = new Outcome
+    // Blocked, but flinched early. Saves the treat, scores less.
+    public Outcome weakOutcome = new Outcome
     {
-        text = "Too early!",
-        color = new Color32(0xFF, 0xDA, 0x79, 0xFF),
+        text = "Weak...",
+        color = new Color32(0xB2, 0xBE, 0xC3, 0xFF),  // dull grey-blue
         flash = false
+    };
+    // Tapped with no lunge to block at all — the punished mistake.
+    // PLACEHOLDER: standing in for a hand-shake animation we don't have yet.
+    // Until then the word itself has to carry the feedback, so it's loud and red.
+    public Outcome stunnedOutcome = new Outcome
+    {
+        text = "STUNNED!",
+        color = new Color32(0xFF, 0x52, 0x52, 0xFF),
+        flash = true
     };
     public Outcome lostOutcome = new Outcome
     {
@@ -74,15 +123,33 @@ public class HandTap : MonoBehaviour
     };
 
     [Header("Grab Juice")]
-    // Squash on a normal (whiffed) grab: wider + shorter for a snappy clench.
+    // Squash on a whiffed grab (nothing to block): wider + shorter for a snappy clench.
     public Vector3 closeSquash = new Vector3(1.15f, 0.8f, 1f);
     public float closeDuration = 0.08f;
-    // Confident pop on a successful block, then straight back.
-    public Vector3 blockScaleUp = new Vector3(1.4f, 0.75f, 1f);
-    public float blockScaleDuration = 0.15f;
+    // Confident pop on a Perfect block, then straight back.
+    public Vector3 perfectScaleUp = new Vector3(1.4f, 0.75f, 1f);
+    public float perfectScaleDuration = 0.15f;
+    // Smaller, flatter pop on a Weak block — it landed, it just wasn't clean.
+    public Vector3 weakScaleUp = new Vector3(1.18f, 0.88f, 1f);
+    public float weakScaleDuration = 0.12f;
 
-    bool isClosed = false;     // true while grabbing; blocks new taps
-    bool treatStolen = false;  // true from the dog taking the treat until it respawns
+    bool isClosed = false;         // true while grabbing; blocks new taps
+    bool treatStolen = false;      // true from the dog taking the treat until it respawns
+    bool whiffedThisGrab = false;  // this grab caught nothing, so it protects nothing
+
+    // When the stun wears off, on the same real-time clock everything else here
+    // is judged against — so a hitstop can't extend or cut short the punish.
+    double stunUntil = 0d;
+
+    // Input is dead and the treat is exposed. Public so UI/VFX can read it.
+    public bool IsStunned => TapInput.Now < stunUntil;
+
+    // Seconds left on the current stun, 0 when not stunned.
+    public float StunRemaining => Mathf.Max(0f, (float)(stunUntil - TapInput.Now));
+
+    // How long a whiff costs right now, scaled by how deep into the run we are.
+    public float CurrentStunDuration =>
+        Mathf.Lerp(stunAtEasiest, stunAtHardest, dog != null ? dog.DifficultyT : 0f);
 
     void Awake()
     {
@@ -114,9 +181,17 @@ public class HandTap : MonoBehaviour
     // The dog's veto: true whenever there's nothing on offer to steal. A shut
     // fist hides the treat, so a lunge resolving against one comes up empty
     // rather than declaring a loss the player never actually suffered.
+    //
+    // ...unless the fist shut on NOTHING. A tap with no lunge to block is a
+    // whiff, and a whiff must not protect you — otherwise mashing is a winning
+    // strategy: reopenDelay (0.45s) is as long as the shortest gap between
+    // attacks, so a player tapping continuously would keep the treat hidden
+    // permanently and never lose. The whiffed hand is treated as caught out of
+    // position, exactly like the Late case below it.
     public bool TreatIsProtected()
     {
-        return isClosed || treatStolen;
+        if (treatStolen) return true;
+        return isClosed && !whiffedThisGrab;
     }
 
     void Start()
@@ -128,8 +203,10 @@ public class HandTap : MonoBehaviour
     {
         if (!CanTap()) return;
 
-        if (TapInput.WasTappedThisFrame())
-            Grab();
+        // Take the tap's real timestamp, not this frame's — the dog judges
+        // Perfect against a ~5 frame band, so a frame of slop is a whole grade.
+        if (TapInput.WasTappedThisFrame(out double tapTime))
+            Grab(tapTime);
     }
 
     // The palm only answers taps when it's open AND there's a treat to defend.
@@ -138,30 +215,65 @@ public class HandTap : MonoBehaviour
     bool CanTap()
     {
         if (isClosed) return false;
+        if (IsStunned) return false;   // whiff punish — see CurrentStunDuration
         if (treatStolen && lockInputWhileStolen) return false;
         return true;
     }
 
-    void Grab()
+    void Grab(double tapTime)
     {
         isClosed = true;
 
         SetOpenSprite(false);
         SetTreatVisible(false);
 
-        // Try to block the dog's current lunge and react to the result.
-        bool blocked = dog != null && dog.RegisterBlock();
-        Debug.Log(blocked ? "SUCCESS — blocked the lunge!" : "Miss — nothing to block (tapped too early).");
+        // Try to block the dog's current lunge and react to how well it landed.
+        BlockResult result = dog != null ? dog.RegisterBlock(tapTime) : BlockResult.None;
 
-        React(blocked ? blockOutcome : missOutcome);
+        // A whiff leaves you exposed until the hand reopens — see TreatIsProtected.
+        whiffedThisGrab = result == BlockResult.None;
 
-        if (juice != null)
+        // How long the fist stays shut. A whiff snaps open almost at once so the
+        // treat is exposed for the stun; everything else holds the normal beat.
+        float reopenIn = whiffedThisGrab ? whiffReopenDelay : reopenDelay;
+
+        switch (result)
         {
-            if (blocked) juice.PopAndReturn(blockScaleUp, blockScaleDuration);
-            else juice.ScaleTo(closeSquash, closeDuration);
+            case BlockResult.Perfect:
+                Debug.Log($"PERFECT — blocked at {dog.LastBlockElapsed * 1000f:F0}ms into the window.");
+                React(perfectOutcome);
+                if (juice != null) juice.PopAndReturn(perfectScaleUp, perfectScaleDuration);
+                break;
+
+            case BlockResult.Weak:
+                Debug.Log($"WEAK — blocked at {dog.LastBlockElapsed * 1000f:F0}ms, " +
+                          $"Perfect starts at {dog.PerfectThreshold * 1000f:F0}ms.");
+                React(weakOutcome);
+                if (juice != null) juice.PopAndReturn(weakScaleUp, weakScaleDuration);
+                break;
+
+            case BlockResult.Late:
+                // Deliberately silent. The window has already shut, so the dog
+                // resolves this very frame and fires "You lost!" — popping
+                // "Too early!" alongside it would tell the player the exact
+                // opposite of what they did wrong.
+                Debug.Log($"LATE — window had already closed ({dog.LastBlockElapsed * 1000f:F0}ms in).");
+                if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
+                break;
+
+            default: // BlockResult.None
+                float stun = CurrentStunDuration;
+                stunUntil = TapInput.Now + stun;
+                Debug.Log($"STUNNED — tapped with nothing to block. " +
+                          $"Input dead for {stun * 1000f:F0}ms " +
+                          $"(difficulty {(dog != null ? dog.DifficultyT : 0f):F2}), treat exposed.");
+                React(stunnedOutcome);
+                if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
+                break;
         }
 
-        Invoke(nameof(Reopen), reopenDelay);
+        CancelInvoke(nameof(Reopen));
+        Invoke(nameof(Reopen), reopenIn);
     }
 
     void Reopen()
@@ -174,6 +286,7 @@ public class HandTap : MonoBehaviour
 
         if (juice != null) juice.ReturnToRest();
         isClosed = false;
+        whiffedThisGrab = false;
     }
 
     // Fired by DogAttack when an attack resolves without a block.
@@ -212,6 +325,10 @@ public class HandTap : MonoBehaviour
     {
         treatStolen = false;
 
+        // A fresh treat is a fresh start — don't carry a stun across the loss it
+        // already cost you, or the player eats the punish twice for one mistake.
+        stunUntil = 0d;
+
         // Palm still shut: Reopen() will bring the new treat in — popping one
         // into a closed fist would look wrong.
         if (isClosed) return;
@@ -221,6 +338,48 @@ public class HandTap : MonoBehaviour
 
         SetTreatVisible(true);
     }
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // TEMPORARY: a bare countdown under the hand showing how long input stays
+    // dead, so the stun can be tuned by feel instead of by reading the console.
+    //
+    // Deliberately IMGUI — it needs no prefab, no canvas and no scene wiring, so
+    // it can be deleted in one block once there's a real stun animation to read
+    // the timing off. It's stripped from release builds by the #if.
+    GUIStyle stunTimerStyle;
+
+    void OnGUI()
+    {
+        if (!showStunTimer || !IsStunned) return;
+
+        Camera cam = Camera.main;
+        if (cam == null) return;
+
+        if (stunTimerStyle == null)
+        {
+            stunTimerStyle = new GUIStyle(GUI.skin.label)
+            {
+                alignment = TextAnchor.MiddleCenter,
+                fontSize = 28,
+                fontStyle = FontStyle.Bold
+            };
+        }
+
+        // The popup text arcs upward, so sit the countdown below the hand where
+        // it won't collide with the "STUNNED!" it belongs to.
+        Vector3 screenPos = cam.WorldToScreenPoint(transform.position);
+        if (screenPos.z < 0f) return; // behind the camera
+
+        var rect = new Rect(screenPos.x - 80f, Screen.height - screenPos.y + 30f, 160f, 40f);
+
+        stunTimerStyle.normal.textColor = Color.black;
+        GUI.Label(new Rect(rect.x + 2f, rect.y + 2f, rect.width, rect.height),
+                  $"{StunRemaining:F2}s", stunTimerStyle);   // drop shadow, for readability
+
+        stunTimerStyle.normal.textColor = stunnedOutcome != null ? stunnedOutcome.color : Color.red;
+        GUI.Label(rect, $"{StunRemaining:F2}s", stunTimerStyle);
+    }
+#endif
 
     // The single place feedback is dispatched — text, colour, and flash.
     void React(Outcome outcome)
