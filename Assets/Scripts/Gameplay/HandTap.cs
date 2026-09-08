@@ -90,6 +90,14 @@ public class HandTap : MonoBehaviour
              "step with the same field on DogAttack.")]
     public float maxFrameGap = 0.5f;
 
+    [Tooltip("Throw away taps that landed on a UI element, so pressing Pause " +
+             "doesn't also close the hand.\n\n" +
+             "This raycasts the Canvas, which means ANY graphic with Raycast " +
+             "Target ticked eats the tap — including score text and decoration. " +
+             "Turn Raycast Target off on everything that isn't a button, or " +
+             "you'll get invisible dead zones over your HUD.")]
+    public bool ignoreTapsOverUI = true;
+
     [Header("Debug (temporary)")]
     [Tooltip("TESTING ONLY: draws the remaining stun time under the hand so you " +
              "can feel out the numbers. Editor and development builds only.")]
@@ -183,6 +191,38 @@ public class HandTap : MonoBehaviour
     public float CurrentStunDuration =>
         Mathf.Lerp(stunAtEasiest, stunAtHardest, dog != null ? dog.DifficultyT : 0f);
 
+    // Set by GameManager to kill input without freezing time — during the
+    // game-over beat and while the game-over panel is up.
+    //
+    // This exists because a pause (timeScale 0) is the WRONG tool there: the
+    // steal animation, the "You lost!" popup and the treat yank all still need
+    // to play out, and freezing time would leave them stuck mid-flight. The
+    // deliberate difference from a pause is that deadlines keep running here, so
+    // the hand still reopens and the treat still respawns behind the panel —
+    // which is exactly the tidy state a retry wants to start from.
+    public bool InputLocked { get; set; }
+
+    // Taps are ignored up to and including this frame. See SwallowTaps.
+    int tapsDeadUntilFrame = -1;
+
+    // Ignore taps for the next `frames` frames.
+    //
+    // This closes a specific and very annoying class of bug: the press that
+    // dismisses a menu is ALSO a tap on the game. Hit Retry or Resume and, on
+    // the frame the run comes back, HandTap sees a press with no lunge in
+    // flight, calls it a whiff, and stuns the player for using the UI.
+    //
+    // Consuming the tap inline isn't enough. Unity's EventSystem dispatches
+    // button clicks from its own Update, and there's no guaranteed ordering
+    // between that and this component — so the click can land on the frame
+    // AFTER the one where the press was raised. Covering a small span of frames
+    // is immune to that ordering; at 60fps two frames is 33ms, far below the
+    // point where a player could notice an input was dropped.
+    public void SwallowTaps(int frames = 2)
+    {
+        tapsDeadUntilFrame = Time.frameCount + Mathf.Max(0, frames);
+    }
+
     void Awake()
     {
         if (flasher == null) flasher = GetComponent<SpriteFlasher>();
@@ -254,7 +294,14 @@ public class HandTap : MonoBehaviour
         {
             // Skip the first paused frame — its span is time the player actually
             // played, and crediting it would gift a slice of stun back per pause.
-            if (wasPaused)
+            //
+            // ...unless it's enormous, in which case it's a suspend rather than a
+            // frame: GameManager pauses on OnApplicationPause, and Unity may not
+            // run Update again before the app backgrounds, so the whole away
+            // span can land as the first paused frame. Skipped, the stun and both
+            // deadlines would be long expired on resume. Matches the same guard
+            // in DogAttack so the two clocks can't disagree about what a pause was.
+            if (wasPaused || sinceLast > maxFrameGap)
             {
                 if (!double.IsPositiveInfinity(reopenAt)) reopenAt += sinceLast;
                 if (!double.IsPositiveInfinity(respawnAt)) respawnAt += sinceLast;
@@ -305,8 +352,19 @@ public class HandTap : MonoBehaviour
 
         // Take the tap's real timestamp, not this frame's — the dog judges
         // Perfect against a ~5 frame band, so a frame of slop is a whole grade.
-        if (TapInput.WasTappedThisFrame(out double tapTime))
-            Grab(tapTime);
+        if (!TapInput.WasTappedThisFrame(out double tapTime, out Vector2 tapPos)) return;
+
+        // A tap that landed on a button was aimed at the button. Without this,
+        // pressing Pause also clenches the hand — the player gets a menu AND a
+        // wasted grab, and if no lunge was in flight, a stun waiting for them
+        // when they come back.
+        //
+        // Checked here rather than in CanTap() because it needs the position,
+        // and because the tap must still be CONSUMED: WasTappedThisFrame has
+        // already run, so returning now discards it, which is the intent.
+        if (ignoreTapsOverUI && TapInput.IsOverUI(tapPos)) return;
+
+        Grab(tapTime);
     }
 
     // The palm only answers taps when it's open AND there's a treat to defend.
@@ -314,6 +372,8 @@ public class HandTap : MonoBehaviour
     // clench on nothing and stack a "Too early!" on top of the "You lost!".
     bool CanTap()
     {
+        if (InputLocked) return false;                       // run's over / not started
+        if (Time.frameCount <= tapsDeadUntilFrame) return false; // just came back from a menu
         if (isClosed) return false;
         if (IsStunned) return false;   // whiff punish — see CurrentStunDuration
         if (treatStolen && lockInputWhileStolen) return false;
@@ -439,6 +499,44 @@ public class HandTap : MonoBehaviour
         if (treatPop != null ? treatPop.IsShown : treat.activeSelf) return;
 
         SetTreatVisible(true);
+    }
+
+    // Put the hand back to a clean resting state: open palm, treat in it, no
+    // stun, nothing scheduled. Called by GameManager on retry.
+    //
+    // The stun is the field that matters most here. Lose a run while stunned and
+    // without this the new run opens with input already dead — the player taps,
+    // nothing happens, and it reads as a dropped input rather than a punish they
+    // earned in a run that's already over.
+    public void ResetForNewRun()
+    {
+        stunUntil = 0d;
+
+        reopenAt = double.PositiveInfinity;
+        respawnAt = double.PositiveInfinity;
+
+        isClosed = false;
+        treatStolen = false;
+        whiffedThisGrab = false;
+
+        // Snap, don't tween. A retry is a cut, not a transition — easing the
+        // hand back over 0.3s would leave the first attack of the new run
+        // resolving against a hand that hasn't finished arriving.
+        SetOpenSprite(true);
+        SetTreatVisible(true);
+        if (juice != null) juice.SnapToRest();
+
+        // The Retry press is itself a tap — see SwallowTaps for why this can't
+        // just consume the current frame's input and be done.
+        SwallowTaps();
+
+        // Same re-stamp as DogAttack: the game-over screen may have been up for
+        // a while, and that span would otherwise arrive as one huge `sinceLast`
+        // and trip the maxFrameGap recovery on the first frame of the new run.
+        lastTick = TapInput.Now;
+        wasPaused = false;
+
+        InputLocked = false;
     }
 
 #if UNITY_EDITOR || DEVELOPMENT_BUILD

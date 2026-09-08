@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
 // One place that answers "did the player tap this frame?" across mouse (editor
@@ -25,6 +27,29 @@ public static class TapInput
     public static bool WasTappedThisFrame()
     {
         return WasTappedThisFrame(out _);
+    }
+
+    // A press started this frame, plus WHEN it actually happened and WHERE.
+    public static bool WasTappedThisFrame(out double tapTime, out Vector2 position)
+    {
+        // Read the position from the device that actually fired, before anything
+        // else changes. PointerPosition() would work here, but it re-decides
+        // which device won and could disagree on a frame where both are live.
+        if (Touchscreen.current != null && Touchscreen.current.primaryTouch.press.wasPressedThisFrame)
+        {
+            position = Touchscreen.current.primaryTouch.position.ReadValue();
+            return WasTappedThisFrame(out tapTime);
+        }
+
+        if (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)
+        {
+            position = Mouse.current.position.ReadValue();
+            return WasTappedThisFrame(out tapTime);
+        }
+
+        position = Vector2.zero;
+        tapTime = 0d;
+        return false;
     }
 
     // A press started this frame, plus WHEN it actually happened.
@@ -88,6 +113,51 @@ public static class TapInput
             return true;
 
         return false;
+    }
+
+    // ---- UI filtering -------------------------------------------------------
+
+    // Reused across every call so a tap doesn't allocate. RaycastAll fills the
+    // list, so it only ever holds one frame's worth of hits.
+    static readonly List<RaycastResult> uiHits = new List<RaycastResult>(8);
+    static PointerEventData uiPointer;
+    static EventSystem uiPointerOwner;
+
+    // Is this screen position sitting on top of an interactive UI element?
+    //
+    // This is what stops the Pause button from ALSO being a hand tap. Tapping a
+    // button used to close the palm behind the menu, because HandTap reads the
+    // Touchscreen device directly and the device has no idea a Canvas exists.
+    //
+    // Deliberately NOT EventSystem.IsPointerOverGameObject(). That reports what
+    // the EventSystem found on its LAST update, which on the press frame is
+    // usually the state from before the finger landed — the exact frame we need
+    // an answer for is the one frame it gets wrong. Raycasting the position
+    // ourselves asks the question now.
+    //
+    // Note the consequence: anything with Raycast Target ticked blocks taps,
+    // including score labels and decorative images. Turn Raycast Target OFF on
+    // every non-interactive UI element — it's a free performance win regardless,
+    // and here it's the difference between a dead zone under your HUD and not.
+    public static bool IsOverUI(Vector2 screenPosition)
+    {
+        EventSystem es = EventSystem.current;
+        if (es == null) return false;   // no Canvas in the scene: nothing to block
+
+        // Rebuild if the EventSystem was swapped (scene reload), since the
+        // pointer data holds a reference to the one it was made for.
+        if (uiPointer == null || uiPointerOwner != es)
+        {
+            uiPointer = new PointerEventData(es);
+            uiPointerOwner = es;
+        }
+
+        uiPointer.position = screenPosition;
+
+        uiHits.Clear();
+        es.RaycastAll(uiPointer, uiHits);
+
+        return uiHits.Count > 0;
     }
 
     // Screen-space position of the current pointer (touch wins if both exist).

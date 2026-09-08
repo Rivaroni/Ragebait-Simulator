@@ -142,6 +142,22 @@ public class DogAttack : MonoBehaviour
     // Raised when an attack resolves unblocked — the dog got the treat.
     public event System.Action OnTreatStolen;
 
+    // Raised the instant a tap is JUDGED against an open window: Perfect, Weak,
+    // or Late. This is the authoritative outcome feed — scoring and combo
+    // subscribe here rather than to HandTap, which is presentation and reacts to
+    // the same verdict for its own reasons.
+    //
+    // Deliberately NOT raised for BlockResult.None. A whiff means no window was
+    // open, so there's no exchange to score; HandTap already punishes it with a
+    // stun. Firing here would make "tapped at nothing" indistinguishable from
+    // "tapped at something" to every listener.
+    //
+    // Late fires here AND is followed by OnTreatStolen from Resolve() a moment
+    // later — the tap was judged, then the unblocked attack landed. Listeners
+    // that end the run should do it on OnTreatStolen, not on Late, so a loss has
+    // exactly one source whether the player tapped late or never tapped at all.
+    public event System.Action<BlockResult> OnBlockResolved;
+
     // Optional veto, supplied by whoever owns the treat (the hand). If it
     // returns true when the window closes, there was nothing on offer — the
     // treat was tucked inside a closed fist — so the lunge comes up empty
@@ -343,7 +359,16 @@ public class DogAttack : MonoBehaviour
             // the player actually played, so crediting it would hand back ~16ms
             // of window per pause — enough to matter against an 83ms Perfect
             // band, and enough to farm by tapping pause repeatedly.
-            if (wasPaused)
+            //
+            // ...unless that first frame is enormous, which means it isn't a
+            // played frame at all. GameManager pauses on OnApplicationPause, and
+            // Unity gives no guarantee that Update runs again before the app
+            // actually suspends — so the entire background span can arrive as
+            // the first paused frame we ever see. Skipping it there would leave
+            // every deadline minutes in the past, and unpausing would instantly
+            // resolve a window the player never got to see. A gap this long
+            // can't be manufactured on demand, so crediting it opens no exploit.
+            if (wasPaused || sinceLast > maxFrameGap)
             {
                 deadline += sinceLast;
                 windowOpenTime += sinceLast;
@@ -688,6 +713,7 @@ public class DogAttack : MonoBehaviour
                 Debug.Log($"TOO LATE — tap landed {elapsed * 1000f:F0}ms in, " +
                           $"{AttackLabel()} window was {CurrentWindow * 1000f:F0}ms.", this);
 
+            OnBlockResolved?.Invoke(BlockResult.Late);
             return BlockResult.Late;
         }
 
@@ -698,6 +724,63 @@ public class DogAttack : MonoBehaviour
         // The bark carries the reaction — sound and hop together.
         if (feedback != null) feedback.OnBlocked();
 
+        // Last, after the verdict is fully recorded. Subscribers read
+        // LastBlockElapsed and CurrentWindow off this object, so every field
+        // they can reach has to be settled before they run.
+        OnBlockResolved?.Invoke(LastBlockResult);
+
         return LastBlockResult;
+    }
+
+    // Wipe every trace of the previous run and stand the dog back up at attack
+    // one. Called by GameManager on retry.
+    //
+    // The list is long on purpose: the fields below are the entire memory of
+    // this component, and any one left behind leaks across the retry. The two
+    // that actually bite are AttacksThrown (the auto-ramp counter — miss it and
+    // run two opens at run one's difficulty compressed) and phase/deadline
+    // (miss those and the new run inherits a half-resolved lunge).
+    public void ResetForNewRun()
+    {
+        // An attack in flight has to be torn down, not just forgotten — the
+        // Animator is mid-lunge with a compressed speed, and leaving it there
+        // means the first attack of the new run plays at the old ramp's rate.
+        if (animator != null)
+        {
+            animator.speed = 1f;
+            animator.SetBool("isSuccessful", false);
+            animator.SetBool("isAttacking", false);
+        }
+
+        blockedThisAttack = false;
+        lateThisAttack = false;
+        LastBlockElapsed = 0f;
+        LastBlockResult = BlockResult.None;
+
+        CurrentAttack = null;
+        PendingAttack = null;
+
+        // Difficulty back to zero. WindowScale is reset too even though autoRamp
+        // recomputes it every attack — with autoRamp OFF, GameManager owns this
+        // value and nothing else would ever put it back.
+        AttacksThrown = 0;
+        WindowScale = 1f;
+
+        // Let the first attack of the new run pick freely. Carrying this over
+        // would silently ban one attack from opening the run.
+        lastAttackIndex = -1;
+
+        windowOpenTime = 0d;
+
+        // Re-stamp before scheduling: the game-over screen may have sat there
+        // for a minute, and that whole span would otherwise arrive as one huge
+        // `sinceLast` on the next Update and trip the maxFrameGap abort.
+        lastTick = TapInput.Now;
+        wasPaused = false;
+
+        // Sets phase and deadline together — the only correct way to leave this
+        // method, since a phase without a matching deadline is the hang the
+        // WindingUp timeout exists to catch.
+        ScheduleNext();
     }
 }

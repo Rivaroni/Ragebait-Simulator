@@ -24,6 +24,15 @@ public class ScaleJuice : MonoBehaviour
     public float returnDuration = 0.32f;
     public Ease returnEase = Ease.OutBack;
 
+    [Header("Clock")]
+    [Tooltip("Tick on real time instead of game time. Leave OFF for anything in " +
+             "the world — gameplay juice should stop when the game stops, and a " +
+             "hitstop or slow-mo is supposed to slow the squash with it.\n\n" +
+             "Turn it ON for menu and HUD elements that animate while paused. " +
+             "At Time.timeScale 0 a scaled tween doesn't run slowly, it doesn't " +
+             "run at all — so a pause-menu pop would simply never happen.")]
+    public bool useUnscaledTime = false;
+
     Vector3 baseScale;    // the authored resting scale
     Tween scaleTween;     // the single active scale tween
     Sequence scaleSeq;    // ...or the single active multi-step scale sequence
@@ -48,14 +57,16 @@ public class ScaleJuice : MonoBehaviour
     // Scale to a multiple of the resting scale and stay there.
     public Tween ScaleTo(Vector3 multiplier, float duration, Ease ease = Ease.OutQuad)
     {
-        return Play(Tween.Scale(target, Vector3.Scale(baseScale, multiplier), duration, ease));
+        return Play(Tween.Scale(target, Vector3.Scale(baseScale, multiplier), duration, ease,
+                                useUnscaledTime: useUnscaledTime));
     }
 
     // Grow to a multiple of the resting scale then come straight back (yoyo).
     // Total time is duration * 2 — never shrinks below the resting scale.
     public Tween PopAndReturn(Vector3 multiplier, float duration, Ease ease = Ease.OutQuad)
     {
-        return Play(Tween.Scale(target, Vector3.Scale(baseScale, multiplier), duration, ease, 2, CycleMode.Yoyo));
+        return Play(Tween.Scale(target, Vector3.Scale(baseScale, multiplier), duration, ease, 2, CycleMode.Yoyo,
+                                useUnscaledTime: useUnscaledTime));
     }
 
     // Additive punch that always resolves back to the resting scale.
@@ -73,7 +84,7 @@ public class ScaleJuice : MonoBehaviour
     public Tween Punch(Vector3 strength, float duration)
     {
         SnapToRest();
-        return Play(Tween.PunchScale(target, strength, duration));
+        return Play(Tween.PunchScale(target, strength, duration, useUnscaledTime: useUnscaledTime));
     }
 
     // A hop faked entirely in scale — for top-down views, where lifting the
@@ -88,8 +99,14 @@ public class ScaleJuice : MonoBehaviour
     {
         Vector3 peak = Vector3.Scale(baseScale, peakMultiplier);
 
-        return Play(Sequence.Create(Tween.Scale(target, peak, riseDuration, riseEase))
-            .Chain(Tween.Scale(target, baseScale, landDuration, landEase)));
+        // The flag goes on the Sequence, not only on its children: a Sequence
+        // owns the clock for everything inside it, and PrimeTween logs an error
+        // and IGNORES a child that disagrees with its parent.
+        return Play(Sequence.Create(useUnscaledTime: useUnscaledTime)
+            .Group(Tween.Scale(target, peak, riseDuration, riseEase,
+                               useUnscaledTime: useUnscaledTime))
+            .Chain(Tween.Scale(target, baseScale, landDuration, landEase,
+                               useUnscaledTime: useUnscaledTime)));
     }
 
     // Springy settle back to the resting scale.
@@ -101,7 +118,8 @@ public class ScaleJuice : MonoBehaviour
     // Settle back to the resting scale with a one-off duration / ease.
     public Tween ReturnToRest(float duration, Ease ease)
     {
-        return Play(Tween.Scale(target, baseScale, duration, ease));
+        return Play(Tween.Scale(target, baseScale, duration, ease,
+                                useUnscaledTime: useUnscaledTime));
     }
 
     // Snap to rest with no tween.
