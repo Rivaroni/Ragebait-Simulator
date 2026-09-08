@@ -110,9 +110,7 @@ public class HandTap : MonoBehaviour
     [Header("Treat Steal")]
     [Tooltip("What the treat gets yanked toward. Defaults to the dog.")]
     public Transform stealTarget;
-    [Tooltip("TESTING: seconds before a fresh treat pops back in after a loss.")]
-    public float treatRespawnDelay = 0.8f;
-    [Tooltip("Ignore taps from the moment the dog takes the treat until a new one lands.")]
+    [Tooltip("Ignore taps from the moment the dog takes the treat until the retry.")]
     public bool lockInputWhileStolen = true;
 
     [Header("Outcomes")]
@@ -157,25 +155,32 @@ public class HandTap : MonoBehaviour
     public Vector3 weakScaleUp = new Vector3(1.18f, 0.88f, 1f);
     public float weakScaleDuration = 0.12f;
 
+    // Raised when a tap caught nothing at all — the whiff that earns a stun.
+    //
+    // It has to come from here rather than from DogAttack, which deliberately
+    // stays quiet on BlockResult.None: from the dog's side no window was open, so
+    // there was no exchange to report. The hand is the only thing that knows a
+    // tap happened, and scoring wants to know, because the whiff costs a combo.
+    public event System.Action OnWhiffed;
+
     bool isClosed = false;         // true while grabbing; blocks new taps
-    bool treatStolen = false;      // true from the dog taking the treat until it respawns
+    bool treatStolen = false;      // true from the dog taking the treat until the retry
     bool whiffedThisGrab = false;  // this grab caught nothing, so it protects nothing
 
     // When the stun wears off, on the same real-time clock everything else here
     // is judged against — so a hitstop can't extend or cut short the punish.
     double stunUntil = 0d;
 
-    // Deadlines for the two delayed actions, on that same clock.
+    // When the fist opens again, on that same clock.
     //
-    // These replace Invoke(nameof(...)). Invoke resolves the method by string
+    // This replaces Invoke(nameof(...)). Invoke resolves the method by string
     // through reflection, silently does nothing if the name is ever mistyped or
-    // refactored, and can't be inspected while it's pending. Two doubles polled
-    // in Update cost less and can be read in the debugger.
+    // refactored, and can't be inspected while it's pending. A double polled in
+    // Update costs less and can be read in the debugger.
     //
     // Infinity means "nothing scheduled", which keeps the check a single
     // comparison with no companion bool to fall out of sync.
     double reopenAt = double.PositiveInfinity;
-    double respawnAt = double.PositiveInfinity;
 
     // Last time Update ran, so a pause or a suspend can be measured.
     double lastTick = 0d;
@@ -304,7 +309,6 @@ public class HandTap : MonoBehaviour
             if (wasPaused || sinceLast > maxFrameGap)
             {
                 if (!double.IsPositiveInfinity(reopenAt)) reopenAt += sinceLast;
-                if (!double.IsPositiveInfinity(respawnAt)) respawnAt += sinceLast;
                 if (IsStunned) stunUntil += sinceLast;
             }
 
@@ -334,18 +338,12 @@ public class HandTap : MonoBehaviour
             return;
         }
 
-        // Timers first, so a hand that reopens this frame can also answer a tap
+        // Timer first, so a hand that reopens this frame can also answer a tap
         // this frame — same ordering Invoke gave us.
         if (now >= reopenAt)
         {
             reopenAt = double.PositiveInfinity;
             Reopen();
-        }
-
-        if (now >= respawnAt)
-        {
-            respawnAt = double.PositiveInfinity;
-            RespawnTreat();
         }
 
         if (!CanTap()) return;
@@ -433,6 +431,11 @@ public class HandTap : MonoBehaviour
                               $"(difficulty {(dog != null ? dog.DifficultyT : 0f):F2}), treat exposed.", this);
                 React(stunnedOutcome);
                 if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
+
+                // Last, once the punish is fully applied — a listener that reads
+                // IsStunned or StunRemaining off this object has to see the
+                // finished state, same rule the dog follows with its verdict.
+                OnWhiffed?.Invoke();
                 break;
         }
 
@@ -443,8 +446,9 @@ public class HandTap : MonoBehaviour
     {
         SetOpenSprite(true);
 
-        // If the dog took it while the fist was shut, the palm opens empty and
-        // RespawnTreat brings the replacement in — don't conjure it back here.
+        // If the dog took it, the palm opens EMPTY and stays that way until the
+        // retry. There is exactly one treat per run, and conjuring a replacement
+        // here would undo the loss the player just watched happen.
         if (!treatStolen) SetTreatVisible(true);
 
         if (juice != null) juice.ReturnToRest();
@@ -459,13 +463,17 @@ public class HandTap : MonoBehaviour
         StealTreat();
     }
 
-    // The dog got it: yank the treat away, then (for testing) pop a fresh one
-    // back in after a beat.
+    // The dog got it: yank the treat away, and that's that. It does NOT come
+    // back — the treat is the run, so a replacement popping in behind the
+    // game-over panel would be a second treat for a run that's already over, and
+    // would leave a live-looking hand under the menu.
+    //
+    // ResetForNewRun is the only thing that hands the player a treat again.
     void StealTreat()
     {
         if (treat == null) return;
 
-        treatStolen = true;   // locks out taps until the replacement lands
+        treatStolen = true;   // locks out taps for the rest of the run
 
         if (treatPop != null)
         {
@@ -478,27 +486,6 @@ public class HandTap : MonoBehaviour
         {
             treat.SetActive(false);
         }
-
-        respawnAt = TapInput.Now + treatRespawnDelay;
-    }
-
-    // TESTING ONLY: hands the player a new treat so the loop keeps going.
-    void RespawnTreat()
-    {
-        treatStolen = false;
-
-        // A fresh treat is a fresh start — don't carry a stun across the loss it
-        // already cost you, or the player eats the punish twice for one mistake.
-        stunUntil = 0d;
-
-        // Palm still shut: Reopen() will bring the new treat in — popping one
-        // into a closed fist would look wrong.
-        if (isClosed) return;
-
-        // Already back (e.g. Reopen beat us to it) — don't re-pop it.
-        if (treatPop != null ? treatPop.IsShown : treat.activeSelf) return;
-
-        SetTreatVisible(true);
     }
 
     // Put the hand back to a clean resting state: open palm, treat in it, no
@@ -513,7 +500,6 @@ public class HandTap : MonoBehaviour
         stunUntil = 0d;
 
         reopenAt = double.PositiveInfinity;
-        respawnAt = double.PositiveInfinity;
 
         isClosed = false;
         treatStolen = false;

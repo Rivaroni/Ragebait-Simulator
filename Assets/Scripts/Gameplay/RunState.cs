@@ -27,8 +27,14 @@ public class RunState
         public int perfectPoints = 100;
 
         [Tooltip("Points for a Weak Tease. Flat — the multiplier does not apply, " +
-                 "because the Weak is what resets it.")]
+                 "because the Weak is what cuts it.")]
         public int weakPoints = 10;
+
+        [Tooltip("What a Weak Tease divides the multiplier by. 2 = halved. " +
+                 "Rounds UP and never drops below 1, so a flinch costs you half " +
+                 "the streak rather than all of it — only a whiff or a loss wipes " +
+                 "it outright.")]
+        public int weakComboDivisor = 2;
 
         [Tooltip("Highest the combo multiplier can climb.")]
         public int maxCombo = 10;
@@ -59,7 +65,15 @@ public class RunState
 
     public event Action<int> OnScoreChanged;   // new total
     public event Action<int> OnComboChanged;   // new multiplier
-    public event Action OnComboReset;          // multiplier knocked back to 1
+
+    // The multiplier went DOWN. Fired alongside OnComboChanged rather than
+    // instead of it, so a listener that just paints the number can ignore this
+    // one while the sting (sound, shake, red flash) subscribes here and doesn't
+    // have to compare against a value it cached itself.
+    //
+    // Covers a Weak's halving as well as an outright wipe — losing half a
+    // streak is the same beat as losing all of it, only smaller.
+    public event Action OnComboReset;
 
     // Points that were just awarded, and the multiplier they were awarded at —
     // this is what a floating "+400 x4" popup wants, and it can't be derived
@@ -126,8 +140,8 @@ public class RunState
     void AddWeak()
     {
         // Flat, and pointedly not multiplied. This is the risk/reward hinge from
-        // the design doc: banking a Weak is safe but cheap, and it costs you the
-        // multiplier you'd built. Multiplying it would make playing safe the
+        // the design doc: banking a Weak is safe but cheap, and it costs you half
+        // the multiplier you'd built. Multiplying it would make playing safe the
         // dominant strategy and delete the choice.
         Score += config.weakPoints;
 
@@ -136,11 +150,44 @@ public class RunState
         OnScoreChanged?.Invoke(Score);
         OnScored?.Invoke(config.weakPoints, 1);
 
-        if (Combo != 1)
+        // Halved, not wiped. A flinch is a mistake, not a catastrophe — and the
+        // difference is what gives the three outcomes distinct weights: a Perfect
+        // builds, a Weak sets you back, a whiff or a loss takes it all. Wiping
+        // here would make a flinch and a whiff cost the same, and the player
+        // would have no reason to reach for the save once they'd panicked.
+        //
+        // Rounds UP: x3 lands on x2 rather than x1, so a long streak survives a
+        // couple of scares. Integer division alone would round DOWN and quietly
+        // make the punishment harsher than the number in the inspector says.
+        int divisor = Mathf.Max(1, config.weakComboDivisor);
+        int next = Mathf.Max(1, Mathf.CeilToInt(Combo / (float)divisor));
+
+        if (next != Combo)
         {
-            Combo = 1;
+            Combo = next;
             OnComboChanged?.Invoke(Combo);
             OnComboReset?.Invoke();   // separate event: this is a "you lost something" beat
         }
+    }
+
+    // Wipe the multiplier outright, with no points either way.
+    //
+    // This is the whiff and the loss — mistakes that aren't an exchange with the
+    // dog at all, so they can't go through Apply(), which only speaks in block
+    // verdicts. Kept as one method rather than two because "you have nothing
+    // left" should look identical however you got there.
+    //
+    // PerfectStreak goes with it. It's the same streak by another name, and a
+    // BestStreak that survived a whiff would be measuring something the player
+    // didn't do.
+    public void ClearCombo()
+    {
+        PerfectStreak = 0;
+
+        if (Combo == 1) return;   // nothing to lose — don't fire a sting for it
+
+        Combo = 1;
+        OnComboChanged?.Invoke(Combo);
+        OnComboReset?.Invoke();
     }
 }

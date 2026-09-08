@@ -164,6 +164,12 @@ public class GameManager : MonoBehaviour
             dog.OnBlockResolved += HandleBlockResolved;
             dog.OnTreatStolen += HandleTreatStolen;
         }
+
+        // The whiff comes from the hand, not the dog. A tap with no window open
+        // isn't an exchange the dog can report on — but it still costs the
+        // multiplier, so scoring has to hear about it from the only thing that
+        // saw the tap.
+        if (hand != null) hand.OnWhiffed += HandleWhiffed;
     }
 
     void OnDisable()
@@ -173,6 +179,8 @@ public class GameManager : MonoBehaviour
             dog.OnBlockResolved -= HandleBlockResolved;
             dog.OnTreatStolen -= HandleTreatStolen;
         }
+
+        if (hand != null) hand.OnWhiffed -= HandleWhiffed;
     }
 
     void Start()
@@ -272,6 +280,16 @@ public class GameManager : MonoBehaviour
         Run.Apply(result);
     }
 
+    // Tapped at nothing. The stun is the hand's business; the multiplier is
+    // this class's, and a whiff wipes it outright rather than halving it like a
+    // Weak — a Weak is at least a save, a whiff is a gift to the dog.
+    void HandleWhiffed()
+    {
+        if (Current != State.Playing || Run == null) return;
+
+        Run.ClearCombo();
+    }
+
     void HandleTreatStolen()
     {
         if (Current != State.Playing) return;
@@ -288,6 +306,15 @@ public class GameManager : MonoBehaviour
         // Input is killed instead. The player can't act, but the game can still
         // finish showing them what happened.
         if (hand != null) hand.InputLocked = true;
+
+        // The streak dies with the run. Done BEFORE the state flips so the HUD's
+        // combo label clears under the loss beat rather than lingering at x7
+        // over a game-over panel — the score is what the panel is for, and a
+        // multiplier that can never be spent is just a number taunting you.
+        //
+        // The final score is untouched: everything the combo earned was banked
+        // as it was earned, so this costs the player nothing but the readout.
+        if (Run != null) Run.ClearCombo();
 
         // Stop the dog from lining up another attack behind the panel. Disabling
         // the component halts its Update; the Animator is untouched, so the

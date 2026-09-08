@@ -381,7 +381,6 @@ MonoBehaviour:
   showStunTimer: 1
   verboseLogging: 0
   stealTarget: {fileID: 0}
-  treatRespawnDelay: 0.8
   lockInputWhileStolen: 1
   perfectOutcome:
     text: PERFECT!
@@ -1707,8 +1706,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23edcf8cb176144bd9d35bb5cffd1cc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  dog: {fileID: 0}
-  hand: {fileID: 0}
+  dog: {fileID: 1764525639}
+  hand: {fileID: 321198203}
   dimmer: {fileID: 1930426199}
   gameOverPanel: {fileID: 1686437087}
   pausePanel: {fileID: 876331937}
@@ -1717,6 +1716,7 @@ MonoBehaviour:
   scoring:
     perfectPoints: 100
     weakPoints: 10
+    weakComboDivisor: 2
     maxCombo: 10
     comboPerPerfect: 1
   gameOverDelay: 1.1
@@ -3322,7 +3322,7 @@ MonoBehaviour:
   attacks:
   - name: Direct Lunge
     attackId: 0
-    attackWindow: 0.21
+    attackWindow: 0.23
     weight: 1
     minDelay: 0
     maxDelay: 0
