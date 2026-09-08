@@ -10,6 +10,12 @@ using UnityEngine;
 //   TapInput       - mouse + touch detection (static)
 //
 // So adding a new reaction is: add an Outcome field, call React() with it.
+//
+// Runs BEFORE DogAttack. The dog closes its block window in its own Update; if
+// it ran first, a tap made inside the window but read on the frame the deadline
+// elapsed would be judged against an attack already resolved as a steal. Input
+// is read first and judged second so ordering can never turn a block into a loss.
+[DefaultExecutionOrder(-100)]
 [RequireComponent(typeof(ScaleJuice))]
 public class HandTap : MonoBehaviour
 {
@@ -78,10 +84,20 @@ public class HandTap : MonoBehaviour
              "between attacks so a late whiff usually costs the treat.")]
     public float stunAtHardest = 1.5f;
 
+    [Tooltip("A frame longer than this means real time ran on without the game " +
+             "— a backgrounded app, an alt-tab, a breakpoint. The hand resets " +
+             "instead of resuming into a stun the player never served. Keep in " +
+             "step with the same field on DogAttack.")]
+    public float maxFrameGap = 0.5f;
+
     [Header("Debug (temporary)")]
     [Tooltip("TESTING ONLY: draws the remaining stun time under the hand so you " +
              "can feel out the numbers. Editor and development builds only.")]
     public bool showStunTimer = true;
+
+    [Tooltip("Log every block, whiff and steal. Off by default — these lines " +
+             "build a string per tap, which is waste on a shipping build.")]
+    public bool verboseLogging = false;
 
     [Header("Treat Steal")]
     [Tooltip("What the treat gets yanked toward. Defaults to the dog.")]
@@ -141,6 +157,22 @@ public class HandTap : MonoBehaviour
     // is judged against — so a hitstop can't extend or cut short the punish.
     double stunUntil = 0d;
 
+    // Deadlines for the two delayed actions, on that same clock.
+    //
+    // These replace Invoke(nameof(...)). Invoke resolves the method by string
+    // through reflection, silently does nothing if the name is ever mistyped or
+    // refactored, and can't be inspected while it's pending. Two doubles polled
+    // in Update cost less and can be read in the debugger.
+    //
+    // Infinity means "nothing scheduled", which keeps the check a single
+    // comparison with no companion bool to fall out of sync.
+    double reopenAt = double.PositiveInfinity;
+    double respawnAt = double.PositiveInfinity;
+
+    // Last time Update ran, so a pause or a suspend can be measured.
+    double lastTick = 0d;
+    bool wasPaused;   // already spent a frame at timeScale 0
+
     // Input is dead and the treat is exposed. Public so UI/VFX can read it.
     public bool IsStunned => TapInput.Now < stunUntil;
 
@@ -162,12 +194,17 @@ public class HandTap : MonoBehaviour
 
     void OnEnable()
     {
+        // Deadlines are real-time absolutes, so a span where Update didn't run
+        // would land as one enormous `sinceLast`. Re-stamp on the way in.
+        lastTick = TapInput.Now;
+
         if (dog != null)
         {
             dog.OnTreatStolen += HandleTreatStolen;
             dog.IsTreatProtected = TreatIsProtected;
         }
     }
+
 
     void OnDisable()
     {
@@ -201,6 +238,69 @@ public class HandTap : MonoBehaviour
 
     void Update()
     {
+        double now = TapInput.Now;
+        double sinceLast = now - lastTick;
+        lastTick = now;
+
+        // Paused: push every deadline out so the pause is invisible to them.
+        // Matches how Invoke used to behave (it counts scaled time) and stops a
+        // pause menu from silently reopening the hand behind the overlay.
+        //
+        // The stun is shifted too, and it has to be: input is dead while paused,
+        // so letting the stun tick down would make pausing a way to serve the
+        // punish for free — the exact loophole the whiff punish exists to close.
+        // The dog does the same with its window, so both clocks stop together.
+        if (Time.timeScale <= 0f)
+        {
+            // Skip the first paused frame — its span is time the player actually
+            // played, and crediting it would gift a slice of stun back per pause.
+            if (wasPaused)
+            {
+                if (!double.IsPositiveInfinity(reopenAt)) reopenAt += sinceLast;
+                if (!double.IsPositiveInfinity(respawnAt)) respawnAt += sinceLast;
+                if (IsStunned) stunUntil += sinceLast;
+            }
+
+            wasPaused = true;
+            return;
+        }
+
+        wasPaused = false;
+
+        // Real time ran on without us — suspend, alt-tab, breakpoint. The stun
+        // has "expired" and the timers are long overdue, none of which the player
+        // lived through. Reset to a clean resting hand rather than resuming into
+        // a punish they never served, and swallow this frame's input: a tap
+        // queued before the gap would land with no lunge in flight and stun them
+        // for a mistake they didn't make.
+        if (sinceLast > maxFrameGap)
+        {
+            stunUntil = 0d;
+
+            if (!double.IsPositiveInfinity(reopenAt))
+            {
+                reopenAt = double.PositiveInfinity;
+                Reopen();
+            }
+
+            TapInput.WasTappedThisFrame();   // consume, don't judge
+            return;
+        }
+
+        // Timers first, so a hand that reopens this frame can also answer a tap
+        // this frame — same ordering Invoke gave us.
+        if (now >= reopenAt)
+        {
+            reopenAt = double.PositiveInfinity;
+            Reopen();
+        }
+
+        if (now >= respawnAt)
+        {
+            respawnAt = double.PositiveInfinity;
+            RespawnTreat();
+        }
+
         if (!CanTap()) return;
 
         // Take the tap's real timestamp, not this frame's — the dog judges
@@ -240,40 +340,43 @@ public class HandTap : MonoBehaviour
         switch (result)
         {
             case BlockResult.Perfect:
-                Debug.Log($"PERFECT — blocked at {dog.LastBlockElapsed * 1000f:F0}ms into the window.");
+                if (verboseLogging)
+                    Debug.Log($"PERFECT — blocked at {dog.LastBlockElapsed * 1000f:F0}ms into the window.", this);
                 React(perfectOutcome);
                 if (juice != null) juice.PopAndReturn(perfectScaleUp, perfectScaleDuration);
                 break;
 
             case BlockResult.Weak:
-                Debug.Log($"WEAK — blocked at {dog.LastBlockElapsed * 1000f:F0}ms, " +
-                          $"Perfect starts at {dog.PerfectThreshold * 1000f:F0}ms.");
+                if (verboseLogging)
+                    Debug.Log($"WEAK — blocked at {dog.LastBlockElapsed * 1000f:F0}ms, " +
+                              $"Perfect starts at {dog.PerfectThreshold * 1000f:F0}ms.", this);
                 React(weakOutcome);
                 if (juice != null) juice.PopAndReturn(weakScaleUp, weakScaleDuration);
                 break;
 
             case BlockResult.Late:
-                // Deliberately silent. The window has already shut, so the dog
+                // Deliberately no popup. The window has already shut, so the dog
                 // resolves this very frame and fires "You lost!" — popping
                 // "Too early!" alongside it would tell the player the exact
                 // opposite of what they did wrong.
-                Debug.Log($"LATE — window had already closed ({dog.LastBlockElapsed * 1000f:F0}ms in).");
+                if (verboseLogging)
+                    Debug.Log($"LATE — window had already closed ({dog.LastBlockElapsed * 1000f:F0}ms in).", this);
                 if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
                 break;
 
             default: // BlockResult.None
                 float stun = CurrentStunDuration;
                 stunUntil = TapInput.Now + stun;
-                Debug.Log($"STUNNED — tapped with nothing to block. " +
-                          $"Input dead for {stun * 1000f:F0}ms " +
-                          $"(difficulty {(dog != null ? dog.DifficultyT : 0f):F2}), treat exposed.");
+                if (verboseLogging)
+                    Debug.Log($"STUNNED — tapped with nothing to block. " +
+                              $"Input dead for {stun * 1000f:F0}ms " +
+                              $"(difficulty {(dog != null ? dog.DifficultyT : 0f):F2}), treat exposed.", this);
                 React(stunnedOutcome);
                 if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
                 break;
         }
 
-        CancelInvoke(nameof(Reopen));
-        Invoke(nameof(Reopen), reopenIn);
+        reopenAt = TapInput.Now + reopenIn;
     }
 
     void Reopen()
@@ -316,8 +419,7 @@ public class HandTap : MonoBehaviour
             treat.SetActive(false);
         }
 
-        CancelInvoke(nameof(RespawnTreat));
-        Invoke(nameof(RespawnTreat), treatRespawnDelay);
+        respawnAt = TapInput.Now + treatRespawnDelay;
     }
 
     // TESTING ONLY: hands the player a new treat so the loop keeps going.

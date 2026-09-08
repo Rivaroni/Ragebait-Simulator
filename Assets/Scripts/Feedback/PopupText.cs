@@ -67,7 +67,11 @@ public class PopupText : MonoBehaviour, IPoolable
             // Then keep floating gently upward...
             .Chain(Tween.LocalPosition(transform, driftPos, lifetime + fadeDuration, Ease.OutCubic))
             // ...fading out over the tail of that float.
-            .Group(Tween.Custom(1f, 0f, fadeDuration, SetAlpha, Ease.InQuad, startDelay: lifetime))
+            // Passing `this` as the target and a static lambda keeps this
+            // allocation-free. The method-group form (`SetAlpha`) allocates a
+            // fresh delegate per popup, and popups spawn on exactly the frames
+            // the game is grading taps to the millisecond.
+            .Group(Tween.Custom(this, 1f, 0f, fadeDuration, (p, a) => p.SetAlpha(a), Ease.InQuad, startDelay: lifetime))
             // Back to the pool instead of Destroy — no GC, no hitch. Clear the
             // handles first so the despawn doesn't try to Stop() the very
             // sequence that's currently completing.

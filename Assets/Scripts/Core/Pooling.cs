@@ -51,13 +51,24 @@ public static class Pooling
     public static T Spawn<T>(T prefab, Vector3 position, Transform parent) where T : Component
     {
         if (prefab == null) return null;
-        return GetPool(prefab).Get(position, parent) as T;
+        return As<T>(GetPool(prefab).Get(position, parent));
     }
 
     public static T Spawn<T>(T prefab, Vector3 position, Quaternion rotation, Transform parent) where T : Component
     {
         if (prefab == null) return null;
-        return GetPool(prefab).Get(position, rotation, parent) as T;
+        return As<T>(GetPool(prefab).Get(position, rotation, parent));
+    }
+
+    // Pools are keyed by GameObject, so the component a pool was CREATED from
+    // isn't necessarily the one this caller wants back — prewarming through a
+    // Transform reference and spawning through a PopupText reference is the same
+    // prefab and must be the same pool. The cast is the fast path; the lookup is
+    // the fallback for that mismatch.
+    static T As<T>(Component instance) where T : Component
+    {
+        if (instance == null) return null;
+        return instance as T ?? instance.GetComponent<T>();
     }
 
     // Return an instance to its pool, or destroy it if it never came from one.
@@ -71,27 +82,27 @@ public static class Pooling
     }
 
     // Destroy the idle instances of one prefab (live ones keep working).
+    //
+    // The pool itself is deliberately KEPT in the table. Live instances hold a
+    // reference to it in their PooledInstance tag, and that's where they'll be
+    // released to whether we like it or not — dropping the entry would leave
+    // them returning into a pool nothing can spawn from, so they'd be
+    // deactivated forever while a fresh pool instantiated replacements.
     public static void Clear<T>(T prefab) where T : Component
     {
         if (prefab == null) return;
 
-        int key = prefab.GetInstanceID();
-        if (pools.TryGetValue(key, out ObjectPool pool))
-        {
-            pool.Clear();
-            pools.Remove(key);
-        }
+        if (pools.TryGetValue(Key(prefab), out ObjectPool pool)) pool.Clear();
     }
 
     public static void ClearAll()
     {
         foreach (ObjectPool pool in pools.Values) pool.Clear();
-        pools.Clear();
     }
 
     static ObjectPool GetPool<T>(T prefab) where T : Component
     {
-        int key = prefab.GetInstanceID();
+        int key = Key(prefab);
         if (!pools.TryGetValue(key, out ObjectPool pool))
         {
             pool = new ObjectPool(prefab, GetContainer(prefab.name));
@@ -100,6 +111,13 @@ public static class Pooling
 
         return pool;
     }
+
+    // Keyed by the GameObject, not the component handed in. One prefab is one
+    // pool no matter which of its components you happen to have a reference to —
+    // otherwise a PoolWarmer pointed at the prefab's Transform would quietly
+    // build a second pool that the spawner never draws from, so the prewarm did
+    // nothing and the memory was spent twice.
+    static int Key(Component prefab) => prefab.gameObject.GetInstanceID();
 
     // A tidy "[Pooling] / Pool: Foo" corner of the hierarchy for idle objects.
     static Transform GetContainer(string prefabName)

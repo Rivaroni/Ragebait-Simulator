@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &8332829039977975508
+--- !u!1 &6304180850929105531
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,10 +8,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 6545726009994269958}
-  - component: {fileID: 4933142304592849022}
-  - component: {fileID: 7041678456887406187}
-  - component: {fileID: 8187267401470010503}
+  - component: {fileID: 3553465453264236924}
+  - component: {fileID: 2286522250024110961}
+  - component: {fileID: 91338036455967280}
+  - component: {fileID: 1463764858091137754}
   m_Layer: 5
   m_Name: PopupText
   m_TagString: Untagged
@@ -19,13 +19,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &6545726009994269958
+--- !u!224 &3553465453264236924
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8332829039977975508}
+  m_GameObject: {fileID: 6304180850929105531}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.01178734, y: 0.01178734, z: 0.01178734}
@@ -35,24 +35,24 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0.42, y: -0.93}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &4933142304592849022
+--- !u!222 &2286522250024110961
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8332829039977975508}
+  m_GameObject: {fileID: 6304180850929105531}
   m_CullTransparentMesh: 1
---- !u!114 &7041678456887406187
+--- !u!114 &91338036455967280
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8332829039977975508}
+  m_GameObject: {fileID: 6304180850929105531}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
@@ -66,7 +66,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: NICE
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b2f2f554f8f3e4e258ecd16d37dd5e5c, type: 2}
   m_sharedMaterial: {fileID: -5555222526383218213, guid: b2f2f554f8f3e4e258ecd16d37dd5e5c, type: 2}
@@ -93,8 +93,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -138,21 +138,21 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &8187267401470010503
+--- !u!114 &1463764858091137754
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8332829039977975508}
+  m_GameObject: {fileID: 6304180850929105531}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8609e46cd8388413ca2d5e318f6486c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PopupText
-  label: {fileID: 7041678456887406187}
-  popScale: {x: 1, y: 1, z: 1}
+  label: {fileID: 91338036455967280}
   popDuration: 0.25
+  jumpDuration: 0.35
   riseDistance: 0.6
   lifetime: 0.6
   fadeDuration: 0.25

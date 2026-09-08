@@ -1,72 +1,57 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// How well a block landed. Ordered worst → best, so "did it actually block?"
-// is just `result > BlockResult.None`.
-public enum BlockResult
-{
-    Late = -1,    // the window had already closed — the dog gets the treat
-    None = 0,     // nothing to block; the window was never open (tapped too early)
-    Weak = 1,     // blocked, but flinched early in the window
-    Perfect = 2   // blocked at the last moment, right as the dog committed
-}
-
-// One attack the dog knows how to throw.
+// The dog's brain: WHEN he attacks, WHICH attack, and HOW WELL you blocked it.
 //
-// The only number that matters here is `attackWindow`, and it is MEASURED off
-// the animation, not guessed:
+// Timing and judgment only. What the dog sounds and looks like belongs to
+// DogFeedback; what an individual attack is worth belongs to AttackDef; the
+// verdict type itself belongs to BlockResult. This script reports events and
+// keeps the clock honest, and that's all.
 //
-//     attackWindow = (contact frame - lunge event frame) / clip frame rate
+// Runs as a plain Update state machine rather than coroutines. Not a
+// micro-optimisation: every `new WaitForSeconds` is a heap allocation, and in a
+// game judged in milliseconds a GC spike at the wrong moment eats a tap. The
+// loop below allocates nothing after Awake.
 //
-// i.e. how long it takes, in the clip, for the jaws to travel from the frame
-// that fires StartAttackWindow to the frame they reach the treat. Get that
-// right and the window closes at the exact moment the dog visually arrives,
-// which is the only setting that doesn't feel like a lie to the player.
-//
-// Everything else about difficulty — how precise you must be, how the window
-// shrinks over a run — is global and lives on DogAttack. This is deliberately
-// the ONLY per-attack timing value, so adding attack #7 is a measurement and
-// a list entry, never a tuning pass.
-[System.Serializable]
-public class AttackDef
-{
-    [Tooltip("Label only — shows up in the console log so you can tell which " +
-             "attack you just ate.")]
-    public string name = "Direct Lunge";
-
-    [Tooltip("Written to the Animator's attackId int so the state machine can " +
-             "branch to this attack's clip. Leave every attack at 0 until you " +
-             "actually have more than one animation.")]
-    public int attackId = 0;
-
-    [Tooltip("Seconds from the lunge Animation Event to the frame the jaws " +
-             "reach the treat. MEASURE this off the clip — don't guess it. " +
-             "Short = a snap attack you must react to instantly. Long = a slow " +
-             "bait that punishes impatience, because Perfect still sits at the " +
-             "very end.")]
-    public float attackWindow = 0.22f;
-
-    [Tooltip("Relative odds of this attack being picked. 0 disables it without " +
-             "deleting the entry — handy for testing one attack in isolation.")]
-    [Min(0f)] public float weight = 1f;
-}
-
-// Attach this to your dog GameObject (the one with the Animator).
-// Drives the "isAttacking" / "isSuccessful" parameters so the dog lunges
-// at random intervals and the player has to block in time.
-//
-// Owns timing and state only — the visual feel comes from the shared
-// ScaleJuice component, same one the hand uses.
-[RequireComponent(typeof(ScaleJuice))]
+// Runs AFTER HandTap (see the execution order attribute there). The window is
+// closed by this script's Update; if that ran first, a tap whose OS timestamp
+// landed inside the window would arrive one frame after the window had already
+// been resolved as a steal — a perfect block turning into a loss because of
+// script ordering. Reading input first and judging second is the only order
+// that can't do that.
+[DefaultExecutionOrder(0)]
+[RequireComponent(typeof(DogFeedback))]
 public class DogAttack : MonoBehaviour
 {
+    // Where the dog is in the attack cycle. One field replaces the coroutine
+    // chain, so the whole loop is inspectable in the debugger at any instant.
+    enum Phase
+    {
+        Idle,       // nothing throwable right now — retrying on a slow timer
+        Waiting,    // attack is chosen, counting down the lead-in
+        WindingUp,  // clip is playing, waiting for the lunge Animation Event
+        Windowing   // block window is open
+    }
+
+    // How often Idle retries. Idle only happens when the attack list is empty or
+    // entirely null, which is a setup mistake — but it must not be a one-way
+    // door, or fixing the list at runtime wouldn't wake the dog back up.
+    const float IdleRetryInterval = 1f;
+
+    // How far before the lunge frame a tap may be stamped and still count. One
+    // frame at 60fps — enough to absorb a tap and the Animation Event landing in
+    // the same frame, far too small to be worth aiming for.
+    const float PreLungeTolerance = 0.0167f;
+
     [Header("References")]
     public Animator animator; // the dog's Animator (isAttacking, isSuccessful)
+    [Tooltip("Defaults to the DogFeedback on this GameObject.")]
+    public DogFeedback feedback;
 
-    [Header("Attack Timing")]
-    // Random delay between attacks. Tuned as a sweet spot for a hyper-casual
-    // mobile game: fast enough to stay tense, slow enough to stay fair.
+    [Header("Attack Timing (default gap)")]
+    // The fallback pause between attacks, used by any attack that doesn't
+    // specify its own lead-in. Tuned as a sweet spot for a hyper-casual mobile
+    // game: fast enough to stay tense, slow enough to stay fair.
     public float minDelay = 1.2f;   // shortest gap before the next lunge
     public float maxDelay = 2.5f;   // longest gap before the next lunge
     [Tooltip("The gap shrinks with difficulty too, but never below this.")]
@@ -142,51 +127,17 @@ public class DogAttack : MonoBehaviour
              "can never clamp below perfectWindow + this value.")]
     public float reactionFloor = 0.10f;
 
-    [Header("Audio")]
-    [Tooltip("Defaults to the AudioSource on this GameObject.")]
-    public AudioSource audioSource;
-    // Pitch jitter, shared by every sound the dog makes, so repeated hits never
-    // sound like the same copy-paste sample.
-    public float minPitch = 0.9f;
-    public float maxPitch = 1.15f;
+    [Tooltip("A frame longer than this means real time ran on without the game " +
+             "— a backgrounded app, an alt-tab, a breakpoint. The attack in " +
+             "flight is thrown away rather than resolved against a window the " +
+             "player never saw. Comfortably longer than the worst legitimate " +
+             "frame hitch.")]
+    public float maxFrameGap = 0.5f;
 
-    [Header("Bark (on block)")]
-    [Tooltip("Clip name in AudioManager's SFX list.")]
-    public string barkSfx = "AWURRR-badquality";
-    [Tooltip("Fallback clip, played directly if there's no AudioManager in the scene.")]
-    public AudioClip barkClip;
-    [Range(0f, 1f)] public float barkVolume = 1f;
-    [Tooltip("Bark the instant a block lands. Turn off to drive it from an " +
-             "Animation Event on the bark animation instead (call PlayBark).")]
-    public bool barkOnBlock = true;
-
-    [Header("Eat (on steal)")]
-    [Tooltip("Clip name in AudioManager's SFX list.")]
-    public string eatSfx = "eating-treat";
-    [Tooltip("Fallback clip, played directly if there's no AudioManager in the scene.")]
-    public AudioClip eatClip;
-    [Range(0f, 1f)] public float eatVolume = 1f;
-    [Tooltip("Chomp the moment the steal resolves. Turn off to drive it from an " +
-             "Animation Event on the eat animation instead (call PlayEat).")]
-    public bool eatOnSteal = true;
-
-    [Header("Juice")]
-    [Tooltip("Defaults to the ScaleJuice on this GameObject.")]
-    public ScaleJuice juice;
-    // Lunge: a forward pop as the dog commits to the attack.
-    public Vector3 lungeStrength = new Vector3(0.25f, 0.25f, 0f);
-    public float lungeDuration = 0.25f;
-    // Bark hop: the enraged little jump when the player swats the lunge away.
-    // The view is top-down, so the jump is faked in scale — he swells toward
-    // the camera and bounces on landing rather than sliding up the Y axis.
-    [Tooltip("Peak size, as a multiple of the dog's resting scale.")]
-    public Vector3 hopScale = new Vector3(1.22f, 1.22f, 1f);
-    [Tooltip("Time to reach the peak — keep it snappy, this is the takeoff.")]
-    public float hopRiseDuration = 0.09f;
-    [Tooltip("Time to fall back and squash. Longer than the rise so it lands heavy.")]
-    public float hopLandDuration = 0.24f;
-    [Tooltip("Hop whenever the dog barks.")]
-    public bool hopOnBark = true;
+    [Header("Debug")]
+    [Tooltip("Log every lunge, block and steal. Off by default — these lines " +
+             "build a string per attack, which is waste on a shipping build.")]
+    public bool verboseLogging = false;
 
     // Raised when an attack resolves unblocked — the dog got the treat.
     public event System.Action OnTreatStolen;
@@ -197,10 +148,17 @@ public class DogAttack : MonoBehaviour
     // instead of counting as a steal.
     public System.Func<bool> IsTreatProtected;
 
+    Phase phase = Phase.Idle;
+
+    // One deadline field serves every phase, because only one phase runs at a
+    // time. On TapInput's real-time clock throughout — see windowOpenTime.
+    double deadline = 0d;
+
+    // Last time Update ran, so a pause can be measured and forgiven.
+    double lastTick = 0d;
+
     bool blockedThisAttack = false; // true if the player blocked the current lunge
     bool lateThisAttack = false;    // the player did tap, but after the window shut
-    bool attackActive = false;      // an attack sequence is underway (lunge → resolve)
-    bool windowActive = false;      // the block window is open (lunge frame → resolve)
 
     // The lunge frame, on TapInput's real-time clock. Real time rather than
     // Time.time so a hitstop or slow-mo effect can't quietly stretch the window,
@@ -209,6 +167,8 @@ public class DogAttack : MonoBehaviour
 
     int lastAttackIndex = -1;   // for avoidImmediateRepeat
     bool hasAttackIdParam;      // does the Animator actually declare attackId?
+    bool warnedNoAttacks;       // so the Idle retry doesn't spam the console
+    bool wasPaused;             // already spent a frame at timeScale 0
 
     // How the current (or most recent) lunge was blocked. Handy for scoring and
     // combo systems that run after Resolve().
@@ -221,6 +181,12 @@ public class DogAttack : MonoBehaviour
 
     // Which attack is in flight (or was, most recently).
     public AttackDef CurrentAttack { get; private set; }
+
+    // The attack that's been CHOSEN but hasn't fired yet, during the lead-in.
+    // This is the hook for tells: the dog knows what he's about to do for the
+    // whole gap before he does it, so a growl or an ear-twitch during Waiting
+    // has something truthful to telegraph.
+    public AttackDef PendingAttack { get; private set; }
 
     // The window actually in force for the current attack, after difficulty
     // scaling and the fairness clamp. THIS is what timing is judged against —
@@ -261,8 +227,7 @@ public class DogAttack : MonoBehaviour
     void Awake()
     {
         if (animator == null) animator = GetComponent<Animator>();
-        if (juice == null) juice = GetComponent<ScaleJuice>();
-        if (audioSource == null) audioSource = GetComponent<AudioSource>();
+        if (feedback == null) feedback = GetComponent<DogFeedback>();
 
         // Only touch attackId if the Animator declares it — setting a parameter
         // that doesn't exist logs a warning every single attack.
@@ -281,11 +246,44 @@ public class DogAttack : MonoBehaviour
 
     void Start()
     {
-        StartCoroutine(AttackLoop());
+        ScheduleNext();
+    }
+
+    // Every deadline here is a real-time absolute, so any span where Update
+    // doesn't run — a disabled object, a scene load hitch — would otherwise show
+    // up as one enormous `sinceLast` on the frame we come back. Re-stamping on
+    // enable keeps that number honest.
+    void OnEnable()
+    {
+        lastTick = TapInput.Now;
+    }
+
+    // Wind an in-flight attack down without a verdict: no steal, no block, no
+    // event. Used when the attack became unfair through no fault of the player.
+    //
+    // AttacksThrown is deliberately left alone. It's a difficulty counter, not a
+    // score — an attack that got thrown away still happened as far as pacing is
+    // concerned, and rolling it back would let a player who backgrounds the app
+    // repeatedly hold the ramp down.
+    void AbortAttack()
+    {
+        if (animator != null)
+        {
+            animator.speed = 1f;
+            animator.SetBool("isSuccessful", false);
+            animator.SetBool("isAttacking", false);
+        }
+
+        blockedThisAttack = false;
+        lateThisAttack = false;
+        LastBlockElapsed = 0f;
+        LastBlockResult = BlockResult.None;
+
+        ScheduleNext();
     }
 
 #if UNITY_EDITOR
-    // Catches the two ways a measured window can be quietly wrong, at edit time,
+    // Catches the ways a measured window can be quietly wrong, at edit time,
     // instead of as a "this attack feels cheap and I don't know why" playtest note.
     void OnValidate()
     {
@@ -310,41 +308,136 @@ public class DogAttack : MonoBehaviour
                     "difficulty ramps. Either that's intentional (your fastest attack) or the " +
                     "measurement is off.", this);
             }
+
+            if (a.maxDelay > 0f && a.minDelay > a.maxDelay)
+            {
+                Debug.LogWarning(
+                    $"[DogAttack] '{a.name}' has minDelay {a.minDelay}s above maxDelay " +
+                    $"{a.maxDelay}s — the lead-in will always be maxDelay.", this);
+            }
         }
     }
 #endif
 
-    // Main loop: wait a random beat, throw a lunge, wait for it to resolve, repeat.
-    IEnumerator AttackLoop()
+    // ---- The loop -----------------------------------------------------------
+
+    void Update()
     {
-        while (true)
+        double now = TapInput.Now;
+        double sinceLast = now - lastTick;
+        lastTick = now;
+
+        // Paused: push the deadline out by however long this frame took, so the
+        // pause is invisible to the schedule.
+        //
+        // Note this tests for a HARD zero, not a slow clock. A hitstop or
+        // slow-mo effect runs at a small non-zero timeScale and gets no
+        // forgiveness at all — the window keeps closing in real time, which is
+        // exactly the property that stops juice from buying the player extra
+        // milliseconds. A true 0 is a pause menu, and pausing mid-window would
+        // otherwise be an unblockable loss: the player's input is frozen while
+        // their window runs out.
+        if (Time.timeScale <= 0f)
         {
-            // The gap tightens with difficulty on the same scale the windows do,
-            // so a harder run is genuinely relentless and not just twitchier.
-            float gap = Random.Range(minDelay, maxDelay) * CurrentScale();
-            yield return new WaitForSeconds(Mathf.Max(gap, minGapFloor));
-
-            BeginAttack();
-
-            // Don't schedule the next attack until this one fully resolves —
-            // but don't trust it to, either. attackActive is only cleared by
-            // Resolve(), and Resolve() only runs if the clip's Animation Event
-            // fires StartAttackWindow. A missing or misnamed event on ONE clip
-            // would otherwise hang this loop forever and the dog would simply
-            // stop attacking for the rest of the run, silently. That's the kind
-            // of bug you ship. Bail out loudly instead.
-            double bail = TapInput.Now + attackTimeout;
-            while (attackActive && TapInput.Now < bail) yield return null;
-
-            if (attackActive)
+            // Skip the FIRST paused frame. Its `sinceLast` spans the last frame
+            // the player actually played, so crediting it would hand back ~16ms
+            // of window per pause — enough to matter against an 83ms Perfect
+            // band, and enough to farm by tapping pause repeatedly.
+            if (wasPaused)
             {
+                deadline += sinceLast;
+                windowOpenTime += sinceLast;
+            }
+
+            wasPaused = true;
+            return;
+        }
+
+        wasPaused = false;
+
+        // Real time ran on without us: an OS suspend, an alt-tab, a breakpoint,
+        // a long scene load. Every deadline is now far in the past, so carrying
+        // on would resolve an attack the player never saw — they'd come back to
+        // a treat already gone. Throw it away instead.
+        //
+        // This lives in Update rather than OnApplicationPause on purpose. Unity
+        // gives no ordering guarantee between that callback and Update, so a
+        // resume handled there could still lose the race and fire a steal first.
+        // Checked here, the guard runs before anything reads a deadline, whatever
+        // caused the gap.
+        if (sinceLast > maxFrameGap)
+        {
+            if (phase != Phase.Idle) AbortAttack();
+            return;
+        }
+
+        if (now < deadline) return;
+
+        switch (phase)
+        {
+            case Phase.Idle:
+                ScheduleNext();
+                break;
+
+            case Phase.Waiting:
+                BeginAttack();
+                break;
+
+            case Phase.WindingUp:
+                // The clip never called StartAttackWindow. A missing or misnamed
+                // Animation Event on ONE clip would otherwise hang the loop
+                // forever and the dog would simply stop attacking for the rest
+                // of the run, silently. That's the kind of bug you ship.
                 Debug.LogError(
                     $"[DogAttack] '{AttackLabel()}' never fired StartAttackWindow within " +
                     $"{attackTimeout}s. Its clip is missing the lunge Animation Event " +
                     "(or the event's function name is wrong). Forcing a resolve.", this);
                 Resolve();
-            }
+                break;
+
+            case Phase.Windowing:
+                Resolve();
+                break;
         }
+    }
+
+    // Choose the next attack, then wait ITS lead-in.
+    //
+    // The order matters and is the whole reason lead-ins live on the AttackDef:
+    // picking before the wait means the dog knows what's coming for the entire
+    // gap, which is where a tell would go. Picking after would close that door
+    // permanently.
+    void ScheduleNext()
+    {
+        PendingAttack = PickAttack();
+        if (PendingAttack == null)
+        {
+            // Once, not every retry — this is a setup mistake, and a console
+            // filling up a line a second helps nobody find it.
+            if (!warnedNoAttacks)
+            {
+                warnedNoAttacks = true;
+                Debug.LogWarning("[DogAttack] No usable attacks — the list is empty, or every " +
+                                 "entry is null or weighted 0. Retrying once a second.", this);
+            }
+
+            deadline = TapInput.Now + IdleRetryInterval;
+            phase = Phase.Idle;
+            return;
+        }
+
+        warnedNoAttacks = false;
+
+        // Per-attack pacing when it's authored, the dog's default otherwise.
+        float lo = PendingAttack.HasCustomDelay ? PendingAttack.minDelay : minDelay;
+        float hi = PendingAttack.HasCustomDelay ? PendingAttack.maxDelay : maxDelay;
+
+        // The gap tightens with difficulty on the same scale the windows do, so
+        // a harder run is genuinely relentless and not just twitchier.
+        float gap = Mathf.Max(Random.Range(lo, hi) * CurrentScale(), minGapFloor);
+
+        deadline = TapInput.Now + gap;
+        phase = Phase.Waiting;
     }
 
     // Difficulty as one number. Auto-ramps off attacks survived unless you've
@@ -361,23 +454,25 @@ public class DogAttack : MonoBehaviour
     AttackDef PickAttack()
     {
         if (attacks == null || attacks.Count == 0) return null;
-        if (attacks.Count == 1) return attacks[0];
+        if (attacks.Count == 1) return FirstUsableFrom(0);
 
         float total = 0f;
         for (int i = 0; i < attacks.Count; i++)
         {
             if (avoidImmediateRepeat && i == lastAttackIndex) continue;
+            if (attacks[i] == null) continue;
             total += Mathf.Max(0f, attacks[i].weight);
         }
 
         // Everything else is weightless (or the only other option was the repeat)
         // — fall back to allowing the repeat rather than throwing nothing.
-        if (total <= 0f) return attacks[Mathf.Clamp(lastAttackIndex, 0, attacks.Count - 1)];
+        if (total <= 0f) return FirstUsableFrom(Mathf.Clamp(lastAttackIndex, 0, attacks.Count - 1));
 
         float roll = Random.value * total;
         for (int i = 0; i < attacks.Count; i++)
         {
             if (avoidImmediateRepeat && i == lastAttackIndex) continue;
+            if (attacks[i] == null) continue;
 
             // Random.value can return exactly 0, which would otherwise select a
             // weight-0 attack you'd deliberately disabled.
@@ -390,22 +485,51 @@ public class DogAttack : MonoBehaviour
             return attacks[i];
         }
 
-        return attacks[attacks.Count - 1];
+        return FirstUsableFrom(attacks.Count - 1);
+    }
+
+    // The fallbacks above hand back a list slot without having weighed it, so
+    // they're the one place a null entry could slip through. Preferring the
+    // asked-for index and only then scanning keeps their intent while making a
+    // hole in the list a non-event instead of a dog that stops attacking.
+    AttackDef FirstUsableFrom(int preferred)
+    {
+        if (attacks == null) return null;
+
+        if (preferred >= 0 && preferred < attacks.Count &&
+            attacks[preferred] != null && attacks[preferred].weight > 0f)
+        {
+            lastAttackIndex = preferred;
+            return attacks[preferred];
+        }
+
+        // Weight 0 means "disabled without deleting it", and that has to hold
+        // even down here — otherwise the one attack you switched off is the one
+        // the fallback throws.
+        for (int i = 0; i < attacks.Count; i++)
+        {
+            if (attacks[i] == null || attacks[i].weight <= 0f) continue;
+            lastAttackIndex = i;
+            return attacks[i];
+        }
+
+        return null;
     }
 
     // Kick off the lunge animation. The reaction window does NOT start here —
     // it starts when the lunge frame calls StartAttackWindow (see below).
     void BeginAttack()
     {
-        CurrentAttack = PickAttack();
+        CurrentAttack = PendingAttack;
         if (CurrentAttack == null)
         {
-            Debug.LogWarning("DogAttack has no attacks configured — nothing to throw.");
+            // ScheduleNext already refuses to leave a null pending, so this is
+            // unreachable — but going back through it rather than parking in
+            // Idle means even an unreachable path recovers on its own.
+            ScheduleNext();
             return;
         }
 
-        attackActive = true;
-        windowActive = false;
         blockedThisAttack = false;
         lateThisAttack = false;
         LastBlockResult = BlockResult.None;
@@ -436,6 +560,9 @@ public class DogAttack : MonoBehaviour
             if (hasAttackIdParam) animator.SetInteger("attackId", CurrentAttack.attackId);
             animator.SetBool("isAttacking", true);
         }
+
+        deadline = TapInput.Now + attackTimeout;
+        phase = Phase.WindingUp;
     }
 
     // === Call this from an Animation Event on the exact lunge frame. ===
@@ -443,19 +570,18 @@ public class DogAttack : MonoBehaviour
     // dog visually commits is the moment the player can react to.
     public void StartAttackWindow()
     {
-        if (!attackActive || windowActive) return; // ignore stray / double calls
+        if (phase != Phase.WindingUp) return; // ignore stray / double calls
 
-        windowActive = true;
         windowOpenTime = TapInput.Now; // start the clock Perfect/Weak is measured against
+        deadline = windowOpenTime + CurrentWindow;
+        phase = Phase.Windowing;
 
-        // Juice: pop forward as the lunge commits, right on the lunge frame.
-        if (juice != null) juice.Punch(lungeStrength, lungeDuration);
+        if (feedback != null) feedback.OnLunge();
 
-        Debug.Log($"LUNGE — {AttackLabel()}: window {CurrentWindow * 1000f:F0}ms, " +
-                  $"Perfect from {PerfectThreshold * 1000f:F0}ms " +
-                  $"(scale {CurrentScale():F2}, attack #{AttacksThrown})");
-
-        StartCoroutine(WindowTimer());
+        if (verboseLogging)
+            Debug.Log($"LUNGE — {AttackLabel()}: window {CurrentWindow * 1000f:F0}ms, " +
+                      $"Perfect from {PerfectThreshold * 1000f:F0}ms " +
+                      $"(scale {WindowScale:F2}, attack #{AttacksThrown})", this);
     }
 
     // Name of the attack in flight, for logs.
@@ -464,29 +590,9 @@ public class DogAttack : MonoBehaviour
         return CurrentAttack != null ? CurrentAttack.name : "?";
     }
 
-    // Counts the reaction window from the lunge frame, then resolves the attack.
-    //
-    // Deliberately not WaitForSeconds: that accumulates scaled deltaTime, so a
-    // hitstop would pause the window mid-lunge, and it measures on a different
-    // clock than the one taps are stamped with. Polling an absolute real-time
-    // deadline keeps both ends of the subtraction honest.
-    IEnumerator WindowTimer()
-    {
-        double deadline = windowOpenTime + CurrentWindow;
-        while (TapInput.Now < deadline) yield return null;
-        Resolve();
-    }
-
-    // Close the window and report the outcome.
-    //
-    // Idempotent: the watchdog in AttackLoop and the WindowTimer can both reach
-    // for this, and resolving an attack twice would double-fire OnTreatStolen.
+    // Close the window, report the outcome, and line up the next attack.
     void Resolve()
     {
-        if (!attackActive) return;
-
-        windowActive = false;
-
         // Hand the Animator back to normal speed — the compression was for the
         // lunge only. Idle, bark and eat should play at their authored pace.
         if (animator != null) animator.speed = 1f;
@@ -506,20 +612,20 @@ public class DogAttack : MonoBehaviour
             animator.SetBool("isAttacking", false);
         }
 
-        // Log the miss here, since it's only known once the window closes
-        // without a block (SUCCESS is logged by the blocker in HandTap).
+        // The miss is only knowable once the window closes without a block —
+        // the block itself is reported by HandTap.
         if (stolen)
         {
-            Debug.Log("MISS — dog got the treat!");
-            if (eatOnSteal) PlayEat();
+            if (verboseLogging) Debug.Log("MISS — dog got the treat!", this);
+            if (feedback != null) feedback.OnStolen();
             OnTreatStolen?.Invoke();
         }
-        else if (!blockedThisAttack)
+        else if (!blockedThisAttack && verboseLogging)
         {
-            Debug.Log("DENIED — the treat was hidden, so the lunge came up empty.");
+            Debug.Log("DENIED — the treat was hidden, so the lunge came up empty.", this);
         }
 
-        attackActive = false;
+        ScheduleNext();
     }
 
     // Call this from your block input (e.g. the player's tap/block script)
@@ -546,17 +652,26 @@ public class DogAttack : MonoBehaviour
     // the same tap scoring differently on a 60Hz and a 120Hz handset.
     public BlockResult RegisterBlock(double tapTime)
     {
-        if (!windowActive || blockedThisAttack) return BlockResult.None;
+        if (phase != Phase.Windowing || blockedThisAttack) return BlockResult.None;
 
-        // A tap can't predate the lunge it's blocking. Clamping guards against a
-        // stale or bogus driver timestamp handing out a free Weak at elapsed 0.
+        // A tap can't block a lunge that hadn't happened yet.
+        //
+        // The tolerance is for the honest case: a tap and the lunge frame
+        // landing in the same frame, where the OS timestamp can sit a hair
+        // before the event fired. Anything earlier than that genuinely predates
+        // the attack and is a whiff — REJECTED, not clamped. Clamping it to
+        // elapsed 0 would hand out a free Weak, which is exactly the exploit a
+        // paused game creates: unpause, and a tap stamped during the pause would
+        // otherwise save the treat for nothing.
+        if (tapTime < windowOpenTime - PreLungeTolerance) return BlockResult.None;
+
         double stamped = tapTime > windowOpenTime ? tapTime : windowOpenTime;
         float elapsed = (float)(stamped - windowOpenTime);
 
-        // The window is closed by TIME, not by whichever frame happens to run
-        // the resolve coroutine. Without this, a hitched frame that overruns the
-        // deadline would still accept a block — so a player on a stuttering
-        // phone gets a longer window than one on a smooth phone.
+        // The window is closed by TIME, not by whichever frame happens to notice
+        // the deadline. Without this, a hitched frame that overruns the deadline
+        // would still accept a block — so a player on a stuttering phone gets a
+        // longer window than one on a smooth phone.
         if (elapsed > CurrentWindow)
         {
             // Mark it, don't just reject it. The hand shuts its fist the instant
@@ -568,8 +683,11 @@ public class DogAttack : MonoBehaviour
             lateThisAttack = true;
             LastBlockElapsed = elapsed;
             LastBlockResult = BlockResult.Late;
-            Debug.Log($"TOO LATE — tap landed {elapsed * 1000f:F0}ms in, " +
-                      $"{AttackLabel()} window was {CurrentWindow * 1000f:F0}ms.");
+
+            if (verboseLogging)
+                Debug.Log($"TOO LATE — tap landed {elapsed * 1000f:F0}ms in, " +
+                          $"{AttackLabel()} window was {CurrentWindow * 1000f:F0}ms.", this);
+
             return BlockResult.Late;
         }
 
@@ -578,49 +696,8 @@ public class DogAttack : MonoBehaviour
         LastBlockResult = elapsed >= PerfectThreshold ? BlockResult.Perfect : BlockResult.Weak;
 
         // The bark carries the reaction — sound and hop together.
-        if (barkOnBlock) PlayBark();
+        if (feedback != null) feedback.OnBlocked();
 
         return LastBlockResult;
-    }
-
-    // The frustrated yelp when the player swats the lunge away, plus the
-    // enraged little hop that sells it. Public so an Animation Event on the
-    // bark animation can fire it on an exact frame — set barkOnBlock false if
-    // you'd rather drive it that way. Sound and hop live together here so
-    // either route gets both.
-    public void PlayBark()
-    {
-        Play(barkSfx, barkClip, barkVolume);
-        if (hopOnBark && juice != null)
-            juice.Hop(hopScale, hopRiseDuration, hopLandDuration);
-    }
-
-    // The chomp when the dog actually makes off with the treat. Also public for
-    // an Animation Event, paired with eatOnSteal.
-    public void PlayEat()
-    {
-        Play(eatSfx, eatClip, eatVolume);
-    }
-
-    // One place the dog's sounds go out, so every clip gets the same pitch
-    // jitter. Prefers the AudioManager so volume/mixing stays centralised, and
-    // falls back to the assigned clip so the dog still makes noise in a scene
-    // that doesn't have one.
-    void Play(string sfxName, AudioClip fallback, float volume)
-    {
-        if (audioSource == null) return;
-
-        if (AudioManager.Instance != null && !string.IsNullOrEmpty(sfxName))
-        {
-            AudioManager.Instance.PlaySFXFromSourcePitch(
-                sfxName, audioSource, volume, minPitch, maxPitch);
-            return;
-        }
-
-        if (fallback != null)
-        {
-            audioSource.pitch = Random.Range(minPitch, maxPitch);
-            audioSource.PlayOneShot(fallback, volume);
-        }
     }
 }

@@ -58,16 +58,21 @@ public class ScaleJuice : MonoBehaviour
         return Play(Tween.Scale(target, Vector3.Scale(baseScale, multiplier), duration, ease, 2, CycleMode.Yoyo));
     }
 
-    // Additive punch that always resolves back to the current scale. Completes
-    // any in-flight tween first (snaps to its end) so overlapping punches can
-    // never drift the object's scale.
+    // Additive punch that always resolves back to the resting scale.
+    //
+    // PunchScale captures the current scale when it's CREATED, so punching
+    // while another tween is mid-flight would anchor to a half-finished scale
+    // and leave the object permanently the wrong size. So we settle the scale
+    // first — but by stopping and snapping, not by completing.
+    //
+    // The difference matters: Complete() fires the old tween's OnComplete, and
+    // those callbacks do more than set a scale. PopVisibility hangs its
+    // "deactivate the GameObject" on the end of a hide, so a punch landing
+    // during a hide would have instantly switched the object off — the treat
+    // vanishing the moment it got juiced.
     public Tween Punch(Vector3 strength, float duration)
     {
-        // Finish the previous animation BEFORE creating the punch — PunchScale
-        // captures the current scale on creation, so punching mid-tween would
-        // otherwise anchor to a half-finished scale and drift.
-        if (scaleTween.isAlive) scaleTween.Complete();
-        if (scaleSeq.isAlive) scaleSeq.Complete();
+        SnapToRest();
         return Play(Tween.PunchScale(target, strength, duration));
     }
 

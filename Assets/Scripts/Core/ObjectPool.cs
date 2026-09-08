@@ -37,16 +37,46 @@ public class ObjectPool
 
         idle = new Stack<Component>(Mathf.Max(4, prewarm));
         Prewarm(prewarm);
+
+        WarnIfSceneObject(prefab);
+    }
+
+    // Catches the easy Inspector mistake of dragging a prefab's SCENE INSTANCE
+    // into a prefab field instead of the asset from the Project window. Both
+    // look identical in the Inspector, and pooling from an instance mostly
+    // works — which is what makes it hard to spot. The tells are subtle: the
+    // "prefab" is a real object sitting in the scene, so it renders as a stray
+    // duplicate the whole run; Create() switches it off and on again for every
+    // instantiate, so it flickers; and anything that edits an instance at
+    // runtime silently changes what later copies are stamped from.
+    //
+    // A prefab asset lives in no scene, so scene.IsValid() separates them.
+    [System.Diagnostics.Conditional("UNITY_EDITOR")]
+    [System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
+    static void WarnIfSceneObject(Component prefab)
+    {
+        if (prefab == null || !prefab.gameObject.scene.IsValid()) return;
+
+        Debug.LogWarning($"[ObjectPool] '{prefab.name}' is a scene object, not a prefab asset. " +
+                         "Pooling will copy it and toggle it off/on for every instantiate, and " +
+                         "it'll sit visible in the scene. Assign the prefab from the Project " +
+                         "window instead.", prefab);
     }
 
     // Build instances up front — do this on a loading screen or in Start, not
     // mid-gameplay, so the Instantiate cost never lands on a gameplay frame.
+    //
+    // Tops the pool UP to `count` rather than adding `count` more. The
+    // difference matters because prewarming is called from Start: with the old
+    // add-behaviour, every scene reload grew the idle set by another full batch
+    // until it hit maxIdle, so a player retrying a few times paid for objects
+    // nothing would ever spawn.
     public void Prewarm(int count)
     {
-        for (int i = 0; i < count; i++)
-        {
-            if (idle.Count >= maxIdle) return;
+        int target = Mathf.Min(count, maxIdle);
 
+        while (idle.Count < target)
+        {
             Component instance = Create();   // created inactive, parked in the container
             MarkIdle(instance, true);
             idle.Push(instance);

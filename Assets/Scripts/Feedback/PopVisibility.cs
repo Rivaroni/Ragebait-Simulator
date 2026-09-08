@@ -45,8 +45,15 @@ public class PopVisibility : MonoBehaviour
     public Ease yankMoveEase = Ease.InQuad;
 
     bool isShown = true;
-    Vector3 homePosition;      // where the object lives when it's not being flung
-    Quaternion homeRotation;
+
+    // Home is stored in LOCAL space, not world. The treat is parented to the
+    // hand, and the hand moves — recoiling on a block, drifting with the layout
+    // on another aspect ratio. A world-space home would respawn the treat at
+    // whatever screen point the hand happened to occupy when this object first
+    // woke up, so after one recoil the treat would come back detached from the
+    // fingers holding it.
+    Vector3 homeLocalPosition;
+    Quaternion homeLocalRotation;
     Sequence yankSeq;          // active yank motion (position + spin)
 
     public bool IsShown => isShown;
@@ -55,8 +62,8 @@ public class PopVisibility : MonoBehaviour
     {
         if (juice == null) juice = GetComponent<ScaleJuice>();
         isShown = gameObject.activeSelf;
-        homePosition = transform.position;
-        homeRotation = transform.rotation;
+        homeLocalPosition = transform.localPosition;
+        homeLocalRotation = transform.localRotation;
     }
 
     void OnDestroy()
@@ -64,11 +71,12 @@ public class PopVisibility : MonoBehaviour
         if (yankSeq.isAlive) yankSeq.Stop();
     }
 
-    // Re-record where Show() should put the object back.
-    public void SetHome(Vector3 position, Quaternion rotation)
+    // Re-record where Show() should put the object back, in LOCAL space
+    // (relative to the parent), matching what Awake captures.
+    public void SetHome(Vector3 localPosition, Quaternion localRotation)
     {
-        homePosition = position;
-        homeRotation = rotation;
+        homeLocalPosition = localPosition;
+        homeLocalRotation = localRotation;
     }
 
     public void SetShown(bool shown)
@@ -85,8 +93,8 @@ public class PopVisibility : MonoBehaviour
         if (yankSeq.isAlive) yankSeq.Stop();
 
         gameObject.SetActive(true);
-        transform.position = homePosition;   // undo any yank travel/spin
-        transform.rotation = homeRotation;
+        transform.localPosition = homeLocalPosition;   // undo any yank travel/spin
+        transform.localRotation = homeLocalRotation;
         juice.SnapTo(Vector3.zero);          // start collapsed...
 
         if (showDelay > 0f)
