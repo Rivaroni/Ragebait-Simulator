@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: b251862ca723f403e89065383397c7fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4925949183059791047
+    second: lunge-attack_0
+  - first:
+      213: 2284739398708531229
+    second: lunge-attack_1
+  - first:
+      213: 1947941153318790438
+    second: lunge-attack_2
+  - first:
+      213: 2306139924652646326
+    second: lunge-attack_3
+  - first:
+      213: -352293555890134457
+    second: lunge-attack_4
+  - first:
+      213: -5524356661047585506
+    second: lunge-attack_5
+  - first:
+      213: 8854868418527503258
+    second: lunge-attack_6
+  - first:
+      213: 9398699431538430
+    second: lunge-attack_7
+  - first:
+      213: 5090661322914981423
+    second: lunge-attack_8
+  - first:
+      213: -1161245428600395898
+    second: lunge-attack_9
+  - first:
+      213: -7931966930424375544
+    second: lunge-attack_10
+  - first:
+      213: -8012309564948392907
+    second: lunge-attack_11
+  - first:
+      213: 8720701912929736442
+    second: lunge-attack_12
+  - first:
+      213: 2438028079005154915
+    second: lunge-attack_13
+  - first:
+      213: 2384290893441330049
+    second: lunge-attack_14
+  - first:
+      213: -4943784277985521682
+    second: lunge-attack_15
+  - first:
+      213: -1451655192113622935
+    second: lunge-attack_16
+  - first:
+      213: -5916545552520940337
+    second: lunge-attack_17
+  - first:
+      213: 8234917390466538652
+    second: lunge-attack_18
+  - first:
+      213: 2796774918340417691
+    second: lunge-attack_19
+  - first:
+      213: -7743567550680514198
+    second: lunge-attack_20
+  - first:
+      213: -8774110802953346085
+    second: lunge-attack_21
+  - first:
+      213: 6323238400859347679
+    second: lunge-attack_22
+  - first:
+      213: 4527031632997884679
+    second: lunge-attack_23
+  - first:
+      213: -3068397995866820216
+    second: lunge-attack_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lunge-attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2731
+        width: 1290
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933781a115383abb0800000000000000
+      internalID: -4925949183059791047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_1
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 2727
+        width: 73
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d109c58c06605bf10800000000000000
+      internalID: 2284739398708531229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 2718
+        width: 101
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6256ee6882a780b10800000000000000
+      internalID: 1947941153318790438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2655
+        width: 184
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf54430b0e010020800000000000000
+      internalID: 2306139924652646326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1261
+        width: 130
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7426280a0e66c1bf0800000000000000
+      internalID: -352293555890134457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_5
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1649
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1512b5d2ea8553b0800000000000000
+      internalID: -5524356661047585506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_6
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1665
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93282b59efc2ea70800000000000000
+      internalID: 8854868418527503258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_7
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1671
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efea7fc3114612000800000000000000
+      internalID: 9398699431538430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 493
+        width: 598
+        height: 1381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26ea207089a5a640800000000000000
+      internalID: 5090661322914981423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_9
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1646
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6872a3b6f6d62efe0800000000000000
+      internalID: -1161245428600395898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_10
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1635
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807d8e52a1efbe190800000000000000
+      internalID: -7931966930424375544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 637
+        width: 749
+        height: 993
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53459c6d6ee8ec090800000000000000
+      internalID: -8012309564948392907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_12
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1592
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af61f308f28260970800000000000000
+      internalID: 8720701912929736442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 929
+        width: 34
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36eb781ee9d95d120800000000000000
+      internalID: 2438028079005154915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1067
+        width: 26
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18be4c06fe3b61120800000000000000
+      internalID: 2384290893441330049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1220
+        width: 94
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef03887466246bb0800000000000000
+      internalID: -4943784277985521682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1150
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96057b14b4faadbe0800000000000000
+      internalID: -1451655192113622935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 972
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4729cca2534eda0800000000000000
+      internalID: -5916545552520940337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_18
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 874
+        width: 17
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cd1757cbd484270800000000000000
+      internalID: 8234917390466538652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_19
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 477
+        width: 378
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98176468f320d620800000000000000
+      internalID: 2796774918340417691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_20
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 636
+        width: 115
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61427ff652598490800000000000000
+      internalID: -7743567550680514198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_21
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 572
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd36c0246b81c3680800000000000000
+      internalID: -8774110802953346085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 595
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda9459d2d7a0c750800000000000000
+      internalID: 6323238400859347679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_23
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 576
+        width: 103
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703abc3f84f33de30800000000000000
+      internalID: 4527031632997884679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lunge-attack_24
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 514
+        width: 101
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88176d2a74cda65d0800000000000000
+      internalID: -3068397995866820216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lunge-attack_0: -4925949183059791047
+      lunge-attack_1: 2284739398708531229
+      lunge-attack_10: -7931966930424375544
+      lunge-attack_11: -8012309564948392907
+      lunge-attack_12: 8720701912929736442
+      lunge-attack_13: 2438028079005154915
+      lunge-attack_14: 2384290893441330049
+      lunge-attack_15: -4943784277985521682
+      lunge-attack_16: -1451655192113622935
+      lunge-attack_17: -5916545552520940337
+      lunge-attack_18: 8234917390466538652
+      lunge-attack_19: 2796774918340417691
+      lunge-attack_2: 1947941153318790438
+      lunge-attack_20: -7743567550680514198
+      lunge-attack_21: -8774110802953346085
+      lunge-attack_22: 6323238400859347679
+      lunge-attack_23: 4527031632997884679
+      lunge-attack_24: -3068397995866820216
+      lunge-attack_3: 2306139924652646326
+      lunge-attack_4: -352293555890134457
+      lunge-attack_5: -5524356661047585506
+      lunge-attack_6: 8854868418527503258
+      lunge-attack_7: 9398699431538430
+      lunge-attack_8: 5090661322914981423
+      lunge-attack_9: -1161245428600395898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

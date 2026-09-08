@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: ae1b14b773a6f4da39f0678994284113
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5344484443400473056
+    second: tilt-down2_0
+  - first:
+      213: 4700010849029508491
+    second: tilt-down2_1
+  - first:
+      213: 920867147545509154
+    second: tilt-down2_2
+  - first:
+      213: 7237330379303202194
+    second: tilt-down2_3
+  - first:
+      213: 1161660218106448154
+    second: tilt-down2_4
+  - first:
+      213: -2005754058286103934
+    second: tilt-down2_5
+  - first:
+      213: 6909578006153320846
+    second: tilt-down2_6
+  - first:
+      213: -8684049327896801320
+    second: tilt-down2_7
+  - first:
+      213: -5936209467121686770
+    second: tilt-down2_8
+  - first:
+      213: 4800569371213150369
+    second: tilt-down2_9
+  - first:
+      213: -8128210695596105204
+    second: tilt-down2_10
+  - first:
+      213: -5676163986966547434
+    second: tilt-down2_11
+  - first:
+      213: -582306292928397533
+    second: tilt-down2_12
+  - first:
+      213: 4696212874215530793
+    second: tilt-down2_13
+  - first:
+      213: -2117374605796363387
+    second: tilt-down2_14
+  - first:
+      213: -2004819332473954191
+    second: tilt-down2_15
+  - first:
+      213: -4861091230546556736
+    second: tilt-down2_16
+  - first:
+      213: 5696121614136104956
+    second: tilt-down2_17
+  - first:
+      213: 4003831175465116809
+    second: tilt-down2_18
+  - first:
+      213: -6881993750059823927
+    second: tilt-down2_19
+  - first:
+      213: -6838985415339722210
+    second: tilt-down2_20
+  - first:
+      213: 8547192262042121387
+    second: tilt-down2_21
+  - first:
+      213: 8771296118084943066
+    second: tilt-down2_22
+  - first:
+      213: 423738251897768250
+    second: tilt-down2_23
+  - first:
+      213: 3050703610213806271
+    second: tilt-down2_24
+  - first:
+      213: -8273078656263295802
+    second: tilt-down2_25
+  - first:
+      213: 1952842325352291455
+    second: tilt-down2_26
+  - first:
+      213: 1854888405054045945
+    second: tilt-down2_27
+  - first:
+      213: -41586958608411079
+    second: tilt-down2_28
+  - first:
+      213: 4490638566233447316
+    second: tilt-down2_29
+  - first:
+      213: 9047838152794538065
+    second: tilt-down2_30
+  - first:
+      213: 8852843634688066813
+    second: tilt-down2_31
+  - first:
+      213: -5758060261597195435
+    second: tilt-down2_32
+  - first:
+      213: 2434114298114852295
+    second: tilt-down2_33
+  - first:
+      213: -2436073823543342161
+    second: tilt-down2_34
+  - first:
+      213: 5023804491486341979
+    second: tilt-down2_35
+  - first:
+      213: -6140865231868132109
+    second: tilt-down2_36
+  - first:
+      213: -2453952217284965128
+    second: tilt-down2_37
+  - first:
+      213: 5427283970170637409
+    second: tilt-down2_38
+  - first:
+      213: -8723112643138159572
+    second: tilt-down2_39
+  - first:
+      213: 4742031628487239242
+    second: tilt-down2_40
+  - first:
+      213: 4648766668601285340
+    second: tilt-down2_41
+  - first:
+      213: -2753778521478704659
+    second: tilt-down2_42
+  - first:
+      213: -9059708810989467462
+    second: tilt-down2_43
+  - first:
+      213: -4736474793893472050
+    second: tilt-down2_44
+  - first:
+      213: 4117451186263562406
+    second: tilt-down2_45
+  - first:
+      213: -4077894101450882722
+    second: tilt-down2_46
+  - first:
+      213: -1934591508470743921
+    second: tilt-down2_47
+  - first:
+      213: 3777293630460752545
+    second: tilt-down2_48
+  - first:
+      213: 1247515865377850438
+    second: tilt-down2_49
+  - first:
+      213: -8382200288521797535
+    second: tilt-down2_50
+  - first:
+      213: -6468138565171970781
+    second: tilt-down2_51
+  - first:
+      213: -5052542251674376248
+    second: tilt-down2_52
+  - first:
+      213: 3367194268579879625
+    second: tilt-down2_53
+  - first:
+      213: -886504405183859868
+    second: tilt-down2_54
+  - first:
+      213: 5948161400835893279
+    second: tilt-down2_55
+  - first:
+      213: -1378495888344515377
+    second: tilt-down2_56
+  - first:
+      213: 5207196596293932423
+    second: tilt-down2_57
+  - first:
+      213: -3340150287588942800
+    second: tilt-down2_58
+  - first:
+      213: -5167383462914512940
+    second: tilt-down2_59
+  - first:
+      213: -6784284668784711536
+    second: tilt-down2_60
+  - first:
+      213: -2320567127425108135
+    second: tilt-down2_61
+  - first:
+      213: 3440693790760938975
+    second: tilt-down2_62
+  - first:
+      213: 5053626190574936563
+    second: tilt-down2_63
+  - first:
+      213: -1453184066085923564
+    second: tilt-down2_64
+  - first:
+      213: -2844967321946286445
+    second: tilt-down2_65
+  - first:
+      213: -703998323634514967
+    second: tilt-down2_66
+  - first:
+      213: 5580212434556560338
+    second: tilt-down2_67
+  - first:
+      213: -8952489969256577903
+    second: tilt-down2_68
+  - first:
+      213: -4422947889370886876
+    second: tilt-down2_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tilt-down2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2710
+        width: 446
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026738b07b394d5b0800000000000000
+      internalID: -5344484443400473056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_1
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 2679
+        width: 598
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc2e827fac93140800000000000000
+      internalID: 4700010849029508491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2566
+        width: 447
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22df6ceaac397cc00800000000000000
+      internalID: 920867147545509154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_3
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 2631
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29da28c82a9207460800000000000000
+      internalID: 7237330379303202194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_4
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 2539
+        width: 563
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1900f940db0f1010800000000000000
+      internalID: 1161660218106448154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_5
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 2564
+        width: 49
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2820f099f412a24e0800000000000000
+      internalID: -2005754058286103934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_6
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 2566
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89de9c8690c3ef50800000000000000
+      internalID: 6909578006153320846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_7
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 2559
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfcdb6752f0c7780800000000000000
+      internalID: -8684049327896801320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_8
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 2570
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07a6e7e0f85e9da0800000000000000
+      internalID: -5936209467121686770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2413
+        width: 447
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8b7ca986c0f9240800000000000000
+      internalID: 4800569371213150369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_10
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 2382
+        width: 594
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02a67dff6bc23f80800000000000000
+      internalID: -8128210695596105204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_11
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 2411
+        width: 49
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6147efd6de63a31b0800000000000000
+      internalID: -5676163986966547434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_12
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 2413
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f3783038b3be7f0800000000000000
+      internalID: -582306292928397533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_13
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 2403
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921ab3d3abc4c2140800000000000000
+      internalID: 4696212874215530793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_14
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1772
+        width: 303
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583331da3039d92e0800000000000000
+      internalID: -2117374605796363387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_15
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1895
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170ed0960737d24e0800000000000000
+      internalID: -2004819332473954191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_16
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1791
+        width: 104
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8818ee74fe98cb0800000000000000
+      internalID: -4861091230546556736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_17
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1875
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7d100cd60bc0f40800000000000000
+      internalID: 5696121614136104956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 581
+        width: 185
+        height: 1281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984ab3aad37709730800000000000000
+      internalID: 4003831175465116809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1651
+        width: 185
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccc93d852f3e70a0800000000000000
+      internalID: -6881993750059823927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_20
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1735
+        width: 66
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a399ecffa0711a0800000000000000
+      internalID: -6838985415339722210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_21
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1731
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4fcfdc31abd9670800000000000000
+      internalID: 8547192262042121387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_22
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1648
+        width: 97
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc373ad857e9b970800000000000000
+      internalID: 8771296118084943066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_23
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1475
+        width: 303
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a398c1ee1bb61e500800000000000000
+      internalID: 423738251897768250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_24
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1598
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0bbc925c6465a20800000000000000
+      internalID: 3050703610213806271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_25
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1495
+        width: 140
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc6f867bce103d80800000000000000
+      internalID: -8273078656263295802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_26
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1454
+        width: 103
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c98f09fb3e91b10800000000000000
+      internalID: 1952842325352291455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_27
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1473
+        width: 40
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9febc314d23edb910800000000000000
+      internalID: 1854888405054045945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_28
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1466
+        width: 56
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9365bd8a1e04c6ff0800000000000000
+      internalID: -41586958608411079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_29
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1455
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b930bcbf3f15e30800000000000000
+      internalID: 4490638566233447316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_30
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1438
+        width: 66
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1508b8accd0609d70800000000000000
+      internalID: 9047838152794538065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_31
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1458
+        width: 46
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df409a1a16e9bda70800000000000000
+      internalID: 8852843634688066813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_32
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 617
+        width: 754
+        height: 828
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553d43813b24710b0800000000000000
+      internalID: -5758060261597195435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_33
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 999
+        width: 8
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5c5d1ce06b7c120800000000000000
+      internalID: 2434114298114852295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_34
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 425
+        width: 163
+        height: 594
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab421da3c3513ed0800000000000000
+      internalID: -2436073823543342161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_35
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 649
+        width: 192
+        height: 763
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b2e08519328b540800000000000000
+      internalID: 5023804491486341979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_36
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 676
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f404f87b9347caa0800000000000000
+      internalID: -6140865231868132109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_37
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 604
+        width: 239
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc82f0c57fc1fdd0800000000000000
+      internalID: -2453952217284965128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_38
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 612
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c41311406915b40800000000000000
+      internalID: 5427283970170637409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_39
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 595
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cf702a44741f680800000000000000
+      internalID: -8723112643138159572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_40
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 575
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4626a944a41fc140800000000000000
+      internalID: 4742031628487239242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_41
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 587
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdad7a5a7acb38040800000000000000
+      internalID: 4648766668601285340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_42
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 525
+        width: 114
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1592d560d98c9d0800000000000000
+      internalID: -2753778521478704659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_43
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 558
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab80f7836d2754280800000000000000
+      internalID: -9059708810989467462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_44
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 573
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec853661549a44eb0800000000000000
+      internalID: -4736474793893472050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_45
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 564
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a81049e900242930800000000000000
+      internalID: 4117451186263562406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_46
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 533
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e510c5b9be86867c0800000000000000
+      internalID: -4077894101450882722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_47
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 431
+        width: 169
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c3d10e543f625e0800000000000000
+      internalID: -1934591508470743921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_48
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 507
+        width: 113
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a275ff3b84ab6430800000000000000
+      internalID: 3777293630460752545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_49
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 488
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644c287e111105110800000000000000
+      internalID: 1247515865377850438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_50
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 414
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1604b769f317cab80800000000000000
+      internalID: -8382200288521797535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_51
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 429
+        width: 70
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7be0ae3e8c36a0800000000000000
+      internalID: -6468138565171970781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_52
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 420
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7eb447793c1e9b0800000000000000
+      internalID: -5052542251674376248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_53
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 387
+        width: 117
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca5f6cd85daabe20800000000000000
+      internalID: 3367194268579879625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_54
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 422
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463723db0f082b3f0800000000000000
+      internalID: -886504405183859868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_55
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 380
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f186383874d1c8250800000000000000
+      internalID: 5948161400835893279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_56
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 287
+        width: 202
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc73ea0b499edce0800000000000000
+      internalID: -1378495888344515377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_57
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 363
+        width: 113
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78519b527bda34840800000000000000
+      internalID: 5207196596293932423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_58
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 281
+        width: 124
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c97d3a20765a1d0800000000000000
+      internalID: -3340150287588942800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_59
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 335
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7a0c25e14c948b0800000000000000
+      internalID: -5167383462914512940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_60
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 134
+        width: 169
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09865f5d90169d1a0800000000000000
+      internalID: -6784284668784711536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_61
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 278
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957b0641e70bbcfd0800000000000000
+      internalID: -2320567127425108135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_62
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 261
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdda23be5cccfbf20800000000000000
+      internalID: 3440693790760938975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_63
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 276
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f164dcbe36122640800000000000000
+      internalID: 5053626190574936563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_64
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 210
+        width: 113
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415d0bb8ac045dbe0800000000000000
+      internalID: -1453184066085923564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_65
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 267
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3961cc14b45a488d0800000000000000
+      internalID: -2844967321946286445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_66
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 235
+        width: 134
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e35b4d2145ea36f0800000000000000
+      internalID: -703998323634514967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_67
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 128
+        width: 124
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d326fcd4a5e07d40800000000000000
+      internalID: 5580212434556560338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_68
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 125
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194c6372ecd52c380800000000000000
+      internalID: -8952489969256577903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilt-down2_69
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 0
+        width: 96
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d0cf114588e92c0800000000000000
+      internalID: -4422947889370886876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tilt-down2_0: -5344484443400473056
+      tilt-down2_1: 4700010849029508491
+      tilt-down2_10: -8128210695596105204
+      tilt-down2_11: -5676163986966547434
+      tilt-down2_12: -582306292928397533
+      tilt-down2_13: 4696212874215530793
+      tilt-down2_14: -2117374605796363387
+      tilt-down2_15: -2004819332473954191
+      tilt-down2_16: -4861091230546556736
+      tilt-down2_17: 5696121614136104956
+      tilt-down2_18: 4003831175465116809
+      tilt-down2_19: -6881993750059823927
+      tilt-down2_2: 920867147545509154
+      tilt-down2_20: -6838985415339722210
+      tilt-down2_21: 8547192262042121387
+      tilt-down2_22: 8771296118084943066
+      tilt-down2_23: 423738251897768250
+      tilt-down2_24: 3050703610213806271
+      tilt-down2_25: -8273078656263295802
+      tilt-down2_26: 1952842325352291455
+      tilt-down2_27: 1854888405054045945
+      tilt-down2_28: -41586958608411079
+      tilt-down2_29: 4490638566233447316
+      tilt-down2_3: 7237330379303202194
+      tilt-down2_30: 9047838152794538065
+      tilt-down2_31: 8852843634688066813
+      tilt-down2_32: -5758060261597195435
+      tilt-down2_33: 2434114298114852295
+      tilt-down2_34: -2436073823543342161
+      tilt-down2_35: 5023804491486341979
+      tilt-down2_36: -6140865231868132109
+      tilt-down2_37: -2453952217284965128
+      tilt-down2_38: 5427283970170637409
+      tilt-down2_39: -8723112643138159572
+      tilt-down2_4: 1161660218106448154
+      tilt-down2_40: 4742031628487239242
+      tilt-down2_41: 4648766668601285340
+      tilt-down2_42: -2753778521478704659
+      tilt-down2_43: -9059708810989467462
+      tilt-down2_44: -4736474793893472050
+      tilt-down2_45: 4117451186263562406
+      tilt-down2_46: -4077894101450882722
+      tilt-down2_47: -1934591508470743921
+      tilt-down2_48: 3777293630460752545
+      tilt-down2_49: 1247515865377850438
+      tilt-down2_5: -2005754058286103934
+      tilt-down2_50: -8382200288521797535
+      tilt-down2_51: -6468138565171970781
+      tilt-down2_52: -5052542251674376248
+      tilt-down2_53: 3367194268579879625
+      tilt-down2_54: -886504405183859868
+      tilt-down2_55: 5948161400835893279
+      tilt-down2_56: -1378495888344515377
+      tilt-down2_57: 5207196596293932423
+      tilt-down2_58: -3340150287588942800
+      tilt-down2_59: -5167383462914512940
+      tilt-down2_6: 6909578006153320846
+      tilt-down2_60: -6784284668784711536
+      tilt-down2_61: -2320567127425108135
+      tilt-down2_62: 3440693790760938975
+      tilt-down2_63: 5053626190574936563
+      tilt-down2_64: -1453184066085923564
+      tilt-down2_65: -2844967321946286445
+      tilt-down2_66: -703998323634514967
+      tilt-down2_67: 5580212434556560338
+      tilt-down2_68: -8952489969256577903
+      tilt-down2_69: -4422947889370886876
+      tilt-down2_7: -8684049327896801320
+      tilt-down2_8: -5936209467121686770
+      tilt-down2_9: 4800569371213150369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

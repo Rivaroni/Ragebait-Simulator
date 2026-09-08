@@ -1,10 +1,28 @@
 fileFormatVersion: 2
-guid: dca5eef1aef814cb886f291e27ac40f1
+guid: 53678e21c27a548e49de0169b2b849c6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2051071901639245570
-    second: awur-head@2x_0
+      213: 1784638454866995560
+    second: awurr_0
+  - first:
+      213: 4744130787822208537
+    second: awurr_1
+  - first:
+      213: -6773622481729541758
+    second: awurr_2
+  - first:
+      213: 6371747540817480620
+    second: awurr_3
+  - first:
+      213: -2523979822059167722
+    second: awurr_4
+  - first:
+      213: 2002859649992202180
+    second: awurr_5
+  - first:
+      213: 5328132100585145366
+    second: awurr_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,8 +92,8 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
+    textureFormat: -1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,13 +157,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: awur-head@2x_0
+      name: awurr_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1142
-        height: 1064
+        x: 313
+        y: 648
+        width: 610
+        height: 1059
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +172,140 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ef00206f8f02983e0800000000000000
-      internalID: -2051071901639245570
+      spriteID: 86969d2283f44c810800000000000000
+      internalID: 1784638454866995560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_1
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 0
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9160328e0d986d140800000000000000
+      internalID: 4744130787822208537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 0
+        width: 20
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28929e5bd324ff1a0800000000000000
+      internalID: -6773622481729541758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_3
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab05e021aefc6850800000000000000
+      internalID: 6371747540817480620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_4
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 0
+        width: 41
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610e8e579b509fcd0800000000000000
+      internalID: -2523979822059167722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_5
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 0
+        width: 116
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c79fb47d369bcb10800000000000000
+      internalID: 2002859649992202180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awurr_6
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614cbb37ae351f940800000000000000
+      internalID: 5328132100585145366
       vertices: []
       indices: 
       edges: []
@@ -174,7 +324,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      awur-head@2x_0: -2051071901639245570
+      awurr_0: 1784638454866995560
+      awurr_1: 4744130787822208537
+      awurr_2: -6773622481729541758
+      awurr_3: 6371747540817480620
+      awurr_4: -2523979822059167722
+      awurr_5: 2002859649992202180
+      awurr_6: 5328132100585145366
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

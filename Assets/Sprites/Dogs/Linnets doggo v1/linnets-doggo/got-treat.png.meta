@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 8910456a67b084c169a1f7b738d12afb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4008458635071525041
+    second: got-treat_0
+  - first:
+      213: 4699318834349972881
+    second: got-treat_1
+  - first:
+      213: -2561402013163332951
+    second: got-treat_2
+  - first:
+      213: 7343774016106437201
+    second: got-treat_3
+  - first:
+      213: -6035038878608973555
+    second: got-treat_4
+  - first:
+      213: 2166052935584881720
+    second: got-treat_5
+  - first:
+      213: 2761121887038264799
+    second: got-treat_6
+  - first:
+      213: -4425666922463948219
+    second: got-treat_7
+  - first:
+      213: -1093860281580238425
+    second: got-treat_8
+  - first:
+      213: 1524494250860918014
+    second: got-treat_9
+  - first:
+      213: -5457844046920390246
+    second: got-treat_10
+  - first:
+      213: -8053989610853644740
+    second: got-treat_11
+  - first:
+      213: -569987967242766861
+    second: got-treat_12
+  - first:
+      213: 8070362767309833004
+    second: got-treat_13
+  - first:
+      213: 41071594889848087
+    second: got-treat_14
+  - first:
+      213: 529574863056421800
+    second: got-treat_15
+  - first:
+      213: 3506205311280542393
+    second: got-treat_16
+  - first:
+      213: 2719323783070546306
+    second: got-treat_17
+  - first:
+      213: 7877982965160518675
+    second: got-treat_18
+  - first:
+      213: -4672606471450119422
+    second: got-treat_19
+  - first:
+      213: -4710213237514991450
+    second: got-treat_20
+  - first:
+      213: -8007692298914415819
+    second: got-treat_21
+  - first:
+      213: -2167424439480314389
+    second: got-treat_22
+  - first:
+      213: 2265260756389326937
+    second: got-treat_23
+  - first:
+      213: -6617735635165293398
+    second: got-treat_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: got-treat_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2731
+        width: 1290
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fe6bfeb181f58c0800000000000000
+      internalID: -4008458635071525041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_1
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 2727
+        width: 73
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d9bbfe495573140800000000000000
+      internalID: 4699318834349972881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 2718
+        width: 101
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aadd6e9072147cd0800000000000000
+      internalID: -2561402013163332951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2655
+        width: 184
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a94c40f835ae560800000000000000
+      internalID: 7343774016106437201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1261
+        width: 130
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0127da6d1c3f3ca0800000000000000
+      internalID: -6035038878608973555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_5
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1649
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c9a3e2bad5f0e10800000000000000
+      internalID: 2166052935584881720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_6
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1665
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5d87a2ab9715620800000000000000
+      internalID: 2761121887038264799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_7
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1671
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5421758d16fd492c0800000000000000
+      internalID: -4425666922463948219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 493
+        width: 598
+        height: 1381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a940829ed3d1d0f0800000000000000
+      internalID: -1093860281580238425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_9
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1646
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4b0bca177182510800000000000000
+      internalID: 1524494250860918014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_10
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1635
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9964d791c7d144b0800000000000000
+      internalID: -5457844046920390246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 637
+        width: 749
+        height: 993
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36c16cee1b7a3090800000000000000
+      internalID: -8053989610853644740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_12
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1592
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f57f36b6fef618f0800000000000000
+      internalID: -569987967242766861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 929
+        width: 34
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c238a02ad20bfff60800000000000000
+      internalID: 8070362767309833004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1067
+        width: 26
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715a4cfd56ae19000800000000000000
+      internalID: 41071594889848087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1220
+        width: 94
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3447a388d695700800000000000000
+      internalID: 529574863056421800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1150
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2f678672b88a030800000000000000
+      internalID: 3506205311280542393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 972
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289f037b29afcb520800000000000000
+      internalID: 2719323783070546306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_18
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 874
+        width: 17
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314a8f874c7345d60800000000000000
+      internalID: 7877982965160518675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_19
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 477
+        width: 378
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2033606bb21972fb0800000000000000
+      internalID: -4672606471450119422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_20
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 636
+        width: 115
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a883992406f1aeb0800000000000000
+      internalID: -4710213237514991450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_21
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 572
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b339cd746fed090800000000000000
+      internalID: -8007692298914415819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 595
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5964fa4f2cbe1e0800000000000000
+      internalID: -2167424439480314389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_23
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 576
+        width: 103
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950f734f7a2df6f10800000000000000
+      internalID: 2265260756389326937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: got-treat_24
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 514
+        width: 101
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4578880841924a0800000000000000
+      internalID: -6617735635165293398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      got-treat_0: -4008458635071525041
+      got-treat_1: 4699318834349972881
+      got-treat_10: -5457844046920390246
+      got-treat_11: -8053989610853644740
+      got-treat_12: -569987967242766861
+      got-treat_13: 8070362767309833004
+      got-treat_14: 41071594889848087
+      got-treat_15: 529574863056421800
+      got-treat_16: 3506205311280542393
+      got-treat_17: 2719323783070546306
+      got-treat_18: 7877982965160518675
+      got-treat_19: -4672606471450119422
+      got-treat_2: -2561402013163332951
+      got-treat_20: -4710213237514991450
+      got-treat_21: -8007692298914415819
+      got-treat_22: -2167424439480314389
+      got-treat_23: 2265260756389326937
+      got-treat_24: -6617735635165293398
+      got-treat_3: 7343774016106437201
+      got-treat_4: -6035038878608973555
+      got-treat_5: 2166052935584881720
+      got-treat_6: 2761121887038264799
+      got-treat_7: -4425666922463948219
+      got-treat_8: -1093860281580238425
+      got-treat_9: 1524494250860918014
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
