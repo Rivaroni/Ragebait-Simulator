@@ -721,8 +721,15 @@ public class DogAttack : MonoBehaviour
         LastBlockElapsed = elapsed;
         LastBlockResult = elapsed >= PerfectThreshold ? BlockResult.Perfect : BlockResult.Weak;
 
-        // The bark carries the reaction — sound and hop together.
-        if (feedback != null) feedback.OnBlocked();
+        // The bark carries the reaction — sound, hop and camera shake together.
+        // The grade goes with it: a Perfect and a Weak are the same event to
+        // this script and very different events to the player, and the feedback
+        // is the only thing that can express the difference.
+        //
+        // Fired AFTER LastBlockResult is assigned above, and passed by value
+        // rather than read back, so a shake can never be graded against a
+        // verdict that has already moved on.
+        if (feedback != null) feedback.OnBlocked(LastBlockResult);
 
         // Last, after the verdict is fully recorded. Subscribers read
         // LastBlockElapsed and CurrentWindow off this object, so every field

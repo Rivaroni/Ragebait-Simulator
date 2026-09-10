@@ -155,6 +155,26 @@ public class HandTap : MonoBehaviour
     public Vector3 weakScaleUp = new Vector3(1.18f, 0.88f, 1f);
     public float weakScaleDuration = 0.12f;
 
+    [Header("Whiff Shake")]
+    // Tapping at nothing. The dog's shakes are all impacts, and this one
+    // deliberately isn't — it's a mostly-horizontal wobble at a low frequency,
+    // which reads as the world lurching rather than as anything being hit. That
+    // difference is the point: it's the one shake in the game that isn't a
+    // reward, and it shouldn't share a vocabulary with the ones that are.
+    //
+    // The stun is long (0.9s and up) and completely silent otherwise — input
+    // simply stops answering. This is what makes the punish land in the body at
+    // the moment it starts, so the dead input that follows reads as a
+    // consequence instead of as the game dropping taps.
+    //
+    // Kept modest on purpose. It fires on the player's mistake, and the next
+    // second is one they have to spend watching helplessly; blurring the read
+    // with a violent shake would turn a fair punish into an unfair one. Zero the
+    // amplitude to switch it off.
+    [Tooltip("Camera shake when a tap catches nothing at all. Wobbly and " +
+             "horizontal rather than punchy, so it can't be confused with a block.")]
+    public ShakeProfile whiffShake = new ShakeProfile(0.3f, 0.2f, 26f, new Vector3(1f, 0.25f, 0f));
+
     // Raised when a tap caught nothing at all — the whiff that earns a stun.
     //
     // It has to come from here rather than from DogAttack, which deliberately
@@ -431,6 +451,7 @@ public class HandTap : MonoBehaviour
                               $"(difficulty {(dog != null ? dog.DifficultyT : 0f):F2}), treat exposed.", this);
                 React(stunnedOutcome);
                 if (juice != null) juice.ScaleTo(closeSquash, closeDuration);
+                ScreenShake.Play(whiffShake);
 
                 // Last, once the punish is fully applied — a listener that reads
                 // IsStunned or StunRemaining off this object has to see the
