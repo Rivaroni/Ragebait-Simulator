@@ -280,14 +280,35 @@ public class GameManager : MonoBehaviour
         Run.Apply(result);
     }
 
-    // Tapped at nothing. The stun is the hand's business; the multiplier is
-    // this class's, and a whiff wipes it outright rather than halving it like a
-    // Weak — a Weak is at least a save, a whiff is a gift to the dog.
+    // Tapped at nothing. The multiplier wipes outright rather than halving like
+    // a Weak — a Weak is at least a save, a whiff is a gift to the dog — and it
+    // costs a heart. Out of hearts ends the run exactly like the dog getting the
+    // treat for real: force the steal and let the usual OnTreatStolen pipeline
+    // (yank, "You lost!", EndRun) take it from there.
     void HandleWhiffed()
     {
         if (Current != State.Playing || Run == null) return;
 
         Run.ClearCombo();
+
+        if (Run.LoseLife())
+        {
+            if (hand != null)
+            {
+                // Locked now, not on EndRun: the forced attack plays out for
+                // real (see DogAttack.ForceSteal), and a tap landing during it
+                // must not look like it blocked a loss that was already
+                // decided.
+                hand.InputLocked = true;
+
+                // Quicker reopen too — the dog is about to take the treat, and
+                // it has to come back into view well before the usual
+                // reopenDelay for that to read.
+                hand.UseQuickReopen();
+            }
+
+            if (dog != null) dog.ForceSteal();
+        }
     }
 
     void HandleTreatStolen()

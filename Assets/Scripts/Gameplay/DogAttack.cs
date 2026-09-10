@@ -295,6 +295,12 @@ public class DogAttack : MonoBehaviour
         LastBlockElapsed = 0f;
         LastBlockResult = BlockResult.None;
 
+        // A forced loss thrown away here didn't happen as far as the run is
+        // concerned — no OnTreatStolen fired, so the game is still Playing.
+        // Clear the flag rather than leave it stuck true, or the next whiff's
+        // ForceSteal would see one "already in flight" and no-op forever.
+        forcedLoss = false;
+
         ScheduleNext();
     }
 
@@ -628,8 +634,12 @@ public class DogAttack : MonoBehaviour
         // ...unless the fist only shut because of a tap that missed the window.
         // That fist closed too late to have protected anything, so it doesn't
         // get to claim the save.
-        bool guarded = !lateThisAttack && IsTreatProtected != null && IsTreatProtected.Invoke();
-        bool stolen = !blockedThisAttack && !guarded;
+        //
+        // forcedLoss overrides both: out of hearts already decided the run is
+        // over, and it can't be un-decided by a lucky block on the attack this
+        // happens to land during.
+        bool guarded = !forcedLoss && !lateThisAttack && IsTreatProtected != null && IsTreatProtected.Invoke();
+        bool stolen = forcedLoss || (!blockedThisAttack && !guarded);
 
         if (animator != null)
         {
@@ -651,6 +661,43 @@ public class DogAttack : MonoBehaviour
         }
 
         ScheduleNext();
+    }
+
+    // True while a forced loss is in flight. Set by ForceSteal, read by
+    // Resolve() — the attack has to actually play out (lunge, window, the
+    // works) so the player sees a real bite, but whatever happens during it,
+    // Resolve() steals the treat regardless. Out of hearts already decided
+    // this; a lucky block on the lunge it happens to land during doesn't get
+    // to undecide it.
+    bool forcedLoss;
+
+    // Used when lives run out from whiffing rather than from a lunge landing.
+    // Doesn't snap straight to the eat pose — it plays a full attack (or lets
+    // the one already in flight finish) so the kill reads the same as a real
+    // steal, and OnTreatStolen (and the game-over beat behind it) only fires
+    // once that animation resolves.
+    public void ForceSteal()
+    {
+        if (forcedLoss) return; // one forced loss at a time
+
+        forcedLoss = true;
+
+        switch (phase)
+        {
+            case Phase.Idle:
+            case Phase.Waiting:
+                // Nothing lunging yet — start one now instead of waiting out
+                // whatever's left of the lead-in.
+                if (PendingAttack == null) PendingAttack = PickAttack();
+                if (PendingAttack != null) BeginAttack();
+                else Resolve(); // no attacks configured at all — bare steal
+                break;
+
+            case Phase.WindingUp:
+            case Phase.Windowing:
+                // Already mid-attack — let it play out; Resolve() steals it.
+                break;
+        }
     }
 
     // Call this from your block input (e.g. the player's tap/block script)
@@ -761,6 +808,7 @@ public class DogAttack : MonoBehaviour
 
         blockedThisAttack = false;
         lateThisAttack = false;
+        forcedLoss = false;
         LastBlockElapsed = 0f;
         LastBlockResult = BlockResult.None;
 

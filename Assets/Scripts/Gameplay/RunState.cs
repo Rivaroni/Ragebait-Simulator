@@ -41,6 +41,10 @@ public class RunState
 
         [Tooltip("How much a Perfect adds to the multiplier.")]
         public int comboPerPerfect = 1;
+
+        [Tooltip("Hearts the run starts with. A whiff costs one; hitting 0 ends " +
+                 "the run exactly like the dog stealing the treat.")]
+        public int startingLives = 3;
     }
 
     readonly Config config;
@@ -57,6 +61,10 @@ public class RunState
     // which stops climbing at the cap while this keeps counting.
     public int PerfectStreak { get; private set; }
     public int BestStreak { get; private set; }
+
+    // Hearts left. Only a whiff costs one — a real steal ends the run outright
+    // regardless of how many are left, so this never gets read there.
+    public int Lives { get; private set; }
 
     // ---- Events ------------------------------------------------------------
     // Fired AFTER the state has settled, always, so a handler that reads Score
@@ -85,6 +93,9 @@ public class RunState
     // streak is the same beat as losing all of it, only smaller.
     public event Action OnComboReset;
 
+    // Lives left, every time a whiff spends one.
+    public event Action<int> OnLivesChanged;
+
     // Points that were just awarded, and the multiplier they were awarded at —
     // this is what a floating "+400 x4" popup wants, and it can't be derived
     // from the total after the fact.
@@ -93,6 +104,7 @@ public class RunState
     public RunState(Config config = null)
     {
         this.config = config ?? new Config();
+        Lives = this.config.startingLives;
     }
 
     // The single entry point for scoring. Takes the dog's verdict directly, so
@@ -226,5 +238,16 @@ public class RunState
         Combo = 1;
         OnComboChanged?.Invoke(Combo);
         OnComboReset?.Invoke();
+    }
+
+    // Spend one heart on a whiff. Returns true once that was the last one — the
+    // caller's cue to end the run exactly like a stolen treat.
+    public bool LoseLife()
+    {
+        if (Lives <= 0) return true;
+
+        Lives--;
+        OnLivesChanged?.Invoke(Lives);
+        return Lives <= 0;
     }
 }
