@@ -25,7 +25,17 @@ public class ScoreHUD : MonoBehaviour
     public TMP_Text finalScoreLabel;
 
     [Header("Juice")]
-    [Tooltip("Optional pop on the score label each time it changes.")]
+    [Tooltip("Optional. The streak ramp — size, colour and shake climbing with " +
+             "Perfects in a row. Left empty, this looks for one on the score " +
+             "label and then on the combo label.\n\n" +
+             "The combo label is the better home: it's the number the player can " +
+             "lose, so it's the one worth watching build.\n\n" +
+             "Whichever object it's on, it owns that object's pop — the pop has " +
+             "to grow with the streak and only the heat knows how hot things are.")]
+    public ScoreHeat scoreHeat;
+
+    [Tooltip("Optional pop on the score label each time it changes. Ignored if " +
+             "Score Heat is on this same object, since the heat pops it better.")]
     public ScaleJuice scoreJuice;
 
     public Vector3 scorePop = new Vector3(1.15f, 1.15f, 1f);
@@ -46,6 +56,25 @@ public class ScoreHUD : MonoBehaviour
     {
         if (manager == null) manager = FindFirstObjectByType<GameManager>();
 
+        // Found off either label rather than requiring a drag, because there are
+        // two sensible places for the heat to live and picking between them is a
+        // design decision, not a wiring one: the score is the bigger number, the
+        // combo is the one with something to lose.
+        //
+        // Both are checked because checking only one is a trap with no error
+        // message. Drop ScoreHeat on the label this didn't look at and everything
+        // still compiles, still runs, and simply never does anything — the label
+        // updates normally and the streak ramp is silently absent, which reads as
+        // a broken feature rather than an unset reference.
+        if (scoreHeat == null && scoreLabel != null)
+            scoreHeat = scoreLabel.GetComponent<ScoreHeat>();
+
+        if (scoreHeat == null && comboLabel != null)
+            scoreHeat = comboLabel.GetComponent<ScoreHeat>();
+
+        if (scoreJuice == null && scoreLabel != null)
+            scoreJuice = scoreLabel.GetComponent<ScaleJuice>();
+
         // Complain loudly. Every method below null-guards on `manager`, which
         // means a missing one isn't an exception — it's a HUD that silently
         // never updates, and you'd go looking at the scoring code first.
@@ -61,6 +90,8 @@ public class ScoreHUD : MonoBehaviour
         manager.OnStateChanged += HandleStateChanged;
         manager.OnRunEnded += HandleRunEnded;
 
+        if (scoreHeat != null) scoreHeat.OnCooled += HandleHeatCooled;
+
         // The manager starts its run in Start(), which may already have happened
         // by the time this enables — depending on script execution order, the
         // OnStateChanged that announced it is already gone. Bind to whatever run
@@ -75,6 +106,11 @@ public class ScoreHUD : MonoBehaviour
             manager.OnStateChanged -= HandleStateChanged;
             manager.OnRunEnded -= HandleRunEnded;
         }
+
+        // Outside the guard above on purpose. Detaching a handler that was never
+        // attached is a no-op, whereas failing to detach one that was is a HUD
+        // that keeps being told about a heat it no longer draws.
+        if (scoreHeat != null) scoreHeat.OnCooled -= HandleHeatCooled;
 
         Bind(null);   // drop the run subscription too, or it outlives this object
     }
@@ -96,6 +132,7 @@ public class ScoreHUD : MonoBehaviour
         {
             subscribed.OnScoreChanged -= HandleScoreChanged;
             subscribed.OnComboChanged -= HandleComboChanged;
+            subscribed.OnStreakChanged -= HandleStreakChanged;
         }
 
         subscribed = run;
@@ -104,6 +141,19 @@ public class ScoreHUD : MonoBehaviour
         {
             subscribed.OnScoreChanged += HandleScoreChanged;
             subscribed.OnComboChanged += HandleComboChanged;
+            subscribed.OnStreakChanged += HandleStreakChanged;
+
+            // Heat first, numbers second. The combo's visibility now depends on
+            // whether the heat has anything left to show, so settling the heat
+            // afterwards would have Redraw decide with the OLD run's answer —
+            // and a retry started while the last death was still cooling would
+            // open with the combo label pinned visible at x1.
+            //
+            // Snapped, not tweened, and pointedly not the same call the break
+            // uses. A retry is a new run, not a lost streak — cooling down from
+            // the last run's heat over half a second would open every retry by
+            // replaying the death the player just had.
+            if (scoreHeat != null) scoreHeat.SnapToStreak(subscribed.PerfectStreak);
 
             // Paint the opening values by hand. The events only fire on CHANGE,
             // so a fresh run at 0 / x1 would otherwise leave the labels showing
@@ -116,12 +166,40 @@ public class ScoreHUD : MonoBehaviour
     {
         SetScore(score);
 
-        if (scoreJuice != null) scoreJuice.PopAndReturn(scorePop, scorePopDuration);
+        // The heat pops at a size that grows with the streak — and it's told here
+        // rather than off the streak event because the two don't always come as a
+        // pair. A Weak pays out while breaking the streak, and a Weak from cold
+        // moves the score without touching the streak at all; both would go
+        // unpopped if this lived on the other event.
+        if (scoreHeat != null) scoreHeat.Pop();
+
+        if (scoreJuice == null) return;
+
+        // Both can run, as long as they aren't fighting over one transform. With
+        // the heat on the combo label and a plain pop on the score, these are two
+        // different objects and there's no reason the score shouldn't still have
+        // its own small kick.
+        //
+        // On the SAME object they'd be a real conflict: ScaleJuice allows one
+        // animation at a time, so whichever was called second would cancel the
+        // first — and the loser would be the heat's pop, the one that actually
+        // knows how hot the run is. So the heat wins there, silently.
+        if (scoreHeat != null && scoreHeat.gameObject == scoreJuice.gameObject) return;
+
+        scoreJuice.PopAndReturn(scorePop, scorePopDuration);
     }
 
     void HandleComboChanged(int combo)
     {
         SetCombo(combo);
+    }
+
+    // Perfects in a row moved. Everything about how that looks belongs to
+    // ScoreHeat — this only passes the number along, the same way DogAttack
+    // hands a verdict to DogFeedback and stops caring.
+    void HandleStreakChanged(int streak)
+    {
+        if (scoreHeat != null) scoreHeat.SetStreak(streak);
     }
 
     void HandleRunEnded(int finalScore)
@@ -140,11 +218,32 @@ public class ScoreHUD : MonoBehaviour
         if (scoreLabel != null) scoreLabel.text = score.ToString("N0");
     }
 
+    // The heat finished cooling, so whatever it was keeping on screen can go.
+    // Re-runs the visibility decision with the same number it already has —
+    // SetCombo is idempotent and the only input that changed is the heat.
+    void HandleHeatCooled()
+    {
+        if (subscribed != null) SetCombo(subscribed.Combo);
+    }
+
     void SetCombo(int combo)
     {
         if (comboLabel == null) return;
 
-        bool show = !hideComboAtOne || combo > 1;
+        // Hidden at x1 — unless the heat lives on this very label and hasn't
+        // finished dying yet.
+        //
+        // Those two collide exactly once and it's the worst possible moment: the
+        // streak breaking is what drops the multiplier back to x1, so the hide
+        // and the death animation are triggered by the same mistake, on the same
+        // frame. Without this the label would blink out at the instant it flashed
+        // white, and the player would never see the thing they were playing not
+        // to see. ScoreHeat says when it's safe, and calls back when it is.
+        bool heatBusy = scoreHeat != null
+                        && scoreHeat.gameObject == comboLabel.gameObject
+                        && !scoreHeat.IsCold;
+
+        bool show = !hideComboAtOne || combo > 1 || heatBusy;
         comboLabel.enabled = show;
 
         // Only write the string when it's actually visible — a hidden label

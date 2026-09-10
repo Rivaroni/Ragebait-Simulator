@@ -4591,6 +4591,7 @@ MonoBehaviour:
   scoreLabel: {fileID: 579411673}
   comboLabel: {fileID: 1699920540}
   finalScoreLabel: {fileID: 1843731755}
+  scoreHeat: {fileID: 1699920542}
   scoreJuice: {fileID: 0}
   scorePop: {x: 1.15, y: 1.15, z: 1}
   scorePopDuration: 0.12
@@ -4717,6 +4718,8 @@ GameObject:
   - component: {fileID: 1699920539}
   - component: {fileID: 1699920541}
   - component: {fileID: 1699920540}
+  - component: {fileID: 1699920543}
+  - component: {fileID: 1699920542}
   m_Layer: 5
   m_Name: Combo
   m_TagString: Untagged
@@ -4845,6 +4848,125 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1699920538}
   m_CullTransparentMesh: 1
+--- !u!114 &1699920542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1699920538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ab5dcbe2c993454dadaa4ec6636b204, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreHeat
+  label: {fileID: 1699920540}
+  juice: {fileID: 1699920543}
+  streakForMaxHeat: 20
+  heatCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1.9
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.35
+      outSlope: 0.35
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  baseFontSize: 0
+  maxSizeMultiplier: 1.5
+  heatGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 0.86, b: 0.32, a: 1}
+    key2: {r: 1, g: 0.55, b: 0.14, a: 0}
+    key3: {r: 1, g: 0.26, b: 0.2, a: 0}
+    key4: {r: 1, g: 0.6, b: 0.86, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 16384
+    ctime2: 32768
+    ctime3: 51117
+    ctime4: 65535
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 5
+    m_NumAlphaKeys: 2
+  riseDuration: 0.16
+  riseEase: 27
+  popCold: {x: 1.12, y: 1.12, z: 1}
+  popHot: {x: 1.3, y: 1.3, z: 1}
+  popDuration: 0.1
+  pulseFromHeat: 0.45
+  pulseAmount: 0.05
+  pulseRateAtStart: 1.3
+  pulseRateAtMax: 3.4
+  pulseBrighten: 0.35
+  shakeFromHeat: 0.2
+  shakeAtStart: 0.012
+  shakeAtMax: 0.07
+  shakeTiltAtMax: 2.5
+  shakeHzAtStart: 11
+  shakeHzAtMax: 26
+  shakeAxisBias: {x: 1, y: 0.7, z: 0}
+  milestones: 050000000a0000000f00000014000000
+  milestoneBonus: {x: 1.25, y: 1.25, z: 1}
+  streakSfx: 
+  streakVolume: 0.45
+  streakMinPitch: 1
+  streakMaxPitch: 1.9
+  breakSfx: 
+  breakVolume: 0.5
+  breakBeatFromHeat: 0.3
+  breakFlash: {r: 0.62, g: 0.66, b: 0.72, a: 1}
+  breakDuration: 0.4
+  breakEase: 5
+  breakSquash: {x: 0.86, y: 0.66, z: 1}
+  breakSquashDuration: 0.09
+  useUnscaledTime: 1
+--- !u!114 &1699920543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1699920538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d5c3336b1694d6fb76f30580bae45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleJuice
+  target: {fileID: 0}
+  returnDuration: 0.32
+  returnEase: 27
+  useUnscaledTime: 0
 --- !u!1 &1704323166
 GameObject:
   m_ObjectHideFlags: 0
@@ -5585,7 +5707,7 @@ MonoBehaviour:
   attacks:
   - name: Direct Lunge
     attackId: 0
-    attackWindow: 0.26
+    attackWindow: 0.3
     weight: 1
     minDelay: 0
     maxDelay: 0
@@ -5628,8 +5750,8 @@ MonoBehaviour:
   hopLandDuration: 0.24
   hopOnBark: 1
   perfectShake:
-    duration: 0.22
-    amplitude: 0.55
+    duration: 0.15
+    amplitude: 0.35
     frequency: 65
     axisBias: {x: 0, y: 0, z: 0}
   weakShake:

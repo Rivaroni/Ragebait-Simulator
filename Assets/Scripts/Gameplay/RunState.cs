@@ -66,6 +66,16 @@ public class RunState
     public event Action<int> OnScoreChanged;   // new total
     public event Action<int> OnComboChanged;   // new multiplier
 
+    // Perfects in a row, every time the number moves — including the drop to 0.
+    //
+    // Deliberately NOT folded into OnComboChanged. Combo stops climbing at the
+    // cap and stops firing with it, which is right for a multiplier readout and
+    // useless for anything that wants to keep escalating past x10. This is the
+    // number the score's heat is built on, so it has to keep counting to 20 and
+    // beyond, and it has to announce the fall as loudly as the climb — the fall
+    // is the beat the player is playing not to hear.
+    public event Action<int> OnStreakChanged;  // perfects in a row, 0 when broken
+
     // The multiplier went DOWN. Fired alongside OnComboChanged rather than
     // instead of it, so a listener that just paints the number can ignore this
     // one while the sting (sound, shake, red flash) subscribes here and doesn't
@@ -123,6 +133,13 @@ public class RunState
         PerfectStreak++;
         if (PerfectStreak > BestStreak) BestStreak = PerfectStreak;
 
+        // Streak first, score second. Not cosmetic ordering: the score's pop is
+        // fired off OnScoreChanged and its size is read off the current heat, so
+        // announcing the score first would make every pop one Perfect behind —
+        // the twentieth Perfect would pop at nineteen's size, and the ceiling the
+        // player just reached would never actually be seen.
+        OnStreakChanged?.Invoke(PerfectStreak);
+
         OnScoreChanged?.Invoke(Score);
         OnScored?.Invoke(awarded, Combo);
 
@@ -145,7 +162,18 @@ public class RunState
         // dominant strategy and delete the choice.
         Score += config.weakPoints;
 
-        PerfectStreak = 0;
+        // Same order as AddPerfect, for the same reason and the opposite effect:
+        // the heat has to be gone BEFORE the score pops, so a flinch's ten points
+        // arrive on a cold label. A Weak that popped hot would look like a reward.
+        //
+        // Guarded so a Weak from a standing start doesn't announce a fall from 0
+        // to 0 — the deflate is a real beat with a sound and a squash on it, and
+        // playing it when nothing was lost would teach the player to ignore it.
+        if (PerfectStreak != 0)
+        {
+            PerfectStreak = 0;
+            OnStreakChanged?.Invoke(0);
+        }
 
         OnScoreChanged?.Invoke(Score);
         OnScored?.Invoke(config.weakPoints, 1);
@@ -182,7 +210,16 @@ public class RunState
     // didn't do.
     public void ClearCombo()
     {
-        PerfectStreak = 0;
+        // Announced before the early-out below, and on its own terms. The streak
+        // and the multiplier are not the same number — with a low maxCombo the
+        // combo can already be sitting at the cap while the streak is still
+        // climbing, and letting the "nothing to lose" test speak for both would
+        // silently swallow the loss of a twenty-Perfect run.
+        if (PerfectStreak != 0)
+        {
+            PerfectStreak = 0;
+            OnStreakChanged?.Invoke(0);
+        }
 
         if (Combo == 1) return;   // nothing to lose — don't fire a sting for it
 
