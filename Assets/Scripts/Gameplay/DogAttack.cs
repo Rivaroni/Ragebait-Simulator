@@ -158,6 +158,17 @@ public class DogAttack : MonoBehaviour
     // exactly one source whether the player tapped late or never tapped at all.
     public event System.Action<BlockResult> OnBlockResolved;
 
+    // Raised when an attack resolves BLOCKED — the dog didn't get the treat,
+    // isAttacking/isSuccessful both went back to false, and the Animator is on
+    // its way to the idle state. This is the "stop howling" cue for anything
+    // that started a reaction on OnBlockResolved and needs to know when the
+    // dog is done being mid-attack, not just what the verdict was.
+    //
+    // Not raised on a steal — the dog plays the eat pose there, never idle, so
+    // a listener still waiting on this would hold its reaction well past the
+    // moment the run actually ended.
+    public event System.Action OnAttackSettled;
+
     // Optional veto, supplied by whoever owns the treat (the hand). If it
     // returns true when the window closes, there was nothing on offer — the
     // treat was tucked inside a closed fist — so the lunge comes up empty
@@ -655,9 +666,12 @@ public class DogAttack : MonoBehaviour
             if (feedback != null) feedback.OnStolen();
             OnTreatStolen?.Invoke();
         }
-        else if (!blockedThisAttack && verboseLogging)
+        else
         {
-            Debug.Log("DENIED — the treat was hidden, so the lunge came up empty.", this);
+            if (!blockedThisAttack && verboseLogging)
+                Debug.Log("DENIED — the treat was hidden, so the lunge came up empty.", this);
+
+            OnAttackSettled?.Invoke();
         }
 
         ScheduleNext();
