@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using PrimeTween;
 
 // Score and combo readout. Subscribes; never polls.
 //
@@ -41,6 +42,13 @@ public class ScoreHUD : MonoBehaviour
     public Vector3 scorePop = new Vector3(1.15f, 1.15f, 1f);
     public float scorePopDuration = 0.12f;
 
+    [Tooltip("How long the score label takes to COUNT UP to a new total instead " +
+             "of snapping straight there. This is most of the 'watch the number " +
+             "climb' feel a casual high-score game runs on — the pop above is the " +
+             "hit, this is the payoff ticking in right after it.")]
+    public float countUpDuration = 0.35f;
+    public Ease countUpEase = Ease.OutQuad;
+
     [Header("Format")]
     [Tooltip("Hide the combo label entirely while the multiplier is x1. One less " +
              "thing on screen during the part of the run where nothing is at stake.")]
@@ -51,6 +59,16 @@ public class ScoreHUD : MonoBehaviour
     // live subscription to an object that never goes away, and the labels start
     // getting written several times per event.
     RunState subscribed;
+
+    // The value currently painted on the label — NOT necessarily the run's real
+    // Score, while a count-up is mid-flight. The next count-up starts from here,
+    // so a Perfect landing while the last one is still ticking up continues the
+    // climb from wherever it visually is rather than snapping ahead first.
+    int displayedScore;
+
+    // The single active count-up. Targets `this`, so PrimeTween kills it on its
+    // own if this HUD is ever destroyed mid-tween — no OnDisable teardown needed.
+    Tween countUpTween;
 
     void Awake()
     {
@@ -209,12 +227,38 @@ public class ScoreHUD : MonoBehaviour
 
     void Redraw(int score, int combo)
     {
-        SetScore(score);
+        // Snapped, not counted up — same reasoning as ScoreHeat.SnapToStreak
+        // above: a fresh run opening at 0 is not a loss of whatever the last
+        // run ended on, so it shouldn't visually count DOWN to get there.
+        SnapScore(score);
         SetCombo(combo);
     }
 
+    // Count the label up (or down) from whatever it's currently showing to the
+    // new total, instead of snapping. Restarting mid-flight continues from the
+    // painted value (see displayedScore), so a fast run of Perfects reads as one
+    // climb, not a stutter of little jumps.
     void SetScore(int score)
     {
+        if (scoreLabel == null) return;
+
+        if (countUpTween.isAlive) countUpTween.Stop();
+
+        countUpTween = Tween.Custom(this, displayedScore, score, countUpDuration,
+            (hud, v) =>
+            {
+                hud.displayedScore = Mathf.RoundToInt((float)v);
+                hud.scoreLabel.text = hud.displayedScore.ToString("N0");
+            }, countUpEase);
+    }
+
+    // Paint the label immediately with no tween — for a fresh run's opening
+    // value, where there's nothing to animate FROM yet.
+    void SnapScore(int score)
+    {
+        if (countUpTween.isAlive) countUpTween.Stop();
+
+        displayedScore = score;
         if (scoreLabel != null) scoreLabel.text = score.ToString("N0");
     }
 
@@ -230,20 +274,9 @@ public class ScoreHUD : MonoBehaviour
     {
         if (comboLabel == null) return;
 
-        // Hidden at x1 — unless the heat lives on this very label and hasn't
-        // finished dying yet.
-        //
-        // Those two collide exactly once and it's the worst possible moment: the
-        // streak breaking is what drops the multiplier back to x1, so the hide
-        // and the death animation are triggered by the same mistake, on the same
-        // frame. Without this the label would blink out at the instant it flashed
-        // white, and the player would never see the thing they were playing not
-        // to see. ScoreHeat says when it's safe, and calls back when it is.
-        bool heatBusy = scoreHeat != null
-                        && scoreHeat.gameObject == comboLabel.gameObject
-                        && !scoreHeat.IsCold;
-
-        bool show = !hideComboAtOne || combo > 1 || heatBusy;
+        // Hidden at x1, no exceptions — x1 isn't a multiplier worth reading,
+        // it's the absence of one, break animation or not.
+        bool show = !hideComboAtOne || combo > 1;
         comboLabel.enabled = show;
 
         // Only write the string when it's actually visible — a hidden label

@@ -1,4 +1,5 @@
 using UnityEngine;
+using PrimeTween;
 
 // Drives one flower's "isHowling" bool off the dog's Perfect blocks. Fully
 // self-contained: drop this on any flower with an Animator that declares
@@ -11,6 +12,14 @@ public class FlowerHowl : MonoBehaviour
 {
     [Tooltip("Left empty, this finds the scene's DogAttack on Awake.")]
     public DogAttack dog;
+
+    [Header("Bounce")]
+    [Tooltip("Jolt on the flower itself the instant the howl lands — the " +
+             "sound is loud enough to startle the thing standing next to it.")]
+    public Vector3 bounceStrength = new Vector3(0f, 0.12f, 0f);
+
+    [Min(0.01f)] public float bounceDuration = 0.35f;
+    [Min(0.01f)] public float bounceFrequency = 18f;
 
     // Cached hash — SetBool with a string re-hashes the name every call.
     static readonly int IsHowlingHash = Animator.StringToHash("isHowling");
@@ -48,7 +57,12 @@ public class FlowerHowl : MonoBehaviour
     // for. Late and None never reach here as Perfect, so no extra filtering.
     void HandleBlockResolved(BlockResult result)
     {
-        if (result == BlockResult.Perfect) animator.SetBool(IsHowlingHash, true);
+        if (result != BlockResult.Perfect) return;
+
+        animator.SetBool(IsHowlingHash, true);
+
+        if (bounceStrength != Vector3.zero)
+            Tween.PunchLocalPosition(transform, bounceStrength, bounceDuration, bounceFrequency);
     }
 
     // Fired once the dog is blocked and back on its way to idle — see

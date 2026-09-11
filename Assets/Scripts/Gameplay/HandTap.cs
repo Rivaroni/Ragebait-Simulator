@@ -28,6 +28,11 @@ public class HandTap : MonoBehaviour
         public Color color = Color.white;
         [Tooltip("Flash the hand when this outcome fires.")]
         public bool flash = false;
+        [Tooltip("Colour of the flash itself — separate from the popup text " +
+                 "colour above, so a red 'TOO EARLY!' can still flash white if " +
+                 "that reads better. White is reserved for Perfect; everything " +
+                 "else that punishes rather than rewards flashes red.")]
+        public Color flashColor = Color.white;
     }
 
     [Header("Hand Sprites")]
@@ -97,7 +102,8 @@ public class HandTap : MonoBehaviour
     {
         text = "PERFECT!",
         color = new Color32(0xFF, 0xC3, 0x12, 0xFF),  // gold
-        flash = true
+        flash = true,
+        flashColor = Color.white   // the one flash that's a reward, not a warning
     };
     // Blocked, but flinched early. Saves the treat, scores less.
     public Outcome weakOutcome = new Outcome
@@ -113,7 +119,8 @@ public class HandTap : MonoBehaviour
     {
         text = "TOO EARLY!",
         color = new Color32(0xFF, 0x52, 0x52, 0xFF),
-        flash = true
+        flash = true,
+        flashColor = new Color32(0xFF, 0x52, 0x52, 0xFF)  // red, not the reward white
     };
     public Outcome lostOutcome = new Outcome
     {
@@ -127,11 +134,17 @@ public class HandTap : MonoBehaviour
     public Vector3 closeSquash = new Vector3(1.15f, 0.8f, 1f);
     public float closeDuration = 0.08f;
     // Confident pop on a Perfect block, then straight back.
-    public Vector3 perfectScaleUp = new Vector3(1.4f, 0.75f, 1f);
-    public float perfectScaleDuration = 0.15f;
+    public Vector3 perfectScaleUp = new Vector3(1.55f, 0.68f, 1f);
+    public float perfectScaleDuration = 0.14f;
     // Smaller, flatter pop on a Weak block — it landed, it just wasn't clean.
     public Vector3 weakScaleUp = new Vector3(1.18f, 0.88f, 1f);
     public float weakScaleDuration = 0.12f;
+
+    [Header("Perfect Shake")]
+    [Tooltip("Camera shake on a Perfect block — a hard, fast snap, the opposite " +
+             "shape of the whiff's slow wobble below. Reads as an impact you " +
+             "landed rather than one you took.")]
+    public ShakeProfile perfectShake = new ShakeProfile(0.12f, 0.18f, 55f, new Vector3(0.3f, 1f, 0f));
 
     [Header("Whiff Shake")]
     // Tapping at nothing. The dog's shakes are all impacts, and this one
@@ -371,6 +384,7 @@ public class HandTap : MonoBehaviour
                     Debug.Log($"PERFECT — blocked at {dog.LastBlockElapsed * 1000f:F0}ms into the window.", this);
                 React(perfectOutcome);
                 if (juice != null) juice.PopAndReturn(perfectScaleUp, perfectScaleDuration);
+                ScreenShake.Play(perfectShake);
                 break;
 
             case BlockResult.Weak:
@@ -510,7 +524,7 @@ public class HandTap : MonoBehaviour
             popups.Pop(outcome.text, outcome.color);
 
         if (outcome.flash && flasher != null)
-            flasher.Flash();
+            flasher.Flash(outcome.flashColor);
     }
 
     // Juicy pop out / pop in when the treat has a PopVisibility, plain
