@@ -1,0 +1,1612 @@
+fileFormatVersion: 2
+guid: 32226e03c0c644d9c84236224eb1e2ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1750565361174908390
+    second: PounceHead2_0
+  - first:
+      213: 1699189243859359905
+    second: PounceHead2_1
+  - first:
+      213: -157772294268544846
+    second: PounceHead2_2
+  - first:
+      213: 7755287291655057579
+    second: PounceHead2_3
+  - first:
+      213: 9151622788198216906
+    second: PounceHead2_4
+  - first:
+      213: -1361380031434481842
+    second: PounceHead2_5
+  - first:
+      213: -978442130200365785
+    second: PounceHead2_6
+  - first:
+      213: 5825754138582986799
+    second: PounceHead2_7
+  - first:
+      213: -2844292558088487022
+    second: PounceHead2_8
+  - first:
+      213: 3965363171228287428
+    second: PounceHead2_9
+  - first:
+      213: 8786040833909298611
+    second: PounceHead2_10
+  - first:
+      213: -6989243822168488264
+    second: PounceHead2_11
+  - first:
+      213: -4647239406126216274
+    second: PounceHead2_12
+  - first:
+      213: 5419164606834260199
+    second: PounceHead2_13
+  - first:
+      213: -3527536107893829859
+    second: PounceHead2_14
+  - first:
+      213: -8976282009146283779
+    second: PounceHead2_15
+  - first:
+      213: 7007325285766200540
+    second: PounceHead2_16
+  - first:
+      213: 6618906840863283245
+    second: PounceHead2_17
+  - first:
+      213: -5295254074159291416
+    second: PounceHead2_18
+  - first:
+      213: -2278502924417598036
+    second: PounceHead2_19
+  - first:
+      213: -4658211734827538631
+    second: PounceHead2_20
+  - first:
+      213: -6264332883174376877
+    second: PounceHead2_21
+  - first:
+      213: -9080721959061663256
+    second: PounceHead2_22
+  - first:
+      213: -1156776554850422276
+    second: PounceHead2_23
+  - first:
+      213: -1555659935686079400
+    second: PounceHead2_24
+  - first:
+      213: -8360913892728690434
+    second: PounceHead2_25
+  - first:
+      213: 3023898317923744166
+    second: PounceHead2_26
+  - first:
+      213: -4457233082471784695
+    second: PounceHead2_27
+  - first:
+      213: 7613127518752113629
+    second: PounceHead2_28
+  - first:
+      213: 1850474821676527020
+    second: PounceHead2_29
+  - first:
+      213: 7322505637619637770
+    second: PounceHead2_30
+  - first:
+      213: 977431112608576598
+    second: PounceHead2_31
+  - first:
+      213: -3325465023271467910
+    second: PounceHead2_32
+  - first:
+      213: 2998594935642425050
+    second: PounceHead2_33
+  - first:
+      213: -8301937150250503649
+    second: PounceHead2_34
+  - first:
+      213: -7856077330300004339
+    second: PounceHead2_35
+  - first:
+      213: 562101700924732138
+    second: PounceHead2_36
+  - first:
+      213: -8948978951752576043
+    second: PounceHead2_37
+  - first:
+      213: -6922414133738653820
+    second: PounceHead2_38
+  - first:
+      213: 7168343459380718288
+    second: PounceHead2_39
+  - first:
+      213: -4087579170258149452
+    second: PounceHead2_40
+  - first:
+      213: -5686082785533234628
+    second: PounceHead2_41
+  - first:
+      213: 4459105460413617998
+    second: PounceHead2_42
+  - first:
+      213: 8959491190538196225
+    second: PounceHead2_43
+  - first:
+      213: 6519266504057050071
+    second: PounceHead2_44
+  - first:
+      213: 8751706116965607259
+    second: PounceHead2_45
+  - first:
+      213: 6335371032812520779
+    second: PounceHead2_46
+  - first:
+      213: 8689795705674540213
+    second: PounceHead2_47
+  - first:
+      213: 7717425846838299390
+    second: PounceHead2_48
+  - first:
+      213: -6258562413017589912
+    second: PounceHead2_49
+  - first:
+      213: -6226533466503736778
+    second: PounceHead2_50
+  - first:
+      213: -5106089625517876799
+    second: PounceHead2_51
+  - first:
+      213: -1424623536283580575
+    second: PounceHead2_52
+  - first:
+      213: 2365069903190595728
+    second: PounceHead2_53
+  - first:
+      213: -8237923669362382848
+    second: PounceHead2_54
+  - first:
+      213: 7956673860140662198
+    second: PounceHead2_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PounceHead2_0
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1433
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed0feccbe14b4810800000000000000
+      internalID: 1750565361174908390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_1
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1435
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8d6665d9bb49710800000000000000
+      internalID: 1699189243859359905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_2
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1439
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b899bc2fea7fcdf0800000000000000
+      internalID: -157772294268544846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_3
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1425
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba07336d3b050ab60800000000000000
+      internalID: 7755287291655057579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_4
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 1370
+        width: 59
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4bce04078110f70800000000000000
+      internalID: 9151622788198216906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_5
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1396
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f990603186b1de0800000000000000
+      internalID: -1361380031434481842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_6
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1315
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725712c0110eb62f0800000000000000
+      internalID: -978442130200365785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_7
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1199
+        width: 231
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20300bd58c39d050800000000000000
+      internalID: 5825754138582986799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_8
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1300
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f39d5fcfa0788d0800000000000000
+      internalID: -2844292558088487022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_9
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1243
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c18a7a7bccc70730800000000000000
+      internalID: 3965363171228287428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_10
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1229
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b59d3786994ee970800000000000000
+      internalID: 8786040833909298611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_11
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 1202
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6cd0b36c7310f90800000000000000
+      internalID: -6989243822168488264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_12
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1200
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab46abd160b18fb0800000000000000
+      internalID: -4647239406126216274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_13
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1159
+        width: 100
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8b9b97f7db43b40800000000000000
+      internalID: 5419164606834260199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_14
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fcf9c799cab0fc0800000000000000
+      internalID: -3527536107893829859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_15
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1129
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df82b113217dd6380800000000000000
+      internalID: -8976282009146283779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_16
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1149
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcf4b398350f3160800000000000000
+      internalID: 7007325285766200540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_17
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1134
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d281f0b04b41bdb50800000000000000
+      internalID: 6618906840863283245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_18
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 1126
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3ab4a997a7386b0800000000000000
+      internalID: -5295254074159291416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_19
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 362
+        width: 793
+        height: 760
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad766a89a12160e0800000000000000
+      internalID: -2278502924417598036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_20
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1089
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9376c018b15ba5fb0800000000000000
+      internalID: -4658211734827538631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_21
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 995
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab79fbe6e9019a0800000000000000
+      internalID: -6264332883174376877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_22
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 921
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e15a0e6d7bcaf180800000000000000
+      internalID: -9080721959061663256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_23
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 891
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1f3ab2add42ffe0800000000000000
+      internalID: -1156776554850422276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_24
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 846
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ccf1ed78f296ae0800000000000000
+      internalID: -1555659935686079400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_25
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 834
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef82742dc1118fb80800000000000000
+      internalID: -8360913892728690434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_26
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 817
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9feb4bf7b07f920800000000000000
+      internalID: 3023898317923744166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_27
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 809
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f562e702ab422c0800000000000000
+      internalID: -4457233082471784695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_28
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 805
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd388f8642347a960800000000000000
+      internalID: 7613127518752113629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_29
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 738
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad65dbcb053ea910800000000000000
+      internalID: 1850474821676527020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_30
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 756
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e1d14c414ce9560800000000000000
+      internalID: 7322505637619637770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_31
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 714
+        width: 37
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654f2731b68809d00800000000000000
+      internalID: 977431112608576598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_32
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 731
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a740bee2e2399d1d0800000000000000
+      internalID: -3325465023271467910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_33
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 714
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6804ce4362d9920800000000000000
+      internalID: 2998594935642425050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_34
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 664
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1233bbb52899cc80800000000000000
+      internalID: -8301937150250503649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_35
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 695
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0818779a4b99f290800000000000000
+      internalID: -7856077330300004339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_36
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 702
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2f243d48cfcc700800000000000000
+      internalID: 562101700924732138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_37
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 666
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3175e9e07dec380800000000000000
+      internalID: -8948978951752576043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_38
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 640
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4873d5a9505aeef90800000000000000
+      internalID: -6922414133738653820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_39
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 643
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dae16495621b7360800000000000000
+      internalID: 7168343459380718288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_40
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 592
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf1a7dc6600647c0800000000000000
+      internalID: -4087579170258149452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_41
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 569
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32f3dc25d9f611b0800000000000000
+      internalID: -5686082785533234628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_42
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 280
+        width: 86
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4755f77acce1ed30800000000000000
+      internalID: 4459105460413617998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_43
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 392
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1055544b4c1865c70800000000000000
+      internalID: 8959491190538196225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_44
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 353
+        width: 46
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d35c6a4856197a50800000000000000
+      internalID: 6519266504057050071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_45
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 375
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b572958485e447970800000000000000
+      internalID: 8751706116965607259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_46
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 384
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45071b5362cbe750800000000000000
+      internalID: 6335371032812520779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_47
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 391
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4227f572b589870800000000000000
+      internalID: 8689795705674540213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_48
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 391
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa07354bedc91b60800000000000000
+      internalID: 7717425846838299390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_49
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 371
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867997705ae1529a0800000000000000
+      internalID: -6258562413017589912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_50
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 376
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63296f24dc8e699a0800000000000000
+      internalID: -6226533466503736778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_51
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 381
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c913bfe9868329b0800000000000000
+      internalID: -5106089625517876799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_52
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 349
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16708251178ba3ce0800000000000000
+      internalID: -1424623536283580575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_53
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 320
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09894a8db8a62d020800000000000000
+      internalID: 2365069903190595728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_54
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 318
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0086fd0b1140dad80800000000000000
+      internalID: -8237923669362382848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceHead2_55
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 250
+        width: 55
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdf15338b8cb6e60800000000000000
+      internalID: 7956673860140662198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PounceHead2_0: 1750565361174908390
+      PounceHead2_1: 1699189243859359905
+      PounceHead2_10: 8786040833909298611
+      PounceHead2_11: -6989243822168488264
+      PounceHead2_12: -4647239406126216274
+      PounceHead2_13: 5419164606834260199
+      PounceHead2_14: -3527536107893829859
+      PounceHead2_15: -8976282009146283779
+      PounceHead2_16: 7007325285766200540
+      PounceHead2_17: 6618906840863283245
+      PounceHead2_18: -5295254074159291416
+      PounceHead2_19: -2278502924417598036
+      PounceHead2_2: -157772294268544846
+      PounceHead2_20: -4658211734827538631
+      PounceHead2_21: -6264332883174376877
+      PounceHead2_22: -9080721959061663256
+      PounceHead2_23: -1156776554850422276
+      PounceHead2_24: -1555659935686079400
+      PounceHead2_25: -8360913892728690434
+      PounceHead2_26: 3023898317923744166
+      PounceHead2_27: -4457233082471784695
+      PounceHead2_28: 7613127518752113629
+      PounceHead2_29: 1850474821676527020
+      PounceHead2_3: 7755287291655057579
+      PounceHead2_30: 7322505637619637770
+      PounceHead2_31: 977431112608576598
+      PounceHead2_32: -3325465023271467910
+      PounceHead2_33: 2998594935642425050
+      PounceHead2_34: -8301937150250503649
+      PounceHead2_35: -7856077330300004339
+      PounceHead2_36: 562101700924732138
+      PounceHead2_37: -8948978951752576043
+      PounceHead2_38: -6922414133738653820
+      PounceHead2_39: 7168343459380718288
+      PounceHead2_4: 9151622788198216906
+      PounceHead2_40: -4087579170258149452
+      PounceHead2_41: -5686082785533234628
+      PounceHead2_42: 4459105460413617998
+      PounceHead2_43: 8959491190538196225
+      PounceHead2_44: 6519266504057050071
+      PounceHead2_45: 8751706116965607259
+      PounceHead2_46: 6335371032812520779
+      PounceHead2_47: 8689795705674540213
+      PounceHead2_48: 7717425846838299390
+      PounceHead2_49: -6258562413017589912
+      PounceHead2_5: -1361380031434481842
+      PounceHead2_50: -6226533466503736778
+      PounceHead2_51: -5106089625517876799
+      PounceHead2_52: -1424623536283580575
+      PounceHead2_53: 2365069903190595728
+      PounceHead2_54: -8237923669362382848
+      PounceHead2_55: 7956673860140662198
+      PounceHead2_6: -978442130200365785
+      PounceHead2_7: 5825754138582986799
+      PounceHead2_8: -2844292558088487022
+      PounceHead2_9: 3965363171228287428
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

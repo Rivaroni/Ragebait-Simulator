@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: efcd4ba4042fe443fb6b58c1c2c99dcf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 769262335646723845
+    second: PounceTail1_0
+  - first:
+      213: 6679237519926416601
+    second: PounceTail1_1
+  - first:
+      213: 3640215573901850550
+    second: PounceTail1_2
+  - first:
+      213: 4938108661432431769
+    second: PounceTail1_3
+  - first:
+      213: 8162510639633093631
+    second: PounceTail1_4
+  - first:
+      213: -1641919306908954682
+    second: PounceTail1_5
+  - first:
+      213: -8517473576630270829
+    second: PounceTail1_6
+  - first:
+      213: 800812292163819804
+    second: PounceTail1_7
+  - first:
+      213: 6727986533299161973
+    second: PounceTail1_8
+  - first:
+      213: -131007921448526232
+    second: PounceTail1_9
+  - first:
+      213: -713856809802353383
+    second: PounceTail1_10
+  - first:
+      213: -9092606248169447249
+    second: PounceTail1_11
+  - first:
+      213: 143160537492278934
+    second: PounceTail1_12
+  - first:
+      213: -274322437931992205
+    second: PounceTail1_13
+  - first:
+      213: -7089302895838493124
+    second: PounceTail1_14
+  - first:
+      213: -1645091502356502450
+    second: PounceTail1_15
+  - first:
+      213: 8246963363867199100
+    second: PounceTail1_16
+  - first:
+      213: -1463175884070755161
+    second: PounceTail1_17
+  - first:
+      213: 6102599672238984746
+    second: PounceTail1_18
+  - first:
+      213: -8114598398235514099
+    second: PounceTail1_19
+  - first:
+      213: 2052740472298970610
+    second: PounceTail1_20
+  - first:
+      213: -1693233590087189501
+    second: PounceTail1_21
+  - first:
+      213: 7925175369963467787
+    second: PounceTail1_22
+  - first:
+      213: 427829390287761635
+    second: PounceTail1_23
+  - first:
+      213: 6096631916453767780
+    second: PounceTail1_24
+  - first:
+      213: 4365660151999670950
+    second: PounceTail1_25
+  - first:
+      213: -4018161793883933150
+    second: PounceTail1_26
+  - first:
+      213: -2213772951743235812
+    second: PounceTail1_27
+  - first:
+      213: 7413222656428758191
+    second: PounceTail1_28
+  - first:
+      213: -2636477461410088370
+    second: PounceTail1_29
+  - first:
+      213: -4635128004403015335
+    second: PounceTail1_30
+  - first:
+      213: 729571824503297390
+    second: PounceTail1_31
+  - first:
+      213: 7286889931693700162
+    second: PounceTail1_32
+  - first:
+      213: -772473785920752797
+    second: PounceTail1_33
+  - first:
+      213: -9073503530450260308
+    second: PounceTail1_34
+  - first:
+      213: 5083405282506054115
+    second: PounceTail1_35
+  - first:
+      213: -4955622315308678352
+    second: PounceTail1_36
+  - first:
+      213: -3500847840445922997
+    second: PounceTail1_37
+  - first:
+      213: -4699722881150726602
+    second: PounceTail1_38
+  - first:
+      213: 2353608576222679043
+    second: PounceTail1_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PounceTail1_0
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1836
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f6f4fb408fcaa00800000000000000
+      internalID: 769262335646723845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_1
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1033
+        width: 145
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4dca1e22b61bc50800000000000000
+      internalID: 6679237519926416601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_2
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1282
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7b34c17c4a48230800000000000000
+      internalID: 3640215573901850550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_3
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1287
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b5f21aafa78440800000000000000
+      internalID: 4938108661432431769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_4
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 1279
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff35dae0e20174170800000000000000
+      internalID: 8162510639633093631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_5
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1175
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf06d1f61bb639e0800000000000000
+      internalID: -1641919306908954682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_6
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1138
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3944d29d8eadbc980800000000000000
+      internalID: -8517473576630270829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_7
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1153
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19d03e698e0d1b00800000000000000
+      internalID: 800812292163819804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1127
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b88ea0b1c9e5d50800000000000000
+      internalID: 6727986533299161973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_9
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1097
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e5c435df09e2ef0800000000000000
+      internalID: -131007921448526232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_10
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1065
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915bc3f730fd716f0800000000000000
+      internalID: -713856809802353383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1050
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0ec5fbac290d180800000000000000
+      internalID: -9092606248169447249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_12
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 1047
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ec41710cb9cf100800000000000000
+      internalID: 143160537492278934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_13
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1062
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bf4253239613cf0800000000000000
+      internalID: -274322437931992205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_14
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 850
+        width: 228
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c360664b39cbd9d90800000000000000
+      internalID: -7089302895838493124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_15
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 863
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48e603aef57b29e0800000000000000
+      internalID: -1645091502356502450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_16
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 838
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7607f23c79137270800000000000000
+      internalID: 8246963363867199100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_17
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 761
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a46b022941c1bbe0800000000000000
+      internalID: -1463175884070755161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_18
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 681
+        width: 18
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e4836a11ac0b450800000000000000
+      internalID: 6102599672238984746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_19
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 622
+        width: 82
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0be732ffb7236f80800000000000000
+      internalID: -8114598398235514099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_20
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 642
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd927b659ccc7c10800000000000000
+      internalID: 2052740472298970610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_21
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 613
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cf71d550d6088e0800000000000000
+      internalID: -1693233590087189501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_22
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 623
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04f8557201ebfd60800000000000000
+      internalID: 7925175369963467787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_23
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 578
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0f2905094ffe500800000000000000
+      internalID: 427829390287761635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_24
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 544
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a298a3d669b9450800000000000000
+      internalID: 6096631916453767780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_25
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 589
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaa40a27c0f59c30800000000000000
+      internalID: 4365660151999670950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_26
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 506
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2267089332f9c38c0800000000000000
+      internalID: -4018161793883933150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_27
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 542
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19f9fdba391741e0800000000000000
+      internalID: -2213772951743235812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_28
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 489
+        width: 98
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa45055aabe01e660800000000000000
+      internalID: 7413222656428758191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_29
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 521
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4af35ea7b9596bd0800000000000000
+      internalID: -2636477461410088370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_30
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 361
+        width: 57
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951d71153a7bcafb0800000000000000
+      internalID: -4635128004403015335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_31
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 380
+        width: 45
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6517ad75b5ff1a00800000000000000
+      internalID: 729571824503297390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_32
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 348
+        width: 119
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24439f709cb302560800000000000000
+      internalID: 7286889931693700162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_33
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 355
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36374e73f2f9745f0800000000000000
+      internalID: -772473785920752797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_34
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 342
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae624fcc90741280800000000000000
+      internalID: -9073503530450260308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_35
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 208
+        width: 54
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e91e11eb22eb8640800000000000000
+      internalID: 5083405282506054115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_36
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 275
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033070f92c71a3bb0800000000000000
+      internalID: -4955622315308678352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_37
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 237
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b410789ff6d7a6fc0800000000000000
+      internalID: -3500847840445922997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_38
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 274
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e4c3690fa37ceb0800000000000000
+      internalID: -4699722881150726602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PounceTail1_39
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 274
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d016b782b9a020800000000000000
+      internalID: 2353608576222679043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PounceTail1_0: 769262335646723845
+      PounceTail1_1: 6679237519926416601
+      PounceTail1_10: -713856809802353383
+      PounceTail1_11: -9092606248169447249
+      PounceTail1_12: 143160537492278934
+      PounceTail1_13: -274322437931992205
+      PounceTail1_14: -7089302895838493124
+      PounceTail1_15: -1645091502356502450
+      PounceTail1_16: 8246963363867199100
+      PounceTail1_17: -1463175884070755161
+      PounceTail1_18: 6102599672238984746
+      PounceTail1_19: -8114598398235514099
+      PounceTail1_2: 3640215573901850550
+      PounceTail1_20: 2052740472298970610
+      PounceTail1_21: -1693233590087189501
+      PounceTail1_22: 7925175369963467787
+      PounceTail1_23: 427829390287761635
+      PounceTail1_24: 6096631916453767780
+      PounceTail1_25: 4365660151999670950
+      PounceTail1_26: -4018161793883933150
+      PounceTail1_27: -2213772951743235812
+      PounceTail1_28: 7413222656428758191
+      PounceTail1_29: -2636477461410088370
+      PounceTail1_3: 4938108661432431769
+      PounceTail1_30: -4635128004403015335
+      PounceTail1_31: 729571824503297390
+      PounceTail1_32: 7286889931693700162
+      PounceTail1_33: -772473785920752797
+      PounceTail1_34: -9073503530450260308
+      PounceTail1_35: 5083405282506054115
+      PounceTail1_36: -4955622315308678352
+      PounceTail1_37: -3500847840445922997
+      PounceTail1_38: -4699722881150726602
+      PounceTail1_39: 2353608576222679043
+      PounceTail1_4: 8162510639633093631
+      PounceTail1_5: -1641919306908954682
+      PounceTail1_6: -8517473576630270829
+      PounceTail1_7: 800812292163819804
+      PounceTail1_8: 6727986533299161973
+      PounceTail1_9: -131007921448526232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

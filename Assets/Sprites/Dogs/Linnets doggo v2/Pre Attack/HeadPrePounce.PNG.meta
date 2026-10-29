@@ -1,0 +1,5460 @@
+fileFormatVersion: 2
+guid: 606a4fc8dbc6a4529be676e3fbc9d577
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3826593804748275459
+    second: HeadPrePounce_0
+  - first:
+      213: 7635229641212133544
+    second: HeadPrePounce_1
+  - first:
+      213: -7674388542509909866
+    second: HeadPrePounce_2
+  - first:
+      213: 8371048187563352119
+    second: HeadPrePounce_3
+  - first:
+      213: 3440018179204254622
+    second: HeadPrePounce_4
+  - first:
+      213: 4335673677572509724
+    second: HeadPrePounce_5
+  - first:
+      213: 1049338134723321659
+    second: HeadPrePounce_6
+  - first:
+      213: 7911793949905749869
+    second: HeadPrePounce_7
+  - first:
+      213: -4231978448276559777
+    second: HeadPrePounce_8
+  - first:
+      213: -4027345779528917702
+    second: HeadPrePounce_9
+  - first:
+      213: 7107484379464081373
+    second: HeadPrePounce_10
+  - first:
+      213: -5313789056126303190
+    second: HeadPrePounce_11
+  - first:
+      213: -5831276188210874304
+    second: HeadPrePounce_12
+  - first:
+      213: -908750664815420394
+    second: HeadPrePounce_13
+  - first:
+      213: -5648120165705260527
+    second: HeadPrePounce_14
+  - first:
+      213: 4879989880005544970
+    second: HeadPrePounce_15
+  - first:
+      213: 3389318659399753931
+    second: HeadPrePounce_16
+  - first:
+      213: 3563786969774701365
+    second: HeadPrePounce_17
+  - first:
+      213: 8872769100968319868
+    second: HeadPrePounce_18
+  - first:
+      213: -5367462109573044539
+    second: HeadPrePounce_19
+  - first:
+      213: -7132128710404157584
+    second: HeadPrePounce_20
+  - first:
+      213: -2493235135380518677
+    second: HeadPrePounce_21
+  - first:
+      213: -206325652960153536
+    second: HeadPrePounce_22
+  - first:
+      213: 2093005635052053564
+    second: HeadPrePounce_23
+  - first:
+      213: 7305838907123485044
+    second: HeadPrePounce_24
+  - first:
+      213: -6802959184901152145
+    second: HeadPrePounce_25
+  - first:
+      213: -1133169453831961653
+    second: HeadPrePounce_26
+  - first:
+      213: 7387522712964943555
+    second: HeadPrePounce_27
+  - first:
+      213: -1025755380816912648
+    second: HeadPrePounce_28
+  - first:
+      213: 407619481320805348
+    second: HeadPrePounce_29
+  - first:
+      213: 3241929926647065044
+    second: HeadPrePounce_30
+  - first:
+      213: -5469189954923659995
+    second: HeadPrePounce_31
+  - first:
+      213: -3222260957049642676
+    second: HeadPrePounce_32
+  - first:
+      213: 6198855832756260464
+    second: HeadPrePounce_33
+  - first:
+      213: -7011297115731223090
+    second: HeadPrePounce_34
+  - first:
+      213: -967292850314832453
+    second: HeadPrePounce_35
+  - first:
+      213: 4129962413391206302
+    second: HeadPrePounce_36
+  - first:
+      213: 3969094925588937182
+    second: HeadPrePounce_37
+  - first:
+      213: -3485026758467270948
+    second: HeadPrePounce_38
+  - first:
+      213: 1567787273266921573
+    second: HeadPrePounce_39
+  - first:
+      213: 3306357874311919676
+    second: HeadPrePounce_40
+  - first:
+      213: 2928278249816730878
+    second: HeadPrePounce_41
+  - first:
+      213: -2841560660697337990
+    second: HeadPrePounce_42
+  - first:
+      213: 394060879642834970
+    second: HeadPrePounce_43
+  - first:
+      213: -5468071560079578604
+    second: HeadPrePounce_44
+  - first:
+      213: 5431539274825030569
+    second: HeadPrePounce_45
+  - first:
+      213: 3448978633643722635
+    second: HeadPrePounce_46
+  - first:
+      213: -4603223371963891470
+    second: HeadPrePounce_47
+  - first:
+      213: -7557694627416974435
+    second: HeadPrePounce_48
+  - first:
+      213: 7824164373480006079
+    second: HeadPrePounce_49
+  - first:
+      213: -8755915438232899639
+    second: HeadPrePounce_50
+  - first:
+      213: 1811299024856965445
+    second: HeadPrePounce_51
+  - first:
+      213: -6546698758256326878
+    second: HeadPrePounce_52
+  - first:
+      213: 1669946555506296105
+    second: HeadPrePounce_53
+  - first:
+      213: 8172914401037998466
+    second: HeadPrePounce_54
+  - first:
+      213: -2967335496767205202
+    second: HeadPrePounce_55
+  - first:
+      213: 7228981203618086550
+    second: HeadPrePounce_56
+  - first:
+      213: 3268548502246022365
+    second: HeadPrePounce_57
+  - first:
+      213: -559342713343044467
+    second: HeadPrePounce_58
+  - first:
+      213: -357398776579677857
+    second: HeadPrePounce_59
+  - first:
+      213: 8808680580387752909
+    second: HeadPrePounce_60
+  - first:
+      213: -8682437694853467793
+    second: HeadPrePounce_61
+  - first:
+      213: -452147770106531705
+    second: HeadPrePounce_62
+  - first:
+      213: -2917493989907701125
+    second: HeadPrePounce_63
+  - first:
+      213: -2612042793180284789
+    second: HeadPrePounce_64
+  - first:
+      213: 3445077571702426043
+    second: HeadPrePounce_65
+  - first:
+      213: 2175491396236294362
+    second: HeadPrePounce_66
+  - first:
+      213: -1992251657617013030
+    second: HeadPrePounce_67
+  - first:
+      213: -4112873491760859546
+    second: HeadPrePounce_68
+  - first:
+      213: -5293506508911051866
+    second: HeadPrePounce_69
+  - first:
+      213: -6582569773439367293
+    second: HeadPrePounce_70
+  - first:
+      213: 5452351167988384916
+    second: HeadPrePounce_71
+  - first:
+      213: 7243039326352673653
+    second: HeadPrePounce_72
+  - first:
+      213: 6947364034467566901
+    second: HeadPrePounce_73
+  - first:
+      213: -6622526221888910620
+    second: HeadPrePounce_74
+  - first:
+      213: 954303915987604386
+    second: HeadPrePounce_75
+  - first:
+      213: -228324375869673130
+    second: HeadPrePounce_76
+  - first:
+      213: 6968700588666802750
+    second: HeadPrePounce_77
+  - first:
+      213: 3419429134788925497
+    second: HeadPrePounce_78
+  - first:
+      213: 569841950215778767
+    second: HeadPrePounce_79
+  - first:
+      213: -4452498067990914943
+    second: HeadPrePounce_80
+  - first:
+      213: -1316298763640939614
+    second: HeadPrePounce_81
+  - first:
+      213: 6319632545353187604
+    second: HeadPrePounce_82
+  - first:
+      213: -8620465226127033701
+    second: HeadPrePounce_83
+  - first:
+      213: -4774655019031787344
+    second: HeadPrePounce_84
+  - first:
+      213: -7122399663726744624
+    second: HeadPrePounce_85
+  - first:
+      213: 1266230946179494951
+    second: HeadPrePounce_86
+  - first:
+      213: -9055453879381281948
+    second: HeadPrePounce_87
+  - first:
+      213: -6769890456726434216
+    second: HeadPrePounce_88
+  - first:
+      213: 6516590986739150857
+    second: HeadPrePounce_89
+  - first:
+      213: -3253971544070566515
+    second: HeadPrePounce_90
+  - first:
+      213: 6191689760346790977
+    second: HeadPrePounce_91
+  - first:
+      213: 8930086413989530994
+    second: HeadPrePounce_92
+  - first:
+      213: -5051789738196686442
+    second: HeadPrePounce_93
+  - first:
+      213: -316786857135559348
+    second: HeadPrePounce_94
+  - first:
+      213: 5140137938490270974
+    second: HeadPrePounce_95
+  - first:
+      213: 1448181239323452286
+    second: HeadPrePounce_96
+  - first:
+      213: 8737002836631382731
+    second: HeadPrePounce_97
+  - first:
+      213: -9005109118939615588
+    second: HeadPrePounce_98
+  - first:
+      213: -8553009682170718912
+    second: HeadPrePounce_99
+  - first:
+      213: -5910781808526967937
+    second: HeadPrePounce_100
+  - first:
+      213: -6951765318269752607
+    second: HeadPrePounce_101
+  - first:
+      213: 3413995214165028548
+    second: HeadPrePounce_102
+  - first:
+      213: 6617896174952055067
+    second: HeadPrePounce_103
+  - first:
+      213: 3527133475995693242
+    second: HeadPrePounce_104
+  - first:
+      213: -8589256191811026060
+    second: HeadPrePounce_105
+  - first:
+      213: 7412427596165298064
+    second: HeadPrePounce_106
+  - first:
+      213: -2191665935206613734
+    second: HeadPrePounce_107
+  - first:
+      213: 3201847054158122408
+    second: HeadPrePounce_108
+  - first:
+      213: -1035869696429482467
+    second: HeadPrePounce_109
+  - first:
+      213: 5982088444224084174
+    second: HeadPrePounce_110
+  - first:
+      213: -8577540197612359837
+    second: HeadPrePounce_111
+  - first:
+      213: -3311233061507056845
+    second: HeadPrePounce_112
+  - first:
+      213: 35459390363275580
+    second: HeadPrePounce_113
+  - first:
+      213: -2193568156933053358
+    second: HeadPrePounce_114
+  - first:
+      213: 5002220537077734263
+    second: HeadPrePounce_115
+  - first:
+      213: -1666087822572857408
+    second: HeadPrePounce_116
+  - first:
+      213: 5648384352426784774
+    second: HeadPrePounce_117
+  - first:
+      213: 8741314638546945701
+    second: HeadPrePounce_118
+  - first:
+      213: 290344901778480511
+    second: HeadPrePounce_119
+  - first:
+      213: 2899068144419583658
+    second: HeadPrePounce_120
+  - first:
+      213: -7041955301528987261
+    second: HeadPrePounce_121
+  - first:
+      213: 5634121373746853822
+    second: HeadPrePounce_122
+  - first:
+      213: -3271897630741766768
+    second: HeadPrePounce_123
+  - first:
+      213: 1779912225565780856
+    second: HeadPrePounce_124
+  - first:
+      213: -5481571942166721837
+    second: HeadPrePounce_125
+  - first:
+      213: 4297921702865920464
+    second: HeadPrePounce_126
+  - first:
+      213: -7287845072822727941
+    second: HeadPrePounce_127
+  - first:
+      213: -7265564402271437280
+    second: HeadPrePounce_128
+  - first:
+      213: 7080747135443821400
+    second: HeadPrePounce_129
+  - first:
+      213: 8421557671023824149
+    second: HeadPrePounce_130
+  - first:
+      213: -6964767432761575869
+    second: HeadPrePounce_131
+  - first:
+      213: -2661062731881353917
+    second: HeadPrePounce_132
+  - first:
+      213: -5631364636638240036
+    second: HeadPrePounce_133
+  - first:
+      213: -4218678337331103437
+    second: HeadPrePounce_134
+  - first:
+      213: -6185229835428728022
+    second: HeadPrePounce_135
+  - first:
+      213: 9143614699983800431
+    second: HeadPrePounce_136
+  - first:
+      213: -5298605083268697074
+    second: HeadPrePounce_137
+  - first:
+      213: -8108889264247313923
+    second: HeadPrePounce_138
+  - first:
+      213: 5625643299623324210
+    second: HeadPrePounce_139
+  - first:
+      213: 8722097838359830469
+    second: HeadPrePounce_140
+  - first:
+      213: -1824989223015110063
+    second: HeadPrePounce_141
+  - first:
+      213: -4773934900294443099
+    second: HeadPrePounce_142
+  - first:
+      213: -6949575953526073519
+    second: HeadPrePounce_143
+  - first:
+      213: -7131407656188055
+    second: HeadPrePounce_144
+  - first:
+      213: 1905561812985647106
+    second: HeadPrePounce_145
+  - first:
+      213: -7654437489467311765
+    second: HeadPrePounce_146
+  - first:
+      213: -8422478316613067076
+    second: HeadPrePounce_147
+  - first:
+      213: -1111842784799275325
+    second: HeadPrePounce_148
+  - first:
+      213: 2379376775331628808
+    second: HeadPrePounce_149
+  - first:
+      213: 1944203513015358417
+    second: HeadPrePounce_150
+  - first:
+      213: -7366450164782747102
+    second: HeadPrePounce_151
+  - first:
+      213: -3652461225139941517
+    second: HeadPrePounce_152
+  - first:
+      213: 2590490449435513921
+    second: HeadPrePounce_153
+  - first:
+      213: -8820683525460929976
+    second: HeadPrePounce_154
+  - first:
+      213: 1125094846653968310
+    second: HeadPrePounce_155
+  - first:
+      213: 3375454672414877499
+    second: HeadPrePounce_156
+  - first:
+      213: -3137064488349595848
+    second: HeadPrePounce_157
+  - first:
+      213: 7450010133710598858
+    second: HeadPrePounce_158
+  - first:
+      213: -7392175826217307197
+    second: HeadPrePounce_159
+  - first:
+      213: 1731698708922453893
+    second: HeadPrePounce_160
+  - first:
+      213: 4291149949481285295
+    second: HeadPrePounce_161
+  - first:
+      213: -7870944646857415673
+    second: HeadPrePounce_162
+  - first:
+      213: -5434142509865025333
+    second: HeadPrePounce_163
+  - first:
+      213: 4765744968110059948
+    second: HeadPrePounce_164
+  - first:
+      213: 7802325649469713466
+    second: HeadPrePounce_165
+  - first:
+      213: -6817288881184544572
+    second: HeadPrePounce_166
+  - first:
+      213: 5977877261898468066
+    second: HeadPrePounce_167
+  - first:
+      213: -8814897436402001076
+    second: HeadPrePounce_168
+  - first:
+      213: 2957465008238112770
+    second: HeadPrePounce_169
+  - first:
+      213: -2249707041173867523
+    second: HeadPrePounce_170
+  - first:
+      213: -1071815260568374834
+    second: HeadPrePounce_171
+  - first:
+      213: -8727546040681280143
+    second: HeadPrePounce_172
+  - first:
+      213: 997541382935909040
+    second: HeadPrePounce_173
+  - first:
+      213: 7402725496276767003
+    second: HeadPrePounce_174
+  - first:
+      213: 2277860894778458590
+    second: HeadPrePounce_175
+  - first:
+      213: -2923529285535194663
+    second: HeadPrePounce_176
+  - first:
+      213: -5219254856758990734
+    second: HeadPrePounce_177
+  - first:
+      213: -7968817346351180922
+    second: HeadPrePounce_178
+  - first:
+      213: 4937461508758523713
+    second: HeadPrePounce_179
+  - first:
+      213: 8009896600306832442
+    second: HeadPrePounce_180
+  - first:
+      213: -3061620653347537489
+    second: HeadPrePounce_181
+  - first:
+      213: 9119599421219681129
+    second: HeadPrePounce_182
+  - first:
+      213: 4989961279552005705
+    second: HeadPrePounce_183
+  - first:
+      213: -4922705990466729738
+    second: HeadPrePounce_184
+  - first:
+      213: 1131160133415022906
+    second: HeadPrePounce_185
+  - first:
+      213: 8667526529448221671
+    second: HeadPrePounce_186
+  - first:
+      213: 7237654366973982518
+    second: HeadPrePounce_187
+  - first:
+      213: -4486211341695329275
+    second: HeadPrePounce_188
+  - first:
+      213: 8913931182727369457
+    second: HeadPrePounce_189
+  - first:
+      213: 4179146761333049118
+    second: HeadPrePounce_190
+  - first:
+      213: 5233474811511084499
+    second: HeadPrePounce_191
+  - first:
+      213: 6300724257548961802
+    second: HeadPrePounce_192
+  - first:
+      213: -8670226967483467239
+    second: HeadPrePounce_193
+  - first:
+      213: -7063597511918249709
+    second: HeadPrePounce_194
+  - first:
+      213: 6581875828444427354
+    second: HeadPrePounce_195
+  - first:
+      213: 1218253002367241209
+    second: HeadPrePounce_196
+  - first:
+      213: -8271427982162228736
+    second: HeadPrePounce_197
+  - first:
+      213: 1269965266030505256
+    second: HeadPrePounce_198
+  - first:
+      213: -6255673770198785625
+    second: HeadPrePounce_199
+  - first:
+      213: 8690590569654921688
+    second: HeadPrePounce_200
+  - first:
+      213: 8820025376866603217
+    second: HeadPrePounce_201
+  - first:
+      213: 2041872879367665887
+    second: HeadPrePounce_202
+  - first:
+      213: -4086132440046551442
+    second: HeadPrePounce_203
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeadPrePounce_0
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1963
+        width: 108
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0c440753535eac0800000000000000
+      internalID: -3826593804748275459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_1
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1989
+        width: 84
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a08bfec7e8c5f960800000000000000
+      internalID: 7635229641212133544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1961
+        width: 102
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6987e5ff7481f7590800000000000000
+      internalID: -7674388542509909866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_3
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1924
+        width: 215
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730246199ffeb2470800000000000000
+      internalID: 8371048187563352119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_4
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1955
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b0b58de466dbf20800000000000000
+      internalID: 3440018179204254622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_5
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1958
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1098b50d386b2c30800000000000000
+      internalID: 4335673677572509724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_6
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1934
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f5471597fff8e00800000000000000
+      internalID: 1049338134723321659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_7
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1934
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d678730dda65ccd60800000000000000
+      internalID: 7911793949905749869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_8
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1940
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58ed55f50ef445c0800000000000000
+      internalID: -4231978448276559777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_9
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1935
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d928fe95efb18c0800000000000000
+      internalID: -4027345779528917702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_10
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1890
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf1894d26bd2a260800000000000000
+      internalID: 7107484379464081373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_11
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1857
+        width: 73
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24cb32d101a146b0800000000000000
+      internalID: -5313789056126303190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_12
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1885
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0483f76c335231fa0800000000000000
+      internalID: -5831276188210874304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_13
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1906
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cd64ac5187363f0800000000000000
+      internalID: -908750664815420394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_14
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1905
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112ea6262a8dd91b0800000000000000
+      internalID: -5648120165705260527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_15
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1800
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c4b39c0f439b340800000000000000
+      internalID: 4879989880005544970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_16
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1817
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc020240d57490f20800000000000000
+      internalID: 3389318659399753931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_17
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1678
+        width: 346
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b36940e5d157130800000000000000
+      internalID: 3563786969774701365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_18
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1812
+        width: 91
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5745cc78622b70800000000000000
+      internalID: 8872769100968319868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_19
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1798
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6a78d36a1f285b0800000000000000
+      internalID: -5367462109573044539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_20
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1797
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fcefbb9b6950d90800000000000000
+      internalID: -7132128710404157584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_21
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 1780
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be80f16aadf366dd0800000000000000
+      internalID: -2493235135380518677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_22
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1747
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040724b69ebf22df0800000000000000
+      internalID: -206325652960153536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_23
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1707
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c342b2e2989db0d10800000000000000
+      internalID: 2093005635052053564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_24
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1758
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479c25d27cd836560800000000000000
+      internalID: 7305838907123485044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_25
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1760
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f626c7a3aa80791a0800000000000000
+      internalID: -6802959184901152145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_26
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1763
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3c502b26c2640f0800000000000000
+      internalID: -1133169453831961653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_27
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1751
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cec76444c0c58660800000000000000
+      internalID: 7387522712964943555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_28
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1741
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe56f37ae8c3c1f0800000000000000
+      internalID: -1025755380816912648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_29
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1732
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3d7a332c728a500800000000000000
+      internalID: 407619481320805348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_30
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1746
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9a1808716adfc20800000000000000
+      internalID: 3241929926647065044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_31
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1727
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52df3a786b88914b0800000000000000
+      internalID: -5469189954923659995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_32
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1724
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4122795bba3843d0800000000000000
+      internalID: -3222260957049642676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_33
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1744
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e8b457982c60650800000000000000
+      internalID: 6198855832756260464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_34
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1739
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd9e12bb6ed2be90800000000000000
+      internalID: -7011297115731223090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_35
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1717
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5953f074c7392f0800000000000000
+      internalID: -967292850314832453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1578
+        width: 41
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97d5e9fee2905930800000000000000
+      internalID: 4129962413391206302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_37
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1657
+        width: 98
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9b88f3ece051730800000000000000
+      internalID: 3969094925588937182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_38
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1566
+        width: 145
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6c3dca0a2b2afc0800000000000000
+      internalID: -3485026758467270948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_39
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1667
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5600472f736e1c510800000000000000
+      internalID: 1567787273266921573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_40
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1630
+        width: 148
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c387da608fa82ed20800000000000000
+      internalID: 3306357874311919676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_41
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1677
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc24d3bd8553a820800000000000000
+      internalID: 2928278249816730878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_42
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1671
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f296362afb098d0800000000000000
+      internalID: -2841560660697337990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_43
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a183dfe384cf77500800000000000000
+      internalID: 394060879642834970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_44
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1646
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a6a0f13e18d14b0800000000000000
+      internalID: -5468071560079578604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_45
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1613
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab57836134b06b40800000000000000
+      internalID: 5431539274825030569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_46
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1411
+        width: 203
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b870f383bcb3ddf20800000000000000
+      internalID: 3448978633643722635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_47
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1594
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0015c6bb01e10c0800000000000000
+      internalID: -4603223371963891470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_48
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1575
+        width: 76
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bdeeb57ccad1790800000000000000
+      internalID: -7557694627416974435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_49
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1519
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1ea812b04059c60800000000000000
+      internalID: 7824164373480006079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_50
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1533
+        width: 115
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfe4ccbc4dbc7680800000000000000
+      internalID: -8755915438232899639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_51
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1549
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5416c9ecdd6032910800000000000000
+      internalID: 1811299024856965445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_52
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1506
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22704ae4a247525a0800000000000000
+      internalID: -6546698758256326878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_53
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1534
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92507d26b87dc2710800000000000000
+      internalID: 1669946555506296105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_54
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1370
+        width: 125
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2895b8588560c6170800000000000000
+      internalID: 8172914401037998466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_55
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1490
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea098c95618e1d6d0800000000000000
+      internalID: -2967335496767205202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_56
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1462
+        width: 79
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eb1a99a10825460800000000000000
+      internalID: 7228981203618086550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_57
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1459
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc52879b873c5d20800000000000000
+      internalID: 3268548502246022365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_58
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1465
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d841c7704c0dc38f0800000000000000
+      internalID: -559342713343044467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_59
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 934
+        width: 695
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f512fcec4b34a0bf0800000000000000
+      internalID: -357398776579677857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_60
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 1438
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbc4e54158be3a70800000000000000
+      internalID: 8808680580387752909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_61
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1426
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f613cc50be8c18780800000000000000
+      internalID: -8682437694853467793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_62
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1381
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780b0d8aff5a9b9f0800000000000000
+      internalID: -452147770106531705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_63
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1246
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72e6397caaf287d0800000000000000
+      internalID: -2917493989907701125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_64
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1312
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88be563be820cbd0800000000000000
+      internalID: -2612042793180284789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_65
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1329
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb90df47ccf5fcf20800000000000000
+      internalID: 3445077571702426043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_66
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1303
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8359c06e5e03e10800000000000000
+      internalID: 2175491396236294362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_67
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1198
+        width: 192
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad60e8c3ca91a54e0800000000000000
+      internalID: -1992251657617013030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_68
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1265
+        width: 46
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6663975a9532ce6c0800000000000000
+      internalID: -4112873491760859546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_69
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1232
+        width: 60
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab732850efa986b0800000000000000
+      internalID: -5293506508911051866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_70
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1289
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3874ce0caa306a4a0800000000000000
+      internalID: -6582569773439367293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_71
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1294
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49442aedf74aaab40800000000000000
+      internalID: 5452351167988384916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_72
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1282
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b8f6d54e1748460800000000000000
+      internalID: 7243039326352673653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_73
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1260
+        width: 35
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53593c7d7cef96060800000000000000
+      internalID: 6947364034467566901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_74
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1282
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea0a942d7f0814a0800000000000000
+      internalID: -6622526221888910620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_75
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1274
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a394300b5e5e3d00800000000000000
+      internalID: 954303915987604386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_76
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1159
+        width: 67
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651b9ba9034d4dcf0800000000000000
+      internalID: -228324375869673130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_77
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1164
+        width: 14
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e325a8d734cc5b060800000000000000
+      internalID: 6968700588666802750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_78
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1198
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93817b16ea0447f20800000000000000
+      internalID: 3419429134788925497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_79
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1185
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc13abc0c3c78e700800000000000000
+      internalID: 569841950215778767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_80
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 1206
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188d946f89c8532c0800000000000000
+      internalID: -4452498067990914943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_81
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1040
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab55ee9f319bbde0800000000000000
+      internalID: -1316298763640939614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_82
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1049
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41146c03158d3b750800000000000000
+      internalID: 6319632545353187604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_83
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1065
+        width: 26
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a371ecc84fd5880800000000000000
+      internalID: -8620465226127033701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_84
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1036
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b80391be840dbdb0800000000000000
+      internalID: -4774655019031787344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_85
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1046
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dba43fed37282d90800000000000000
+      internalID: -7122399663726744624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_86
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1033
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724b2a6365e829110800000000000000
+      internalID: 1266230946179494951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_87
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 904
+        width: 56
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463bb8faca0945280800000000000000
+      internalID: -9055453879381281948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_88
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1032
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e838e7f748c02a0800000000000000
+      internalID: -6769890456726434216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_89
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1028
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900791fd9f49f6a50800000000000000
+      internalID: 6516590986739150857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_90
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1030
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dc176fe1297d2d0800000000000000
+      internalID: -3253971544070566515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_91
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 935
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cd4e4380d4de550800000000000000
+      internalID: 6191689760346790977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_92
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 989
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d4367a74a0eeb70800000000000000
+      internalID: 8930086413989530994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_93
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 955
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699a2d6afff64e9b0800000000000000
+      internalID: -5051789738196686442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_94
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 943
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d2ce6280c8a9bf0800000000000000
+      internalID: -316786857135559348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_95
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 975
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4a830b830755740800000000000000
+      internalID: 5140137938490270974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_96
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 969
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7362441a29f81410800000000000000
+      internalID: 1448181239323452286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_97
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 898
+        width: 18
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca6efe0ac1104970800000000000000
+      internalID: 8737002836631382731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_98
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 920
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e29f9a7fc670380800000000000000
+      internalID: -9005109118939615588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_99
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 921
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045dcb5820b9d4980800000000000000
+      internalID: -8553009682170718912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_100
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 927
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bb8e5034fa8fda0800000000000000
+      internalID: -5910781808526967937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_101
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 909
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaa6aa664e568f90800000000000000
+      internalID: -6951765318269752607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_102
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 899
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cea0352f82f06f20800000000000000
+      internalID: 3413995214165028548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_103
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 875
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b110f6c028d77db50800000000000000
+      internalID: 6617896174952055067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_104
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 893
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0bc187535e2f030800000000000000
+      internalID: 3527133475995693242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_105
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 909
+        width: 47
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473874a5005dcc880800000000000000
+      internalID: -8589256191811026060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_106
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 879
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0973cb040ab3ed660800000000000000
+      internalID: 7412427596165298064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_107
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 823
+        width: 38
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d7fa1a173a591e0800000000000000
+      internalID: -2191665935206613734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_108
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 802
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adc9308eee3f6c20800000000000000
+      internalID: 3201847054158122408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_109
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 803
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e9ab6dff9df91f0800000000000000
+      internalID: -1035869696429482467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_110
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 833
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec812fcdeb5a40350800000000000000
+      internalID: 5982088444224084174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_111
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 841
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f6ea2d2a476f880800000000000000
+      internalID: -8577540197612359837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_112
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 805
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bb75003132c02d0800000000000000
+      internalID: -3311233061507056845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_113
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 890
+        width: 67
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c311e8ea02afd7000800000000000000
+      internalID: 35459390363275580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_114
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 892
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254a56f1261ee81e0800000000000000
+      internalID: -2193568156933053358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_115
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 836
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b9ea853157b6540800000000000000
+      internalID: 5002220537077734263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_116
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 824
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7d0f2e3fdd0e8e0800000000000000
+      internalID: -1666087822572857408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_117
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 829
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608f54164a7136e40800000000000000
+      internalID: 5648384352426784774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_118
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 810
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6438ca9536f4970800000000000000
+      internalID: 8741314638546945701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_119
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 795
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d1adc5623870400800000000000000
+      internalID: 290344901778480511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_120
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 798
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6b7cf0e1f8b3820800000000000000
+      internalID: 2899068144419583658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_121
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 736
+        width: 22
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3899f2096f2f54e90800000000000000
+      internalID: -7041955301528987261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_122
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 712
+        width: 35
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7fd9fd98b603e40800000000000000
+      internalID: 5634121373746853822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_123
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 762
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dd13aa072e792d0800000000000000
+      internalID: -3271897630741766768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_124
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 765
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b29302db483b810800000000000000
+      internalID: 1779912225565780856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_125
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 738
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da87687c5b8de3b0800000000000000
+      internalID: -5481571942166721837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_126
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 748
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1e3c3740945ab30800000000000000
+      internalID: 4297921702865920464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_127
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 728
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa0258d48f5cda90800000000000000
+      internalID: -7287845072822727941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_128
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 691
+        width: 99
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e33e5bba78b2b90800000000000000
+      internalID: -7265564402271437280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_129
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 685
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8536e78110ed34260800000000000000
+      internalID: 7080747135443821400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_130
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 573
+        width: 119
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d47dc15126fd470800000000000000
+      internalID: 8421557671023824149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_131
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 582
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346790bbbec285f90800000000000000
+      internalID: -6964767432761575869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_132
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 572
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d6e255b81021bd0800000000000000
+      internalID: -2661062731881353917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_133
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 569
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd22b7003bf59d1b0800000000000000
+      internalID: -5631364636638240036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_134
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 581
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3397eb9576e3475c0800000000000000
+      internalID: -4218678337331103437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_135
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 588
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a237f154c36a92aa0800000000000000
+      internalID: -6185229835428728022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_136
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 542
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68039bef15a4ee70800000000000000
+      internalID: 9143614699983800431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_137
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 559
+        width: 79
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04b0beffb29776b0800000000000000
+      internalID: -5298605083268697074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_138
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 610
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df96f894d20777f80800000000000000
+      internalID: -8108889264247313923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_139
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 444
+        width: 44
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23aca1b66cc421e40800000000000000
+      internalID: 5625643299623324210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_140
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 518
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfd3a7b5cd1b0970800000000000000
+      internalID: 8722097838359830469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_141
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 538
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa44b88f55ca6e0800000000000000
+      internalID: -1824989223015110063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_142
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 527
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af1c1760839fbdb0800000000000000
+      internalID: -4773934900294443099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_143
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 508
+        width: 8
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1575b7e9d752e8f90800000000000000
+      internalID: -6949575953526073519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_144
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 412
+        width: 530
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96787e3c50aa6eff0800000000000000
+      internalID: -7131407656188055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_145
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 430
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2001f807f5ae17a10800000000000000
+      internalID: 1905561812985647106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_146
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 397
+        width: 166
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b693ed488a9f5c590800000000000000
+      internalID: -7654437489467311765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_147
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 188
+        width: 83
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe19d168985d1b80800000000000000
+      internalID: -8422478316613067076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_148
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 117
+        width: 81
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c645f5c0e0f190f0800000000000000
+      internalID: -1111842784799275325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_149
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 29
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807c478129e350120800000000000000
+      internalID: 2379376775331628808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_150
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3d8545bc23bfa10800000000000000
+      internalID: 1944203513015358417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_151
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 66
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b180ba9c15c990800000000000000
+      internalID: -7366450164782747102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_152
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 5
+        width: 92
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f45a70ed9df4dc0800000000000000
+      internalID: -3652461225139941517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_153
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 96
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14455a8b65543f320800000000000000
+      internalID: 2590490449435513921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_154
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 79
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842d2cc4113a69580800000000000000
+      internalID: -8820683525460929976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_155
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 109
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfae615dc32d9f00800000000000000
+      internalID: 1125094846653968310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_156
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 88
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37a8b0042608de20800000000000000
+      internalID: 3375454672414877499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_157
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 95
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8370e6ef778e674d0800000000000000
+      internalID: -3137064488349595848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_158
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 89
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac271e8aeb0c36760800000000000000
+      internalID: 7450010133710598858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_159
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 126
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c376116047b96990800000000000000
+      internalID: -7392175826217307197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_160
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 82
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f43530dca380810800000000000000
+      internalID: 1731698708922453893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_161
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa674c0c42a3d8b30800000000000000
+      internalID: 4291149949481285295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_162
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 77
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7042d45bb89c4c290800000000000000
+      internalID: -7870944646857415673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_163
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 84
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc045a8bd2c0694b0800000000000000
+      internalID: -5434142509865025333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_164
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca13e4a6cc3532240800000000000000
+      internalID: 4765744968110059948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_165
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 110
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3caf86f6dd674c60800000000000000
+      internalID: 7802325649469713466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_166
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 88
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c866c1d1ef1461a0800000000000000
+      internalID: -6817288881184544572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_167
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 117
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eac75292bfa5f250800000000000000
+      internalID: 5977877261898468066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_168
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 69
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd1c32c713ba580800000000000000
+      internalID: -8814897436402001076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_169
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2003ea371c60b0920800000000000000
+      internalID: 2957465008238112770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_170
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 93
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3f2229d5f67c0e0800000000000000
+      internalID: -2249707041173867523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_171
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 106
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1baf003b52021f0800000000000000
+      internalID: -1071815260568374834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_172
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 64
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d4354dd1781e680800000000000000
+      internalID: -8727546040681280143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_173
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b295a24a9af7dd00800000000000000
+      internalID: 997541382935909040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_174
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 72
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11dd471e93cbb660800000000000000
+      internalID: 7402725496276767003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_175
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 74
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed106094a669c9f10800000000000000
+      internalID: 2277860894778458590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_176
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 17
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d12935ba998d67d0800000000000000
+      internalID: -2923529285535194663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_177
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 59
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278e5ae4c5b7197b0800000000000000
+      internalID: -5219254856758990734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_178
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 23
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68354c618d2196190800000000000000
+      internalID: -7968817346351180922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_179
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 56
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f47b91513658440800000000000000
+      internalID: 4937461508758523713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_180
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 54
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34d5ec058ed82f60800000000000000
+      internalID: 8009896600306832442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_181
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 50
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad7838ac30f285d0800000000000000
+      internalID: -3061620653347537489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_182
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 64
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96338ab1b535f8e70800000000000000
+      internalID: 9119599421219681129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_183
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 60
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946a6a68857ef3540800000000000000
+      internalID: 4989961279552005705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_184
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 67
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f80b88bbf80fabb0800000000000000
+      internalID: -4922705990466729738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_185
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 50
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a313940f520b2bf00800000000000000
+      internalID: 1131160133415022906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_186
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 65
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb190db47d394870800000000000000
+      internalID: 8667526529448221671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_187
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 60
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637f98ecc40517460800000000000000
+      internalID: 7237654366973982518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_188
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cdbeebd86cdb1c0800000000000000
+      internalID: -4486211341695329275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_189
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f21eb2ce25a4bb70800000000000000
+      internalID: 8913931182727369457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_190
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e170b7d56df4ff930800000000000000
+      internalID: 4179146761333049118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_191
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 53
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d59219ec9901a840800000000000000
+      internalID: 5233474811511084499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_192
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 38
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0884ee545ba07750800000000000000
+      internalID: 6300724257548961802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_193
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 38
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ab229828a2da780800000000000000
+      internalID: -8670226967483467239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_194
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 29
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31997c9cc7f09fd90800000000000000
+      internalID: -7063597511918249709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_195
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 44
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54f8269135875b50800000000000000
+      internalID: 6581875828444427354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_196
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 38
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb07aca6aa18e010800000000000000
+      internalID: 1218253002367241209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_197
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a8ef9f21cf53d80800000000000000
+      internalID: -8271427982162228736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_198
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d25de4ea2df9110800000000000000
+      internalID: 1269965266030505256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_199
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1a29899d16f29a0800000000000000
+      internalID: -6255673770198785625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_200
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d924a0141e2b9870800000000000000
+      internalID: 8690590569654921688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_201
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0901a8956076a70800000000000000
+      internalID: 8820025376866603217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_202
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 25
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8b633c090365c10800000000000000
+      internalID: 2041872879367665887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeadPrePounce_203
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 7
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e33dde1342b47c0800000000000000
+      internalID: -4086132440046551442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeadPrePounce_0: -3826593804748275459
+      HeadPrePounce_1: 7635229641212133544
+      HeadPrePounce_10: 7107484379464081373
+      HeadPrePounce_100: -5910781808526967937
+      HeadPrePounce_101: -6951765318269752607
+      HeadPrePounce_102: 3413995214165028548
+      HeadPrePounce_103: 6617896174952055067
+      HeadPrePounce_104: 3527133475995693242
+      HeadPrePounce_105: -8589256191811026060
+      HeadPrePounce_106: 7412427596165298064
+      HeadPrePounce_107: -2191665935206613734
+      HeadPrePounce_108: 3201847054158122408
+      HeadPrePounce_109: -1035869696429482467
+      HeadPrePounce_11: -5313789056126303190
+      HeadPrePounce_110: 5982088444224084174
+      HeadPrePounce_111: -8577540197612359837
+      HeadPrePounce_112: -3311233061507056845
+      HeadPrePounce_113: 35459390363275580
+      HeadPrePounce_114: -2193568156933053358
+      HeadPrePounce_115: 5002220537077734263
+      HeadPrePounce_116: -1666087822572857408
+      HeadPrePounce_117: 5648384352426784774
+      HeadPrePounce_118: 8741314638546945701
+      HeadPrePounce_119: 290344901778480511
+      HeadPrePounce_12: -5831276188210874304
+      HeadPrePounce_120: 2899068144419583658
+      HeadPrePounce_121: -7041955301528987261
+      HeadPrePounce_122: 5634121373746853822
+      HeadPrePounce_123: -3271897630741766768
+      HeadPrePounce_124: 1779912225565780856
+      HeadPrePounce_125: -5481571942166721837
+      HeadPrePounce_126: 4297921702865920464
+      HeadPrePounce_127: -7287845072822727941
+      HeadPrePounce_128: -7265564402271437280
+      HeadPrePounce_129: 7080747135443821400
+      HeadPrePounce_13: -908750664815420394
+      HeadPrePounce_130: 8421557671023824149
+      HeadPrePounce_131: -6964767432761575869
+      HeadPrePounce_132: -2661062731881353917
+      HeadPrePounce_133: -5631364636638240036
+      HeadPrePounce_134: -4218678337331103437
+      HeadPrePounce_135: -6185229835428728022
+      HeadPrePounce_136: 9143614699983800431
+      HeadPrePounce_137: -5298605083268697074
+      HeadPrePounce_138: -8108889264247313923
+      HeadPrePounce_139: 5625643299623324210
+      HeadPrePounce_14: -5648120165705260527
+      HeadPrePounce_140: 8722097838359830469
+      HeadPrePounce_141: -1824989223015110063
+      HeadPrePounce_142: -4773934900294443099
+      HeadPrePounce_143: -6949575953526073519
+      HeadPrePounce_144: -7131407656188055
+      HeadPrePounce_145: 1905561812985647106
+      HeadPrePounce_146: -7654437489467311765
+      HeadPrePounce_147: -8422478316613067076
+      HeadPrePounce_148: -1111842784799275325
+      HeadPrePounce_149: 2379376775331628808
+      HeadPrePounce_15: 4879989880005544970
+      HeadPrePounce_150: 1944203513015358417
+      HeadPrePounce_151: -7366450164782747102
+      HeadPrePounce_152: -3652461225139941517
+      HeadPrePounce_153: 2590490449435513921
+      HeadPrePounce_154: -8820683525460929976
+      HeadPrePounce_155: 1125094846653968310
+      HeadPrePounce_156: 3375454672414877499
+      HeadPrePounce_157: -3137064488349595848
+      HeadPrePounce_158: 7450010133710598858
+      HeadPrePounce_159: -7392175826217307197
+      HeadPrePounce_16: 3389318659399753931
+      HeadPrePounce_160: 1731698708922453893
+      HeadPrePounce_161: 4291149949481285295
+      HeadPrePounce_162: -7870944646857415673
+      HeadPrePounce_163: -5434142509865025333
+      HeadPrePounce_164: 4765744968110059948
+      HeadPrePounce_165: 7802325649469713466
+      HeadPrePounce_166: -6817288881184544572
+      HeadPrePounce_167: 5977877261898468066
+      HeadPrePounce_168: -8814897436402001076
+      HeadPrePounce_169: 2957465008238112770
+      HeadPrePounce_17: 3563786969774701365
+      HeadPrePounce_170: -2249707041173867523
+      HeadPrePounce_171: -1071815260568374834
+      HeadPrePounce_172: -8727546040681280143
+      HeadPrePounce_173: 997541382935909040
+      HeadPrePounce_174: 7402725496276767003
+      HeadPrePounce_175: 2277860894778458590
+      HeadPrePounce_176: -2923529285535194663
+      HeadPrePounce_177: -5219254856758990734
+      HeadPrePounce_178: -7968817346351180922
+      HeadPrePounce_179: 4937461508758523713
+      HeadPrePounce_18: 8872769100968319868
+      HeadPrePounce_180: 8009896600306832442
+      HeadPrePounce_181: -3061620653347537489
+      HeadPrePounce_182: 9119599421219681129
+      HeadPrePounce_183: 4989961279552005705
+      HeadPrePounce_184: -4922705990466729738
+      HeadPrePounce_185: 1131160133415022906
+      HeadPrePounce_186: 8667526529448221671
+      HeadPrePounce_187: 7237654366973982518
+      HeadPrePounce_188: -4486211341695329275
+      HeadPrePounce_189: 8913931182727369457
+      HeadPrePounce_19: -5367462109573044539
+      HeadPrePounce_190: 4179146761333049118
+      HeadPrePounce_191: 5233474811511084499
+      HeadPrePounce_192: 6300724257548961802
+      HeadPrePounce_193: -8670226967483467239
+      HeadPrePounce_194: -7063597511918249709
+      HeadPrePounce_195: 6581875828444427354
+      HeadPrePounce_196: 1218253002367241209
+      HeadPrePounce_197: -8271427982162228736
+      HeadPrePounce_198: 1269965266030505256
+      HeadPrePounce_199: -6255673770198785625
+      HeadPrePounce_2: -7674388542509909866
+      HeadPrePounce_20: -7132128710404157584
+      HeadPrePounce_200: 8690590569654921688
+      HeadPrePounce_201: 8820025376866603217
+      HeadPrePounce_202: 2041872879367665887
+      HeadPrePounce_203: -4086132440046551442
+      HeadPrePounce_21: -2493235135380518677
+      HeadPrePounce_22: -206325652960153536
+      HeadPrePounce_23: 2093005635052053564
+      HeadPrePounce_24: 7305838907123485044
+      HeadPrePounce_25: -6802959184901152145
+      HeadPrePounce_26: -1133169453831961653
+      HeadPrePounce_27: 7387522712964943555
+      HeadPrePounce_28: -1025755380816912648
+      HeadPrePounce_29: 407619481320805348
+      HeadPrePounce_3: 8371048187563352119
+      HeadPrePounce_30: 3241929926647065044
+      HeadPrePounce_31: -5469189954923659995
+      HeadPrePounce_32: -3222260957049642676
+      HeadPrePounce_33: 6198855832756260464
+      HeadPrePounce_34: -7011297115731223090
+      HeadPrePounce_35: -967292850314832453
+      HeadPrePounce_36: 4129962413391206302
+      HeadPrePounce_37: 3969094925588937182
+      HeadPrePounce_38: -3485026758467270948
+      HeadPrePounce_39: 1567787273266921573
+      HeadPrePounce_4: 3440018179204254622
+      HeadPrePounce_40: 3306357874311919676
+      HeadPrePounce_41: 2928278249816730878
+      HeadPrePounce_42: -2841560660697337990
+      HeadPrePounce_43: 394060879642834970
+      HeadPrePounce_44: -5468071560079578604
+      HeadPrePounce_45: 5431539274825030569
+      HeadPrePounce_46: 3448978633643722635
+      HeadPrePounce_47: -4603223371963891470
+      HeadPrePounce_48: -7557694627416974435
+      HeadPrePounce_49: 7824164373480006079
+      HeadPrePounce_5: 4335673677572509724
+      HeadPrePounce_50: -8755915438232899639
+      HeadPrePounce_51: 1811299024856965445
+      HeadPrePounce_52: -6546698758256326878
+      HeadPrePounce_53: 1669946555506296105
+      HeadPrePounce_54: 8172914401037998466
+      HeadPrePounce_55: -2967335496767205202
+      HeadPrePounce_56: 7228981203618086550
+      HeadPrePounce_57: 3268548502246022365
+      HeadPrePounce_58: -559342713343044467
+      HeadPrePounce_59: -357398776579677857
+      HeadPrePounce_6: 1049338134723321659
+      HeadPrePounce_60: 8808680580387752909
+      HeadPrePounce_61: -8682437694853467793
+      HeadPrePounce_62: -452147770106531705
+      HeadPrePounce_63: -2917493989907701125
+      HeadPrePounce_64: -2612042793180284789
+      HeadPrePounce_65: 3445077571702426043
+      HeadPrePounce_66: 2175491396236294362
+      HeadPrePounce_67: -1992251657617013030
+      HeadPrePounce_68: -4112873491760859546
+      HeadPrePounce_69: -5293506508911051866
+      HeadPrePounce_7: 7911793949905749869
+      HeadPrePounce_70: -6582569773439367293
+      HeadPrePounce_71: 5452351167988384916
+      HeadPrePounce_72: 7243039326352673653
+      HeadPrePounce_73: 6947364034467566901
+      HeadPrePounce_74: -6622526221888910620
+      HeadPrePounce_75: 954303915987604386
+      HeadPrePounce_76: -228324375869673130
+      HeadPrePounce_77: 6968700588666802750
+      HeadPrePounce_78: 3419429134788925497
+      HeadPrePounce_79: 569841950215778767
+      HeadPrePounce_8: -4231978448276559777
+      HeadPrePounce_80: -4452498067990914943
+      HeadPrePounce_81: -1316298763640939614
+      HeadPrePounce_82: 6319632545353187604
+      HeadPrePounce_83: -8620465226127033701
+      HeadPrePounce_84: -4774655019031787344
+      HeadPrePounce_85: -7122399663726744624
+      HeadPrePounce_86: 1266230946179494951
+      HeadPrePounce_87: -9055453879381281948
+      HeadPrePounce_88: -6769890456726434216
+      HeadPrePounce_89: 6516590986739150857
+      HeadPrePounce_9: -4027345779528917702
+      HeadPrePounce_90: -3253971544070566515
+      HeadPrePounce_91: 6191689760346790977
+      HeadPrePounce_92: 8930086413989530994
+      HeadPrePounce_93: -5051789738196686442
+      HeadPrePounce_94: -316786857135559348
+      HeadPrePounce_95: 5140137938490270974
+      HeadPrePounce_96: 1448181239323452286
+      HeadPrePounce_97: 8737002836631382731
+      HeadPrePounce_98: -9005109118939615588
+      HeadPrePounce_99: -8553009682170718912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

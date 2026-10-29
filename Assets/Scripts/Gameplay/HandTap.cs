@@ -53,6 +53,12 @@ public class HandTap : MonoBehaviour
     public ScaleJuice juice;
     public PopupSpawner popups;
 
+    [Tooltip("Optional. A fixed-position popup (e.g. on a world-space Canvas) " +
+             "that pops the same text in place, alongside the hand's floating " +
+             "popup — a second style to test against the first. Leave empty to " +
+             "only use the hand popup.")]
+    public AnchoredPopupText worldPopup;
+
     [Header("Timing")]
     public float reopenDelay = 0.45f;    // seconds the palm stays closed
 
@@ -522,6 +528,9 @@ public class HandTap : MonoBehaviour
 
         if (popups != null && !string.IsNullOrEmpty(outcome.text))
             popups.Pop(outcome.text, outcome.color);
+
+        if (worldPopup != null && !string.IsNullOrEmpty(outcome.text))
+            worldPopup.Show(outcome.text, outcome.color);
 
         if (outcome.flash && flasher != null)
             flasher.Flash(outcome.flashColor);

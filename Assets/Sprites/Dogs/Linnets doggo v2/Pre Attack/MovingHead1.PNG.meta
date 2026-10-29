@@ -1,0 +1,6318 @@
+fileFormatVersion: 2
+guid: 0d247cc0add9e41259abe284a37f4a2d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2443154032946729890
+    second: MovingHead1_0
+  - first:
+      213: 2787032040218812449
+    second: MovingHead1_1
+  - first:
+      213: -2593151387625823689
+    second: MovingHead1_2
+  - first:
+      213: 9003552414908715787
+    second: MovingHead1_3
+  - first:
+      213: -8386941660255601080
+    second: MovingHead1_4
+  - first:
+      213: 8000397982085686905
+    second: MovingHead1_5
+  - first:
+      213: -3133650819416647775
+    second: MovingHead1_6
+  - first:
+      213: 901967557100543974
+    second: MovingHead1_7
+  - first:
+      213: -3438844215420455641
+    second: MovingHead1_8
+  - first:
+      213: 6375711211954025144
+    second: MovingHead1_9
+  - first:
+      213: -2975556982198530686
+    second: MovingHead1_10
+  - first:
+      213: -5622420632371717398
+    second: MovingHead1_11
+  - first:
+      213: 7388850805725720873
+    second: MovingHead1_12
+  - first:
+      213: 7954728058997749759
+    second: MovingHead1_13
+  - first:
+      213: 2183498964300102323
+    second: MovingHead1_14
+  - first:
+      213: 6601391196009280104
+    second: MovingHead1_15
+  - first:
+      213: 2122477155829027857
+    second: MovingHead1_16
+  - first:
+      213: 7437272589572218017
+    second: MovingHead1_17
+  - first:
+      213: -2930017253068494336
+    second: MovingHead1_18
+  - first:
+      213: -7328088514493889350
+    second: MovingHead1_19
+  - first:
+      213: -6800378789401896370
+    second: MovingHead1_20
+  - first:
+      213: -8900903191721640315
+    second: MovingHead1_21
+  - first:
+      213: 6801076530078574074
+    second: MovingHead1_22
+  - first:
+      213: 5023026518209899344
+    second: MovingHead1_23
+  - first:
+      213: -4643058946165038791
+    second: MovingHead1_24
+  - first:
+      213: 4119795842712358477
+    second: MovingHead1_25
+  - first:
+      213: 6615203892021745144
+    second: MovingHead1_26
+  - first:
+      213: -3529569041883604099
+    second: MovingHead1_27
+  - first:
+      213: 4306200313875991707
+    second: MovingHead1_28
+  - first:
+      213: -9210450941224735234
+    second: MovingHead1_29
+  - first:
+      213: 7753701911179455048
+    second: MovingHead1_30
+  - first:
+      213: 4941075396496362427
+    second: MovingHead1_31
+  - first:
+      213: 8697643268338576462
+    second: MovingHead1_32
+  - first:
+      213: 3033216599207514304
+    second: MovingHead1_33
+  - first:
+      213: 3427040505661451388
+    second: MovingHead1_34
+  - first:
+      213: -7527836066827138347
+    second: MovingHead1_35
+  - first:
+      213: 1838026195284432865
+    second: MovingHead1_36
+  - first:
+      213: -5379582341306025072
+    second: MovingHead1_37
+  - first:
+      213: -519065327807499804
+    second: MovingHead1_38
+  - first:
+      213: -5555236777919846178
+    second: MovingHead1_39
+  - first:
+      213: -720085922863110432
+    second: MovingHead1_40
+  - first:
+      213: -831136696750136819
+    second: MovingHead1_41
+  - first:
+      213: -4645140717527664986
+    second: MovingHead1_42
+  - first:
+      213: 6623873377713148770
+    second: MovingHead1_43
+  - first:
+      213: 2802650208214146921
+    second: MovingHead1_44
+  - first:
+      213: -5450913042083519670
+    second: MovingHead1_45
+  - first:
+      213: 7687351794187128340
+    second: MovingHead1_46
+  - first:
+      213: 9213388814979061522
+    second: MovingHead1_47
+  - first:
+      213: -9001675499248917767
+    second: MovingHead1_48
+  - first:
+      213: 8667442265337655218
+    second: MovingHead1_49
+  - first:
+      213: -8509405188967762116
+    second: MovingHead1_50
+  - first:
+      213: 2341555151053377433
+    second: MovingHead1_51
+  - first:
+      213: -5150033425000028625
+    second: MovingHead1_52
+  - first:
+      213: 8443128183617345552
+    second: MovingHead1_53
+  - first:
+      213: 1736935443746752110
+    second: MovingHead1_54
+  - first:
+      213: 6971921309106567642
+    second: MovingHead1_55
+  - first:
+      213: 7254022568341315425
+    second: MovingHead1_56
+  - first:
+      213: 2657968171699201689
+    second: MovingHead1_57
+  - first:
+      213: 7036823785249634457
+    second: MovingHead1_58
+  - first:
+      213: -409072119745947003
+    second: MovingHead1_59
+  - first:
+      213: 1213192257244001004
+    second: MovingHead1_60
+  - first:
+      213: 8452890931348982995
+    second: MovingHead1_61
+  - first:
+      213: -67824114965521850
+    second: MovingHead1_62
+  - first:
+      213: 6060755022606525888
+    second: MovingHead1_63
+  - first:
+      213: 782848140259061332
+    second: MovingHead1_64
+  - first:
+      213: 8295279531172751901
+    second: MovingHead1_65
+  - first:
+      213: 3325072128423105418
+    second: MovingHead1_66
+  - first:
+      213: -8483092081282280564
+    second: MovingHead1_67
+  - first:
+      213: 6036588554571266900
+    second: MovingHead1_68
+  - first:
+      213: 4993155413510823728
+    second: MovingHead1_69
+  - first:
+      213: -6832613400744760584
+    second: MovingHead1_70
+  - first:
+      213: -6128603204476650323
+    second: MovingHead1_71
+  - first:
+      213: -8211149751265976551
+    second: MovingHead1_72
+  - first:
+      213: -3765791968948746978
+    second: MovingHead1_73
+  - first:
+      213: 5727234181269815702
+    second: MovingHead1_74
+  - first:
+      213: -180102038625698617
+    second: MovingHead1_75
+  - first:
+      213: -2867090561432501537
+    second: MovingHead1_76
+  - first:
+      213: 565806845723343560
+    second: MovingHead1_77
+  - first:
+      213: -2684708704330525591
+    second: MovingHead1_78
+  - first:
+      213: -8160018265824980770
+    second: MovingHead1_79
+  - first:
+      213: 2315366561617257251
+    second: MovingHead1_80
+  - first:
+      213: 6658262180532615515
+    second: MovingHead1_81
+  - first:
+      213: -1221070306110150538
+    second: MovingHead1_82
+  - first:
+      213: 3712768405468186952
+    second: MovingHead1_83
+  - first:
+      213: -2568820032295913780
+    second: MovingHead1_84
+  - first:
+      213: -2936528761508729032
+    second: MovingHead1_85
+  - first:
+      213: -2530690999301448601
+    second: MovingHead1_86
+  - first:
+      213: -5834003537130797298
+    second: MovingHead1_87
+  - first:
+      213: -1692059104129241496
+    second: MovingHead1_88
+  - first:
+      213: 3918026401840366543
+    second: MovingHead1_89
+  - first:
+      213: -7526353582739680181
+    second: MovingHead1_90
+  - first:
+      213: 8840905028815392045
+    second: MovingHead1_91
+  - first:
+      213: -8674620811022688311
+    second: MovingHead1_92
+  - first:
+      213: 7459366740533722158
+    second: MovingHead1_93
+  - first:
+      213: 7704632077657848543
+    second: MovingHead1_94
+  - first:
+      213: 4627058715810367583
+    second: MovingHead1_95
+  - first:
+      213: -2290098493370508798
+    second: MovingHead1_96
+  - first:
+      213: -6396133616200381612
+    second: MovingHead1_97
+  - first:
+      213: -4618186849854039308
+    second: MovingHead1_98
+  - first:
+      213: 7812266351971902072
+    second: MovingHead1_99
+  - first:
+      213: 2842409702224848573
+    second: MovingHead1_100
+  - first:
+      213: -4883714320049971360
+    second: MovingHead1_101
+  - first:
+      213: -3637066105654636228
+    second: MovingHead1_102
+  - first:
+      213: 7892233774046759119
+    second: MovingHead1_103
+  - first:
+      213: -2427726381880262850
+    second: MovingHead1_104
+  - first:
+      213: -2385984044109042627
+    second: MovingHead1_105
+  - first:
+      213: -307682027713210248
+    second: MovingHead1_106
+  - first:
+      213: -8348819726844323606
+    second: MovingHead1_107
+  - first:
+      213: -7150414308803430314
+    second: MovingHead1_108
+  - first:
+      213: -8963632317885269786
+    second: MovingHead1_109
+  - first:
+      213: -3252805934191234499
+    second: MovingHead1_110
+  - first:
+      213: -132272095181149560
+    second: MovingHead1_111
+  - first:
+      213: -1419458372323137619
+    second: MovingHead1_112
+  - first:
+      213: 6441981233667135721
+    second: MovingHead1_113
+  - first:
+      213: 1589045603214289110
+    second: MovingHead1_114
+  - first:
+      213: -7189957230330819963
+    second: MovingHead1_115
+  - first:
+      213: 6942620785117418765
+    second: MovingHead1_116
+  - first:
+      213: 2150063096035380709
+    second: MovingHead1_117
+  - first:
+      213: 1192733236002722768
+    second: MovingHead1_118
+  - first:
+      213: 4512220056020601378
+    second: MovingHead1_119
+  - first:
+      213: -1134248058701532915
+    second: MovingHead1_120
+  - first:
+      213: -8915124436903080253
+    second: MovingHead1_121
+  - first:
+      213: -7463269387718310211
+    second: MovingHead1_122
+  - first:
+      213: 4780180048021408018
+    second: MovingHead1_123
+  - first:
+      213: 4338477147506068367
+    second: MovingHead1_124
+  - first:
+      213: 879321971416546193
+    second: MovingHead1_125
+  - first:
+      213: 904993043463308478
+    second: MovingHead1_126
+  - first:
+      213: -1846961058949006219
+    second: MovingHead1_127
+  - first:
+      213: 972170859621204484
+    second: MovingHead1_128
+  - first:
+      213: 2740227960605486208
+    second: MovingHead1_129
+  - first:
+      213: -833946282328490065
+    second: MovingHead1_130
+  - first:
+      213: 1993924651966797998
+    second: MovingHead1_131
+  - first:
+      213: 8943428260805089351
+    second: MovingHead1_132
+  - first:
+      213: 4123310189932804210
+    second: MovingHead1_133
+  - first:
+      213: 3289551116578911515
+    second: MovingHead1_134
+  - first:
+      213: 6424764829581778192
+    second: MovingHead1_135
+  - first:
+      213: -5282211780833162763
+    second: MovingHead1_136
+  - first:
+      213: 1704974236112047500
+    second: MovingHead1_137
+  - first:
+      213: -5310810360892275813
+    second: MovingHead1_138
+  - first:
+      213: 7058342780214760396
+    second: MovingHead1_139
+  - first:
+      213: -4374669027791962889
+    second: MovingHead1_140
+  - first:
+      213: 5341998299191257202
+    second: MovingHead1_141
+  - first:
+      213: 8551895159886178221
+    second: MovingHead1_142
+  - first:
+      213: -8834317316069464310
+    second: MovingHead1_143
+  - first:
+      213: 3293092392581473619
+    second: MovingHead1_144
+  - first:
+      213: -745910936984993912
+    second: MovingHead1_145
+  - first:
+      213: -865173396296705369
+    second: MovingHead1_146
+  - first:
+      213: -7999288663528755770
+    second: MovingHead1_147
+  - first:
+      213: -1341507333439688110
+    second: MovingHead1_148
+  - first:
+      213: 8741807077017322384
+    second: MovingHead1_149
+  - first:
+      213: -6251382187259613683
+    second: MovingHead1_150
+  - first:
+      213: 6144993450494446460
+    second: MovingHead1_151
+  - first:
+      213: 6263089578518032426
+    second: MovingHead1_152
+  - first:
+      213: 6251594942586520133
+    second: MovingHead1_153
+  - first:
+      213: -8451353308547108034
+    second: MovingHead1_154
+  - first:
+      213: 8051924863975760457
+    second: MovingHead1_155
+  - first:
+      213: -7569900194188978719
+    second: MovingHead1_156
+  - first:
+      213: -7409904876412761641
+    second: MovingHead1_157
+  - first:
+      213: -476319778743740785
+    second: MovingHead1_158
+  - first:
+      213: 2254717089881865195
+    second: MovingHead1_159
+  - first:
+      213: -2977180307654101171
+    second: MovingHead1_160
+  - first:
+      213: -2441800770656286303
+    second: MovingHead1_161
+  - first:
+      213: 4952435921088447020
+    second: MovingHead1_162
+  - first:
+      213: -958796744643410722
+    second: MovingHead1_163
+  - first:
+      213: 3827464467403471980
+    second: MovingHead1_164
+  - first:
+      213: 8644776250315838700
+    second: MovingHead1_165
+  - first:
+      213: -1198055784826297607
+    second: MovingHead1_166
+  - first:
+      213: 6348699831674573522
+    second: MovingHead1_167
+  - first:
+      213: -4289737451506245294
+    second: MovingHead1_168
+  - first:
+      213: -96535751144685469
+    second: MovingHead1_169
+  - first:
+      213: 8666503337542477173
+    second: MovingHead1_170
+  - first:
+      213: -1601353478569133844
+    second: MovingHead1_171
+  - first:
+      213: -6462321859426028416
+    second: MovingHead1_172
+  - first:
+      213: -3327698905785549282
+    second: MovingHead1_173
+  - first:
+      213: -2654350571780995355
+    second: MovingHead1_174
+  - first:
+      213: 5869285930716566580
+    second: MovingHead1_175
+  - first:
+      213: 374659827904753549
+    second: MovingHead1_176
+  - first:
+      213: -4226556313768384702
+    second: MovingHead1_177
+  - first:
+      213: 8149406204366178992
+    second: MovingHead1_178
+  - first:
+      213: -5227191818872956913
+    second: MovingHead1_179
+  - first:
+      213: 4731058301380978067
+    second: MovingHead1_180
+  - first:
+      213: -3447981028791828922
+    second: MovingHead1_181
+  - first:
+      213: -230578739083574162
+    second: MovingHead1_182
+  - first:
+      213: 3266778966766206946
+    second: MovingHead1_183
+  - first:
+      213: -7722031939116206723
+    second: MovingHead1_184
+  - first:
+      213: 7862189318333345392
+    second: MovingHead1_185
+  - first:
+      213: -7079731741615516275
+    second: MovingHead1_186
+  - first:
+      213: -4509809042818250467
+    second: MovingHead1_187
+  - first:
+      213: -3017288155161578830
+    second: MovingHead1_188
+  - first:
+      213: 3302486637229887825
+    second: MovingHead1_189
+  - first:
+      213: -1722309511014502541
+    second: MovingHead1_190
+  - first:
+      213: 4598458991723872572
+    second: MovingHead1_191
+  - first:
+      213: -6564372710154866592
+    second: MovingHead1_192
+  - first:
+      213: -4968902279895312888
+    second: MovingHead1_193
+  - first:
+      213: -81199202909090166
+    second: MovingHead1_194
+  - first:
+      213: 6404845406109087867
+    second: MovingHead1_195
+  - first:
+      213: 6434908465145629275
+    second: MovingHead1_196
+  - first:
+      213: 8679153807340091399
+    second: MovingHead1_197
+  - first:
+      213: 9220227215910312070
+    second: MovingHead1_198
+  - first:
+      213: -8645707312502444092
+    second: MovingHead1_199
+  - first:
+      213: 4568860050260676702
+    second: MovingHead1_200
+  - first:
+      213: -1669072615101798652
+    second: MovingHead1_201
+  - first:
+      213: 3235956554449656713
+    second: MovingHead1_202
+  - first:
+      213: -3970663310796883277
+    second: MovingHead1_203
+  - first:
+      213: -5208352720895646867
+    second: MovingHead1_204
+  - first:
+      213: 1015298595128444677
+    second: MovingHead1_205
+  - first:
+      213: 7375529969517630585
+    second: MovingHead1_206
+  - first:
+      213: 1403632397483125333
+    second: MovingHead1_207
+  - first:
+      213: 8969804928794189818
+    second: MovingHead1_208
+  - first:
+      213: 8211537050215887410
+    second: MovingHead1_209
+  - first:
+      213: 9130032762556225244
+    second: MovingHead1_210
+  - first:
+      213: -7704997042188413491
+    second: MovingHead1_211
+  - first:
+      213: 7898445870997596880
+    second: MovingHead1_212
+  - first:
+      213: -6106928828243768041
+    second: MovingHead1_213
+  - first:
+      213: -5532012626449936067
+    second: MovingHead1_214
+  - first:
+      213: -2568468434352899819
+    second: MovingHead1_215
+  - first:
+      213: 5684043511030283539
+    second: MovingHead1_216
+  - first:
+      213: -3831747990435223384
+    second: MovingHead1_217
+  - first:
+      213: -1433519813819629519
+    second: MovingHead1_218
+  - first:
+      213: 2561437481228639746
+    second: MovingHead1_219
+  - first:
+      213: -4761376902540137375
+    second: MovingHead1_220
+  - first:
+      213: 2455917080432367509
+    second: MovingHead1_221
+  - first:
+      213: -4986501829207253102
+    second: MovingHead1_222
+  - first:
+      213: 2166586525014964687
+    second: MovingHead1_223
+  - first:
+      213: -3288209446269242360
+    second: MovingHead1_224
+  - first:
+      213: -4755546086263471855
+    second: MovingHead1_225
+  - first:
+      213: -9087229276723185665
+    second: MovingHead1_226
+  - first:
+      213: -4290266617806310434
+    second: MovingHead1_227
+  - first:
+      213: -8558646011608182569
+    second: MovingHead1_228
+  - first:
+      213: -918877534281978396
+    second: MovingHead1_229
+  - first:
+      213: 4076575269509423820
+    second: MovingHead1_230
+  - first:
+      213: -1659138234416466274
+    second: MovingHead1_231
+  - first:
+      213: 5598752427840526933
+    second: MovingHead1_232
+  - first:
+      213: 3993753477068245497
+    second: MovingHead1_233
+  - first:
+      213: 3868960839725645662
+    second: MovingHead1_234
+  - first:
+      213: -5992316437652946884
+    second: MovingHead1_235
+  - first:
+      213: -850107210944972383
+    second: MovingHead1_236
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MovingHead1_0
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1972
+        width: 93
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a35a5906a3d7e120800000000000000
+      internalID: 2443154032946729890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_1
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1989
+        width: 84
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120efdecfd68da620800000000000000
+      internalID: 2787032040218812449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1971
+        width: 102
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73260c35d86430cd0800000000000000
+      internalID: -2593151387625823689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1965
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b039e3fe73b03fc70800000000000000
+      internalID: 9003552414908715787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_4
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 1922
+        width: 22
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e3a84fef89b9b80800000000000000
+      internalID: -8386941660255601080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_5
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1862
+        width: 216
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97628f7a39f170f60800000000000000
+      internalID: 8000397982085686905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_6
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 1936
+        width: 96
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a71f8abe290384d0800000000000000
+      internalID: -3133650819416647775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1890
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef97efd6be648c00800000000000000
+      internalID: 901967557100543974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_8
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1794
+        width: 120
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725f4f5e765c640d0800000000000000
+      internalID: -3438844215420455641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_9
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1849
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2befa31931b7850800000000000000
+      internalID: 6375711211954025144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_10
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1841
+        width: 64
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d8f1b90b2b4b6d0800000000000000
+      internalID: -2975556982198530686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_11
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1833
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea18a5493629f1b0800000000000000
+      internalID: -5622420632371717398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_12
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1838
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921f3a5f8a87a8660800000000000000
+      internalID: 7388850805725720873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_13
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1815
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7b461160fd46e60800000000000000
+      internalID: 7954728058997749759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_14
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1755
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba7a864db85d4e10800000000000000
+      internalID: 2183498964300102323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_15
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1720
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862368d215adc9b50800000000000000
+      internalID: 6601391196009280104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_16
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1707
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11412155abd847d10800000000000000
+      internalID: 2122477155829027857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_17
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1760
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac933f0400863760800000000000000
+      internalID: 7437272589572218017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_18
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1763
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a261d05dc7657d0800000000000000
+      internalID: -2930017253068494336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_19
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1751
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4c8fa62566d4a90800000000000000
+      internalID: -7328088514493889350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_20
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1747
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a599f558330a1a0800000000000000
+      internalID: -6800378789401896370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_21
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1674
+        width: 103
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e7a45c4b3a97480800000000000000
+      internalID: -8900903191721640315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_22
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1714
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af564990217426e50800000000000000
+      internalID: 6801076530078574074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_23
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1748
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ba443510065b540800000000000000
+      internalID: 5023026518209899344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_24
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1749
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93122aa0d7a809fb0800000000000000
+      internalID: -4643058946165038791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_25
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1732
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e4008cd747c2930800000000000000
+      internalID: 4119795842712358477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_26
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1746
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5dcb414ecedcb50800000000000000
+      internalID: 6615203892021745144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_27
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1742
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bdf4828a3740fc0800000000000000
+      internalID: -3529569041883604099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_28
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1744
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c0148ce52b2cb30800000000000000
+      internalID: 4306200313875991707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_29
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1732
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd23230ba7ed2080800000000000000
+      internalID: -9210450941224735234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_30
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1727
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a6e1eaeceaa9b60800000000000000
+      internalID: 7753701911179455048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 41
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb8698e4e9329440800000000000000
+      internalID: 4941075396496362427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1657
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c6360787c34b870800000000000000
+      internalID: 8697643268338576462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_33
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1568
+        width: 120
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c015922d66281a20800000000000000
+      internalID: 3033216599207514304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_34
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1570
+        width: 150
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c63d2ce2b4f8f20800000000000000
+      internalID: 3427040505661451388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_35
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1677
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da056d3bf0c78790800000000000000
+      internalID: -7527836066827138347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_36
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1671
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e79ac9161bf18910800000000000000
+      internalID: 1838026195284432865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_37
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b7d72ec52e755b0800000000000000
+      internalID: -5379582341306025072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_38
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1646
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1ffc0a5d8ebc8f0800000000000000
+      internalID: -519065327807499804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_39
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1645
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8e6e85595d7e2b0800000000000000
+      internalID: -5555236777919846178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_40
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1644
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e62cf71badb106f0800000000000000
+      internalID: -720085922863110432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_41
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1587
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02aa6ee3953774f0800000000000000
+      internalID: -831136696750136819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_42
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1605
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a67f00e025298fb0800000000000000
+      internalID: -4645140717527664986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_43
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1607
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26352c30eb9bceb50800000000000000
+      internalID: 6623873377713148770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_44
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 1610
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f574ae38305e620800000000000000
+      internalID: 2802650208214146921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_45
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1598
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a436119e7777a54b0800000000000000
+      internalID: -5450913042083519670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_46
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1594
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e4cfb3ab5feaa60800000000000000
+      internalID: 7687351794187128340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_47
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1588
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217526600588cdf70800000000000000
+      internalID: 9213388814979061522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_48
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1596
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f26eeb83df931380800000000000000
+      internalID: -9001675499248917767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_49
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1579
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf68a871d0f84870800000000000000
+      internalID: 8667442265337655218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_50
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1593
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37f5bdb01588e980800000000000000
+      internalID: -8509405188967762116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_51
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1554
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fc588f000ee7020800000000000000
+      internalID: 2341555151053377433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_52
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1574
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f262c71d2e76788b0800000000000000
+      internalID: -5150033425000028625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_53
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1591
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018d99179540c2570800000000000000
+      internalID: 8443128183617345552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_54
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 1586
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e668f4a5595da1810800000000000000
+      internalID: 1736935443746752110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_55
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1533
+        width: 115
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9f547ed7d31c060800000000000000
+      internalID: 6971921309106567642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_56
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1575
+        width: 76
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f96aaa7177ba460800000000000000
+      internalID: 7254022568341315425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_57
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1549
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996ec6a38fff2e420800000000000000
+      internalID: 2657968171699201689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_58
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1515
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998f2d233f1d7a160800000000000000
+      internalID: 7036823785249634457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_59
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1477
+        width: 148
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ad60f031fa25af0800000000000000
+      internalID: -409072119745947003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_60
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1524
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce278412eef16d010800000000000000
+      internalID: 1213192257244001004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_61
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1518
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc4d284483be4570800000000000000
+      internalID: 8452890931348982995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1502
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a5648a35a0f0ff0800000000000000
+      internalID: -67824114965521850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1470
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c56021f4902c1450800000000000000
+      internalID: 6060755022606525888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_64
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1502
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e67316c3c3dda00800000000000000
+      internalID: 782848140259061332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_65
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1493
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1aee1888c0ce1370800000000000000
+      internalID: 8295279531172751901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_66
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1460
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83163bdb77052e20800000000000000
+      internalID: 3325072128423105418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_67
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1454
+        width: 88
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c839d3a82b0064a80800000000000000
+      internalID: -8483092081282280564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_68
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1439
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bb862ae4546c350800000000000000
+      internalID: 6036588554571266900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_69
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1258
+        width: 203
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f91aac4604b4540800000000000000
+      internalID: 4993155413510823728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_70
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1441
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fae801105ead21a0800000000000000
+      internalID: -6832613400744760584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_71
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1422
+        width: 76
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac39d33bd3d2faa0800000000000000
+      internalID: -6128603204476650323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_72
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1372
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f11464ec22c0e80800000000000000
+      internalID: -8211149751265976551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_73
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1380
+        width: 115
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e158ac008283dbbc0800000000000000
+      internalID: -3765791968948746978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_74
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 1396
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910018c4293b7f40800000000000000
+      internalID: 5727234181269815702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_75
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 1344
+        width: 94
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc346c6626208df0800000000000000
+      internalID: -180102038625698617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_76
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1234
+        width: 74
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2c0fa235c0638d0800000000000000
+      internalID: -2867090561432501537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_77
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1202
+        width: 64
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caf2d214562ad700800000000000000
+      internalID: 565806845723343560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_78
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1283
+        width: 79
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964daf858affdbad0800000000000000
+      internalID: -2684708704330525591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_79
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1228
+        width: 93
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed09dc0fe9ac1ce80800000000000000
+      internalID: -8160018265824980770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_80
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 776
+        width: 695
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323a306de95d12020800000000000000
+      internalID: 2315366561617257251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_81
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1285
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59701c1d26e66c50800000000000000
+      internalID: 6658262180532615515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_82
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1282
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678e68ea603ed0fe0800000000000000
+      internalID: -1221070306110150538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_83
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 1265
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84989359137668330800000000000000
+      internalID: 3712768405468186952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_84
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1189
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc638137ac7b95cd0800000000000000
+      internalID: -2568820032295913780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_85
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1045
+        width: 192
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fed8956aa5f37d0800000000000000
+      internalID: -2936528761508729032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_86
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1198
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cdb5eb1fd21ecd0800000000000000
+      internalID: -2530690999301448601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_87
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 1206
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0742fe51b4790fa0800000000000000
+      internalID: -5834003537130797298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_88
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1169
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e296fa5399488e0800000000000000
+      internalID: -1692059104129241496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_89
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1112
+        width: 46
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc30c4ef040af5630800000000000000
+      internalID: 3918026401840366543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_90
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1185
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4410d6fa450d8790800000000000000
+      internalID: -7526353582739680181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_91
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1032
+        width: 52
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d8187584431ba70800000000000000
+      internalID: 8840905028815392045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_92
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1129
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf18cd155e8d9780800000000000000
+      internalID: -8674620811022688311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_93
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 896
+        width: 61
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c30e2778ef48760800000000000000
+      internalID: 7459366740533722158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_94
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1040
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda30e1cd0a5cea60800000000000000
+      internalID: 7704632077657848543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_95
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1032
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5880c6036d963040800000000000000
+      internalID: 4627058715810367583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_96
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1028
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a5ef1cd8fe730e0800000000000000
+      internalID: -2290098493370508798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_97
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1036
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b017e3d5e5c37a0800000000000000
+      internalID: -6396133616200381612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_98
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1030
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fad11c3787e8efb0800000000000000
+      internalID: -4618186849854039308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_99
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1033
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872a5002bdeba6c60800000000000000
+      internalID: 7812266351971902072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_100
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1011
+        width: 14
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db66c3f7094427720800000000000000
+      internalID: 2842409702224848573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_101
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 1045
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fdee073bf893cb0800000000000000
+      internalID: -4883714320049971360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_102
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 1032
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3197db95ab868dc0800000000000000
+      internalID: -3637066105654636228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_103
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1053
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8c56a7dc8d68d60800000000000000
+      internalID: 7892233774046759119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_104
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 963
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fbe24e7bbfe4ed0800000000000000
+      internalID: -2427726381880262850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_105
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 989
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c6123472843eed0800000000000000
+      internalID: -2385984044109042627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_106
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 955
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878d16273d4eabbf0800000000000000
+      internalID: -307682027713210248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_107
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 946
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae89baf31b8032c80800000000000000
+      internalID: -8348819726844323606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_108
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 948
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658b6e61210a4cc90800000000000000
+      internalID: -7150414308803430314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_109
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 912
+        width: 26
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8bc33f5e7ca9380800000000000000
+      internalID: -8963632317885269786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_110
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 927
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32bf39ac36bbd2d0800000000000000
+      internalID: -3252805934191234499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_111
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 903
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ae701fa331a2ef0800000000000000
+      internalID: -132272095181149560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_112
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 879
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7a93881221d4ce0800000000000000
+      internalID: -1419458372323137619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_113
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 909
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8567a0dc3866950800000000000000
+      internalID: 6441981233667135721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_114
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 899
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8eb779e8c6d0610800000000000000
+      internalID: 1589045603214289110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_115
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 893
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a41e73ef3283c90800000000000000
+      internalID: -7189957230330819963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_116
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 885
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05da2b02d4295060800000000000000
+      internalID: 6942620785117418765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_117
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 887
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed8ddb8efe86dd10800000000000000
+      internalID: 2150063096035380709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_118
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 751
+        width: 56
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d39ebb0f807d8010800000000000000
+      internalID: 1192733236002722768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_119
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 887
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a4083fb30ae9e30800000000000000
+      internalID: 4512220056020601378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_120
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 879
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d013bed66675240f0800000000000000
+      internalID: -1134248058701532915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_121
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 883
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ceccf91f8d174480800000000000000
+      internalID: -8915124436903080253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_122
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 875
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6c002b8042d6890800000000000000
+      internalID: -7463269387718310211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_123
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 877
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219c9bc5d6c965240800000000000000
+      internalID: 4780180048021408018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_124
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 880
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bcf3bbafd553c30800000000000000
+      internalID: 4338477147506068367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_125
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 782
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bba759caaf33c00800000000000000
+      internalID: 879321971416546193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_126
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 836
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb484dfc06e2f8c00800000000000000
+      internalID: 904993043463308478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_127
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 802
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c7d57d3b64e56e0800000000000000
+      internalID: -1846961058949006219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_128
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 790
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40245bcfe38dd7d00800000000000000
+      internalID: 972170859621204484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_129
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 822
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cab73dfce370620800000000000000
+      internalID: 2740227960605486208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_130
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 816
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf7d00564a3d64f0800000000000000
+      internalID: -833946282328490065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_131
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 745
+        width: 18
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8106d18e7dbab10800000000000000
+      internalID: 1993924651966797998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_132
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 767
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7481a7f6e907d1c70800000000000000
+      internalID: 8943428260805089351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_133
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 754
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27871b185c0f83930800000000000000
+      internalID: 4123310189932804210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_134
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 724
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15fc2ecf45d6ad20800000000000000
+      internalID: 3289551116578911515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_135
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 774
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d15a89299592950800000000000000
+      internalID: 6424764829581778192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_136
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 325
+        width: 151
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f94e072f50d1b6b0800000000000000
+      internalID: -5282211780833162763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_137
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 746
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8dc6aec80949a710800000000000000
+      internalID: 1704974236112047500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_138
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 761
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b934d895d163c46b0800000000000000
+      internalID: -5310810360892275813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_139
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 726
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3d4a5ac5544f160800000000000000
+      internalID: 7058342780214760396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_140
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 620
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc7e8c72bd0a43c0800000000000000
+      internalID: -4374669027791962889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_141
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 538
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27829066627922a40800000000000000
+      internalID: 5341998299191257202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_142
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 588
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7e569865f6ea670800000000000000
+      internalID: 8551895159886178221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_143
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 579
+        width: 28
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07e89e0533366580800000000000000
+      internalID: -8834317316069464310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_144
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 680
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3552c50651a63bd20800000000000000
+      internalID: 3293092392581473619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_145
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 632
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f3eee64fdf5a5f0800000000000000
+      internalID: -745910936984993912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_146
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 637
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aadd9441694ef3f0800000000000000
+      internalID: -865173396296705369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_147
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 600
+        width: 76
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd2f82b751dcf090800000000000000
+      internalID: -7999288663528755770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_148
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 704
+        width: 73
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252feb61032026de0800000000000000
+      internalID: -1341507333439688110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_149
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 650
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930d907833215970800000000000000
+      internalID: 8741807077017322384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_150
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 572
+        width: 151
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eaf2d9501ae39a0800000000000000
+      internalID: -6251382187259613683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_151
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 385
+        width: 71
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bc2d35cf6674550800000000000000
+      internalID: 6144993450494446460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_152
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 431
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20b404d9c6fae650800000000000000
+      internalID: 6263089578518032426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_153
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 353
+        width: 26
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5428f785a7022c650800000000000000
+      internalID: 6251594942586520133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_154
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 291
+        width: 70
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e333abc61f2c6ba80800000000000000
+      internalID: -8451353308547108034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_155
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 365
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942296bb00f2ebf60800000000000000
+      internalID: 8051924863975760457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_156
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 260
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5943461ef42f690800000000000000
+      internalID: -7569900194188978719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_157
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 276
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d98bf536caba2990800000000000000
+      internalID: -7409904876412761641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_158
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 242
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f869c745fa5c369f0800000000000000
+      internalID: -476319778743740785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_159
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 195
+        width: 50
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb396b4f3d5a4f10800000000000000
+      internalID: 2254717089881865195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_160
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 169
+        width: 80
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d473df1b84eeea6d0800000000000000
+      internalID: -2977180307654101171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_161
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 202
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9c1c4e22bfc1ed0800000000000000
+      internalID: -2441800770656286303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_162
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 189
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c228c592b369ab440800000000000000
+      internalID: 4952435921088447020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_163
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 159
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed48abfc07ba1b2f0800000000000000
+      internalID: -958796744643410722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_164
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 176
+        width: 99
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c730287a2ed1530800000000000000
+      internalID: 3827464467403471980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_165
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 195
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce41fca923a68f770800000000000000
+      internalID: 8644776250315838700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_166
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 153
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2a35c7c96af5fe0800000000000000
+      internalID: -1198055784826297607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_167
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 185
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d29b8c2cdc1b1850800000000000000
+      internalID: 6348699831674573522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_168
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 182
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251e74f048ac774c0800000000000000
+      internalID: -4289737451506245294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_169
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 137
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36045ecee3909aef0800000000000000
+      internalID: -96535751144685469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_170
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 129
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575e4fe4eda954870800000000000000
+      internalID: 8666503337542477173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_171
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 153
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8fc0ede79d6c9e0800000000000000
+      internalID: -1601353478569133844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_172
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 151
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0847ba8f1883156a0800000000000000
+      internalID: -6462321859426028416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_173
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 143
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e3231e973a1d1d0800000000000000
+      internalID: -3327698905785549282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_174
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 126
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e683a3e73ad92bd0800000000000000
+      internalID: -2654350571780995355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_175
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 52
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4341f890574e37150800000000000000
+      internalID: 5869285930716566580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_176
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 100
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f2fd1e02f033500800000000000000
+      internalID: 374659827904753549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_177
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 109
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247a6a60d614855c0800000000000000
+      internalID: -4226556313768384702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_178
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 110
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba4c95f3c1881170800000000000000
+      internalID: 8149406204366178992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_179
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 88
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08df3f4cb84577b0800000000000000
+      internalID: -5227191818872956913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_180
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 117
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395e979757818a140800000000000000
+      internalID: 4731058301380978067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_181
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64eb392c58f4620d0800000000000000
+      internalID: -3447981028791828922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_182
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 117
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e648a24cbd1dcccf0800000000000000
+      internalID: -230578739083574162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_183
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 118
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef31d1892ee55d20800000000000000
+      internalID: 3266778966766206946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_184
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 3
+        width: 57
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75f1cc4dd4d5d490800000000000000
+      internalID: -7722031939116206723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_185
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 96
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e2124878b1c1d60800000000000000
+      internalID: 7862189318333345392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_186
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 88
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8513f3bd7dbfbd90800000000000000
+      internalID: -7079731741615516275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_187
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 95
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1949fdc190f961c0800000000000000
+      internalID: -4509809042818250467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_188
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 82
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2b99eb8607026d0800000000000000
+      internalID: -3017288155161578830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_189
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151df87691ac4dd20800000000000000
+      internalID: 3302486637229887825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_190
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 84
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f24baff902918e0800000000000000
+      internalID: -1722309511014502541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_191
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 93
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3107ebd61201df30800000000000000
+      internalID: 4598458991723872572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_192
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 48
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06073f5bcc9a6e4a0800000000000000
+      internalID: -6564372710154866592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_193
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 79
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806163be3b9ea0bb0800000000000000
+      internalID: -4968902279895312888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_194
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 89
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e0f8251c58fdef0800000000000000
+      internalID: -81199202909090166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_195
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 69
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78bc6866f492e850800000000000000
+      internalID: 6404845406109087867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_196
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 76
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ac82bc7236d4950800000000000000
+      internalID: 6434908465145629275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_197
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 29
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7083c75576c827870800000000000000
+      internalID: 8679153807340091399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_198
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 77
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68819b05dc3d4ff70800000000000000
+      internalID: 9220227215910312070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_199
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 75
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf6b469107440880800000000000000
+      internalID: -8645707312502444092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_200
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50d244420ad76f30800000000000000
+      internalID: 4568860050260676702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_201
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 77
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4076688bc4346d8e0800000000000000
+      internalID: -1669072615101798652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_202
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b9198675d68ec20800000000000000
+      internalID: 3235956554449656713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_203
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 72
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba764d91ce55e8c0800000000000000
+      internalID: -3970663310796883277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_204
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 74
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63631e9bc638b7b0800000000000000
+      internalID: -5208352720895646867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_205
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 64
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507859761b0171e00800000000000000
+      internalID: 1015298595128444677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_206
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 17
+        width: 29
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97498571e652b5660800000000000000
+      internalID: 7375529969517630585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_207
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 23
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a263f8a34ba7310800000000000000
+      internalID: 1403632397483125333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_208
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 50
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff53550f062b7c70800000000000000
+      internalID: 8969804928794189818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_209
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 70
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232b31ac07d35f170800000000000000
+      internalID: 8211537050215887410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_210
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 60
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd697dfac6464be70800000000000000
+      internalID: 9130032762556225244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_211
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 67
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc59ce0530a521590800000000000000
+      internalID: -7704997042188413491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_212
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 65
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da66720caaec9d60800000000000000
+      internalID: 7898445870997596880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_213
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 60
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d00fb2694df3ba0800000000000000
+      internalID: -6106928828243768041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_214
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31d97b73d75a33b0800000000000000
+      internalID: -5532012626449936067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_215
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 38
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51977993197fa5cd0800000000000000
+      internalID: -2568468434352899819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_216
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31df2da3577c1ee40800000000000000
+      internalID: 5684043511030283539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_217
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 54
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8aa411185e2dac0800000000000000
+      internalID: -3831747990435223384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_218
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 0
+        width: 202
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1300cce035d1b1ce0800000000000000
+      internalID: -1433519813819629519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_219
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 53
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e110f61dd0c8320800000000000000
+      internalID: 2561437481228639746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_220
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 55
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c685a1fe03cedb0800000000000000
+      internalID: -4761376902540137375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_221
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 44
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5975cf8929b251220800000000000000
+      internalID: 2455917080432367509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_222
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 38
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f144681036ccab0800000000000000
+      internalID: -4986501829207253102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_223
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 50
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc93aa627f2411e10800000000000000
+      internalID: 2166586525014964687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_224
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804b9082eeeed52d0800000000000000
+      internalID: -3288209446269242360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_225
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 49
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111444fc708e00eb0800000000000000
+      internalID: -4755546086263471855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_226
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 36
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff772687e1da3e180800000000000000
+      internalID: -9087229276723185665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_227
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed330fded39e574c0800000000000000
+      internalID: -4290266617806310434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_228
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0d7cf4cc4993980800000000000000
+      internalID: -8558646011608182569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_229
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed290140cd7f33f0800000000000000
+      internalID: -918877534281978396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_230
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 0
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc26047eb97e29830800000000000000
+      internalID: 4076575269509423820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_231
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 10
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e967658f09e89f8e0800000000000000
+      internalID: -1659138234416466274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_232
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a5ace6ba3c2bd40800000000000000
+      internalID: 5598752427840526933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_233
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f94229a0a9ac6730800000000000000
+      internalID: 3993753477068245497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_234
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f7eb5926f41b530800000000000000
+      internalID: 3868960839725645662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_235
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3046f7d2f307dca0800000000000000
+      internalID: -5992316437652946884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MovingHead1_236
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a970a6eeffc334f0800000000000000
+      internalID: -850107210944972383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MovingHead1_0: 2443154032946729890
+      MovingHead1_1: 2787032040218812449
+      MovingHead1_10: -2975556982198530686
+      MovingHead1_100: 2842409702224848573
+      MovingHead1_101: -4883714320049971360
+      MovingHead1_102: -3637066105654636228
+      MovingHead1_103: 7892233774046759119
+      MovingHead1_104: -2427726381880262850
+      MovingHead1_105: -2385984044109042627
+      MovingHead1_106: -307682027713210248
+      MovingHead1_107: -8348819726844323606
+      MovingHead1_108: -7150414308803430314
+      MovingHead1_109: -8963632317885269786
+      MovingHead1_11: -5622420632371717398
+      MovingHead1_110: -3252805934191234499
+      MovingHead1_111: -132272095181149560
+      MovingHead1_112: -1419458372323137619
+      MovingHead1_113: 6441981233667135721
+      MovingHead1_114: 1589045603214289110
+      MovingHead1_115: -7189957230330819963
+      MovingHead1_116: 6942620785117418765
+      MovingHead1_117: 2150063096035380709
+      MovingHead1_118: 1192733236002722768
+      MovingHead1_119: 4512220056020601378
+      MovingHead1_12: 7388850805725720873
+      MovingHead1_120: -1134248058701532915
+      MovingHead1_121: -8915124436903080253
+      MovingHead1_122: -7463269387718310211
+      MovingHead1_123: 4780180048021408018
+      MovingHead1_124: 4338477147506068367
+      MovingHead1_125: 879321971416546193
+      MovingHead1_126: 904993043463308478
+      MovingHead1_127: -1846961058949006219
+      MovingHead1_128: 972170859621204484
+      MovingHead1_129: 2740227960605486208
+      MovingHead1_13: 7954728058997749759
+      MovingHead1_130: -833946282328490065
+      MovingHead1_131: 1993924651966797998
+      MovingHead1_132: 8943428260805089351
+      MovingHead1_133: 4123310189932804210
+      MovingHead1_134: 3289551116578911515
+      MovingHead1_135: 6424764829581778192
+      MovingHead1_136: -5282211780833162763
+      MovingHead1_137: 1704974236112047500
+      MovingHead1_138: -5310810360892275813
+      MovingHead1_139: 7058342780214760396
+      MovingHead1_14: 2183498964300102323
+      MovingHead1_140: -4374669027791962889
+      MovingHead1_141: 5341998299191257202
+      MovingHead1_142: 8551895159886178221
+      MovingHead1_143: -8834317316069464310
+      MovingHead1_144: 3293092392581473619
+      MovingHead1_145: -745910936984993912
+      MovingHead1_146: -865173396296705369
+      MovingHead1_147: -7999288663528755770
+      MovingHead1_148: -1341507333439688110
+      MovingHead1_149: 8741807077017322384
+      MovingHead1_15: 6601391196009280104
+      MovingHead1_150: -6251382187259613683
+      MovingHead1_151: 6144993450494446460
+      MovingHead1_152: 6263089578518032426
+      MovingHead1_153: 6251594942586520133
+      MovingHead1_154: -8451353308547108034
+      MovingHead1_155: 8051924863975760457
+      MovingHead1_156: -7569900194188978719
+      MovingHead1_157: -7409904876412761641
+      MovingHead1_158: -476319778743740785
+      MovingHead1_159: 2254717089881865195
+      MovingHead1_16: 2122477155829027857
+      MovingHead1_160: -2977180307654101171
+      MovingHead1_161: -2441800770656286303
+      MovingHead1_162: 4952435921088447020
+      MovingHead1_163: -958796744643410722
+      MovingHead1_164: 3827464467403471980
+      MovingHead1_165: 8644776250315838700
+      MovingHead1_166: -1198055784826297607
+      MovingHead1_167: 6348699831674573522
+      MovingHead1_168: -4289737451506245294
+      MovingHead1_169: -96535751144685469
+      MovingHead1_17: 7437272589572218017
+      MovingHead1_170: 8666503337542477173
+      MovingHead1_171: -1601353478569133844
+      MovingHead1_172: -6462321859426028416
+      MovingHead1_173: -3327698905785549282
+      MovingHead1_174: -2654350571780995355
+      MovingHead1_175: 5869285930716566580
+      MovingHead1_176: 374659827904753549
+      MovingHead1_177: -4226556313768384702
+      MovingHead1_178: 8149406204366178992
+      MovingHead1_179: -5227191818872956913
+      MovingHead1_18: -2930017253068494336
+      MovingHead1_180: 4731058301380978067
+      MovingHead1_181: -3447981028791828922
+      MovingHead1_182: -230578739083574162
+      MovingHead1_183: 3266778966766206946
+      MovingHead1_184: -7722031939116206723
+      MovingHead1_185: 7862189318333345392
+      MovingHead1_186: -7079731741615516275
+      MovingHead1_187: -4509809042818250467
+      MovingHead1_188: -3017288155161578830
+      MovingHead1_189: 3302486637229887825
+      MovingHead1_19: -7328088514493889350
+      MovingHead1_190: -1722309511014502541
+      MovingHead1_191: 4598458991723872572
+      MovingHead1_192: -6564372710154866592
+      MovingHead1_193: -4968902279895312888
+      MovingHead1_194: -81199202909090166
+      MovingHead1_195: 6404845406109087867
+      MovingHead1_196: 6434908465145629275
+      MovingHead1_197: 8679153807340091399
+      MovingHead1_198: 9220227215910312070
+      MovingHead1_199: -8645707312502444092
+      MovingHead1_2: -2593151387625823689
+      MovingHead1_20: -6800378789401896370
+      MovingHead1_200: 4568860050260676702
+      MovingHead1_201: -1669072615101798652
+      MovingHead1_202: 3235956554449656713
+      MovingHead1_203: -3970663310796883277
+      MovingHead1_204: -5208352720895646867
+      MovingHead1_205: 1015298595128444677
+      MovingHead1_206: 7375529969517630585
+      MovingHead1_207: 1403632397483125333
+      MovingHead1_208: 8969804928794189818
+      MovingHead1_209: 8211537050215887410
+      MovingHead1_21: -8900903191721640315
+      MovingHead1_210: 9130032762556225244
+      MovingHead1_211: -7704997042188413491
+      MovingHead1_212: 7898445870997596880
+      MovingHead1_213: -6106928828243768041
+      MovingHead1_214: -5532012626449936067
+      MovingHead1_215: -2568468434352899819
+      MovingHead1_216: 5684043511030283539
+      MovingHead1_217: -3831747990435223384
+      MovingHead1_218: -1433519813819629519
+      MovingHead1_219: 2561437481228639746
+      MovingHead1_22: 6801076530078574074
+      MovingHead1_220: -4761376902540137375
+      MovingHead1_221: 2455917080432367509
+      MovingHead1_222: -4986501829207253102
+      MovingHead1_223: 2166586525014964687
+      MovingHead1_224: -3288209446269242360
+      MovingHead1_225: -4755546086263471855
+      MovingHead1_226: -9087229276723185665
+      MovingHead1_227: -4290266617806310434
+      MovingHead1_228: -8558646011608182569
+      MovingHead1_229: -918877534281978396
+      MovingHead1_23: 5023026518209899344
+      MovingHead1_230: 4076575269509423820
+      MovingHead1_231: -1659138234416466274
+      MovingHead1_232: 5598752427840526933
+      MovingHead1_233: 3993753477068245497
+      MovingHead1_234: 3868960839725645662
+      MovingHead1_235: -5992316437652946884
+      MovingHead1_236: -850107210944972383
+      MovingHead1_24: -4643058946165038791
+      MovingHead1_25: 4119795842712358477
+      MovingHead1_26: 6615203892021745144
+      MovingHead1_27: -3529569041883604099
+      MovingHead1_28: 4306200313875991707
+      MovingHead1_29: -9210450941224735234
+      MovingHead1_3: 9003552414908715787
+      MovingHead1_30: 7753701911179455048
+      MovingHead1_31: 4941075396496362427
+      MovingHead1_32: 8697643268338576462
+      MovingHead1_33: 3033216599207514304
+      MovingHead1_34: 3427040505661451388
+      MovingHead1_35: -7527836066827138347
+      MovingHead1_36: 1838026195284432865
+      MovingHead1_37: -5379582341306025072
+      MovingHead1_38: -519065327807499804
+      MovingHead1_39: -5555236777919846178
+      MovingHead1_4: -8386941660255601080
+      MovingHead1_40: -720085922863110432
+      MovingHead1_41: -831136696750136819
+      MovingHead1_42: -4645140717527664986
+      MovingHead1_43: 6623873377713148770
+      MovingHead1_44: 2802650208214146921
+      MovingHead1_45: -5450913042083519670
+      MovingHead1_46: 7687351794187128340
+      MovingHead1_47: 9213388814979061522
+      MovingHead1_48: -9001675499248917767
+      MovingHead1_49: 8667442265337655218
+      MovingHead1_5: 8000397982085686905
+      MovingHead1_50: -8509405188967762116
+      MovingHead1_51: 2341555151053377433
+      MovingHead1_52: -5150033425000028625
+      MovingHead1_53: 8443128183617345552
+      MovingHead1_54: 1736935443746752110
+      MovingHead1_55: 6971921309106567642
+      MovingHead1_56: 7254022568341315425
+      MovingHead1_57: 2657968171699201689
+      MovingHead1_58: 7036823785249634457
+      MovingHead1_59: -409072119745947003
+      MovingHead1_6: -3133650819416647775
+      MovingHead1_60: 1213192257244001004
+      MovingHead1_61: 8452890931348982995
+      MovingHead1_62: -67824114965521850
+      MovingHead1_63: 6060755022606525888
+      MovingHead1_64: 782848140259061332
+      MovingHead1_65: 8295279531172751901
+      MovingHead1_66: 3325072128423105418
+      MovingHead1_67: -8483092081282280564
+      MovingHead1_68: 6036588554571266900
+      MovingHead1_69: 4993155413510823728
+      MovingHead1_7: 901967557100543974
+      MovingHead1_70: -6832613400744760584
+      MovingHead1_71: -6128603204476650323
+      MovingHead1_72: -8211149751265976551
+      MovingHead1_73: -3765791968948746978
+      MovingHead1_74: 5727234181269815702
+      MovingHead1_75: -180102038625698617
+      MovingHead1_76: -2867090561432501537
+      MovingHead1_77: 565806845723343560
+      MovingHead1_78: -2684708704330525591
+      MovingHead1_79: -8160018265824980770
+      MovingHead1_8: -3438844215420455641
+      MovingHead1_80: 2315366561617257251
+      MovingHead1_81: 6658262180532615515
+      MovingHead1_82: -1221070306110150538
+      MovingHead1_83: 3712768405468186952
+      MovingHead1_84: -2568820032295913780
+      MovingHead1_85: -2936528761508729032
+      MovingHead1_86: -2530690999301448601
+      MovingHead1_87: -5834003537130797298
+      MovingHead1_88: -1692059104129241496
+      MovingHead1_89: 3918026401840366543
+      MovingHead1_9: 6375711211954025144
+      MovingHead1_90: -7526353582739680181
+      MovingHead1_91: 8840905028815392045
+      MovingHead1_92: -8674620811022688311
+      MovingHead1_93: 7459366740533722158
+      MovingHead1_94: 7704632077657848543
+      MovingHead1_95: 4627058715810367583
+      MovingHead1_96: -2290098493370508798
+      MovingHead1_97: -6396133616200381612
+      MovingHead1_98: -4618186849854039308
+      MovingHead1_99: 7812266351971902072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
