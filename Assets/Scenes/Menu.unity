@@ -1987,7 +1987,7 @@ RectTransform:
   m_GameObject: {fileID: 979110185}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 10, y: 10, z: 1}
+  m_LocalScale: {x: 14.948254, y: 14.948254, z: 1.4948254}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1787403940}
@@ -2062,7 +2062,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7469740316118452663, guid: dd6466a88896e44a0bef2f8d7d4b892c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ca55e47b05a6d43648f026beea7e2c26, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2094,7 +2094,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TreatButton
   button: {fileID: 979110187}
   treatImage: {fileID: 979110188}
-  bittenSprite: {fileID: 1269588076273163515, guid: 9b02b0d0468c24749ba2d89a16f0cac3, type: 3}
+  bittenSprite: {fileID: 21300000, guid: d126306fbf8f94b90b85a6d76c38ff49, type: 3}
   punchStrength: {x: 0.3, y: 0.3, z: 0}
   punchDuration: 0.25
   punchFrequency: 20
@@ -2798,14 +2798,14 @@ RectTransform:
   m_GameObject: {fileID: 1787403939}
   m_LocalRotation: {x: -0, y: -0, z: 0.027911866, w: 0.9996104}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.3, y: 0.3, z: 1}
+  m_LocalScale: {x: 0.241665, y: 0.241665, z: 0.80555}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 979110186}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 3.199}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -0.19999695, y: 2.6999998}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1787403941
