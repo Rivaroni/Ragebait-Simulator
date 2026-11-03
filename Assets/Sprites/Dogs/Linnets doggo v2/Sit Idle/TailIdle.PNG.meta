@@ -206,279 +206,6 @@ TextureImporter:
   - first:
       213: 7750701231989016419
     second: TailIdle_67
-  - first:
-      213: -1576279253673884100
-    second: TailIdle_68
-  - first:
-      213: 3833621729212669851
-    second: TailIdle_69
-  - first:
-      213: -9124804720790163192
-    second: TailIdle_70
-  - first:
-      213: -8183882599223915286
-    second: TailIdle_71
-  - first:
-      213: -3220800880882649581
-    second: TailIdle_72
-  - first:
-      213: -7421602278381611422
-    second: TailIdle_73
-  - first:
-      213: -4841339284599903583
-    second: TailIdle_74
-  - first:
-      213: -2808789106675568635
-    second: TailIdle_75
-  - first:
-      213: 2246050996435374134
-    second: TailIdle_76
-  - first:
-      213: -7526833079040600950
-    second: TailIdle_77
-  - first:
-      213: 560074363948277030
-    second: TailIdle_78
-  - first:
-      213: -2539618173892655250
-    second: TailIdle_79
-  - first:
-      213: 6188641374781547996
-    second: TailIdle_80
-  - first:
-      213: -2925934289680710241
-    second: TailIdle_81
-  - first:
-      213: -491183412010172967
-    second: TailIdle_82
-  - first:
-      213: 2493991321495637099
-    second: TailIdle_83
-  - first:
-      213: -2150859391207691636
-    second: TailIdle_84
-  - first:
-      213: -7429498713553573108
-    second: TailIdle_85
-  - first:
-      213: -8833336653153641811
-    second: TailIdle_86
-  - first:
-      213: -4117831749526060384
-    second: TailIdle_87
-  - first:
-      213: 2698324360827395331
-    second: TailIdle_88
-  - first:
-      213: -3390262009090744492
-    second: TailIdle_89
-  - first:
-      213: -1754102474961858528
-    second: TailIdle_90
-  - first:
-      213: -8572777915257597031
-    second: TailIdle_91
-  - first:
-      213: 5362815723210827828
-    second: TailIdle_92
-  - first:
-      213: 7739145745561336668
-    second: TailIdle_93
-  - first:
-      213: -6454189000146703474
-    second: TailIdle_94
-  - first:
-      213: -2420490891017970907
-    second: TailIdle_95
-  - first:
-      213: -2168902958772297368
-    second: TailIdle_96
-  - first:
-      213: 3040254821700265982
-    second: TailIdle_97
-  - first:
-      213: -4436136368626823979
-    second: TailIdle_98
-  - first:
-      213: -565751309624227050
-    second: TailIdle_99
-  - first:
-      213: 7355584850152011490
-    second: TailIdle_100
-  - first:
-      213: -7044638380276437456
-    second: TailIdle_101
-  - first:
-      213: -5987009432354433270
-    second: TailIdle_102
-  - first:
-      213: 752497729338237643
-    second: TailIdle_103
-  - first:
-      213: 3243683743607544174
-    second: TailIdle_104
-  - first:
-      213: 2179314941763389489
-    second: TailIdle_105
-  - first:
-      213: -8161256364464092592
-    second: TailIdle_106
-  - first:
-      213: -9071342089298031817
-    second: TailIdle_107
-  - first:
-      213: 4924556781730141494
-    second: TailIdle_108
-  - first:
-      213: 1936935624251287209
-    second: TailIdle_109
-  - first:
-      213: -2490678774577776936
-    second: TailIdle_110
-  - first:
-      213: 606514295391996313
-    second: TailIdle_111
-  - first:
-      213: -7910285746214352204
-    second: TailIdle_112
-  - first:
-      213: -6776664429859819542
-    second: TailIdle_113
-  - first:
-      213: -3625140023041683248
-    second: TailIdle_114
-  - first:
-      213: 2500136416467789949
-    second: TailIdle_115
-  - first:
-      213: -3372343516651844842
-    second: TailIdle_116
-  - first:
-      213: -580506579134314504
-    second: TailIdle_117
-  - first:
-      213: -3282572434452660798
-    second: TailIdle_118
-  - first:
-      213: 5782575190129651925
-    second: TailIdle_119
-  - first:
-      213: 7418546742521842108
-    second: TailIdle_120
-  - first:
-      213: 6428539501362752254
-    second: TailIdle_121
-  - first:
-      213: 274116865839446845
-    second: TailIdle_122
-  - first:
-      213: -3952149411111630988
-    second: TailIdle_123
-  - first:
-      213: -8049204805029882227
-    second: TailIdle_124
-  - first:
-      213: -4235374479271325585
-    second: TailIdle_125
-  - first:
-      213: -7105252687368535219
-    second: TailIdle_126
-  - first:
-      213: 2726701389372698429
-    second: TailIdle_127
-  - first:
-      213: -7144194663268759386
-    second: TailIdle_128
-  - first:
-      213: -8714432212807195926
-    second: TailIdle_129
-  - first:
-      213: -1139625657176713988
-    second: TailIdle_130
-  - first:
-      213: -9220542199836637428
-    second: TailIdle_131
-  - first:
-      213: -4888508051876702212
-    second: TailIdle_132
-  - first:
-      213: 6202703689109235113
-    second: TailIdle_133
-  - first:
-      213: 8985626894888215773
-    second: TailIdle_134
-  - first:
-      213: 3609142275028858514
-    second: TailIdle_135
-  - first:
-      213: 406414424065387677
-    second: TailIdle_136
-  - first:
-      213: -655269713014765283
-    second: TailIdle_137
-  - first:
-      213: -1825641031400568643
-    second: TailIdle_138
-  - first:
-      213: -8638690276317535580
-    second: TailIdle_139
-  - first:
-      213: 4418537049903696787
-    second: TailIdle_140
-  - first:
-      213: 602249778490496337
-    second: TailIdle_141
-  - first:
-      213: 709924942375195628
-    second: TailIdle_142
-  - first:
-      213: -2176062335501412221
-    second: TailIdle_143
-  - first:
-      213: 3420733064729407278
-    second: TailIdle_144
-  - first:
-      213: -2049700890965529457
-    second: TailIdle_145
-  - first:
-      213: 7453954035808233508
-    second: TailIdle_146
-  - first:
-      213: 5951524587861265998
-    second: TailIdle_147
-  - first:
-      213: -2444455246673059417
-    second: TailIdle_148
-  - first:
-      213: 1065952528178361784
-    second: TailIdle_149
-  - first:
-      213: 8526804499264517438
-    second: TailIdle_150
-  - first:
-      213: -5736502941533994366
-    second: TailIdle_151
-  - first:
-      213: 8489519982903102428
-    second: TailIdle_152
-  - first:
-      213: 3851081029788539203
-    second: TailIdle_153
-  - first:
-      213: -799254613464802869
-    second: TailIdle_154
-  - first:
-      213: -829658375119059669
-    second: TailIdle_155
-  - first:
-      213: 4326717577962648960
-    second: TailIdle_156
-  - first:
-      213: -1577682700027139786
-    second: TailIdle_157
-  - first:
-      213: 3646218874159850411
-    second: TailIdle_158
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -616,10 +343,10 @@ TextureImporter:
       name: TailIdle_0
       rect:
         serializedVersion: 2
-        x: 535
-        y: 1963
-        width: 108
-        height: 85
+        x: 0
+        y: 1634
+        width: 10
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -638,10 +365,10 @@ TextureImporter:
       name: TailIdle_1
       rect:
         serializedVersion: 2
-        x: 694
-        y: 1989
-        width: 84
-        height: 34
+        x: 0
+        y: 1613
+        width: 7
+        height: 22
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -660,10 +387,10 @@ TextureImporter:
       name: TailIdle_2
       rect:
         serializedVersion: 2
-        x: 1086
-        y: 1961
-        width: 102
-        height: 39
+        x: 391
+        y: 1267
+        width: 18
+        height: 15
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -682,10 +409,10 @@ TextureImporter:
       name: TailIdle_3
       rect:
         serializedVersion: 2
-        x: 621
-        y: 1715
-        width: 497
-        height: 247
+        x: 417
+        y: 1260
+        width: 21
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -704,10 +431,10 @@ TextureImporter:
       name: TailIdle_4
       rect:
         serializedVersion: 2
-        x: 1101
-        y: 1955
-        width: 21
-        height: 7
+        x: 551
+        y: 1226
+        width: 101
+        height: 82
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -726,10 +453,10 @@ TextureImporter:
       name: TailIdle_5
       rect:
         serializedVersion: 2
-        x: 1121
-        y: 1958
-        width: 20
-        height: 7
+        x: 1687
+        y: 1282
+        width: 9
+        height: 17
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -748,10 +475,10 @@ TextureImporter:
       name: TailIdle_6
       rect:
         serializedVersion: 2
-        x: 217
-        y: 1890
-        width: 38
-        height: 43
+        x: 1689
+        y: 1265
+        width: 21
+        height: 47
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -770,10 +497,10 @@ TextureImporter:
       name: TailIdle_7
       rect:
         serializedVersion: 2
-        x: 1004
-        y: 1868
-        width: 159
-        height: 53
+        x: 205
+        y: 1247
+        width: 11
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -792,10 +519,10 @@ TextureImporter:
       name: TailIdle_8
       rect:
         serializedVersion: 2
-        x: 166
-        y: 1657
-        width: 468
-        height: 183
+        x: 290
+        y: 1232
+        width: 38
+        height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -814,10 +541,10 @@ TextureImporter:
       name: TailIdle_9
       rect:
         serializedVersion: 2
-        x: 279
-        y: 1800
-        width: 31
-        height: 26
+        x: 162
+        y: 1158
+        width: 52
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -836,10 +563,10 @@ TextureImporter:
       name: TailIdle_10
       rect:
         serializedVersion: 2
-        x: 282
-        y: 1817
-        width: 27
-        height: 16
+        x: 513
+        y: 1198
+        width: 37
+        height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -858,10 +585,10 @@ TextureImporter:
       name: TailIdle_11
       rect:
         serializedVersion: 2
-        x: 1179
-        y: 1707
-        width: 78
-        height: 65
+        x: 1711
+        y: 1196
+        width: 7
+        height: 22
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -880,10 +607,10 @@ TextureImporter:
       name: TailIdle_12
       rect:
         serializedVersion: 2
-        x: 1249
-        y: 1758
-        width: 10
-        height: 9
+        x: 2020
+        y: 1206
+        width: 22
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -902,10 +629,10 @@ TextureImporter:
       name: TailIdle_13
       rect:
         serializedVersion: 2
-        x: 1262
-        y: 1760
-        width: 16
-        height: 13
+        x: 650
+        y: 1040
+        width: 8
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -924,10 +651,10 @@ TextureImporter:
       name: TailIdle_14
       rect:
         serializedVersion: 2
-        x: 1282
-        y: 1763
-        width: 7
-        height: 12
+        x: 660
+        y: 1036
+        width: 13
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -946,10 +673,10 @@ TextureImporter:
       name: TailIdle_15
       rect:
         serializedVersion: 2
-        x: 1283
-        y: 1751
-        width: 10
-        height: 14
+        x: 662
+        y: 1049
+        width: 19
+        height: 27
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -968,10 +695,10 @@ TextureImporter:
       name: TailIdle_16
       rect:
         serializedVersion: 2
-        x: 1290
-        y: 1747
-        width: 47
-        height: 42
+        x: 671
+        y: 1046
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -990,10 +717,10 @@ TextureImporter:
       name: TailIdle_17
       rect:
         serializedVersion: 2
-        x: 1245
-        y: 1732
-        width: 14
-        height: 15
+        x: 1550
+        y: 957
+        width: 32
+        height: 98
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1012,10 +739,10 @@ TextureImporter:
       name: TailIdle_18
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 1746
-        width: 11
-        height: 11
+        x: 636
+        y: 885
+        width: 56
+        height: 151
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1034,10 +761,10 @@ TextureImporter:
       name: TailIdle_19
       rect:
         serializedVersion: 2
-        x: 1249
-        y: 1727
+        x: 653
+        y: 1032
         width: 8
-        height: 6
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1056,10 +783,10 @@ TextureImporter:
       name: TailIdle_20
       rect:
         serializedVersion: 2
-        x: 1256
-        y: 1724
-        width: 31
-        height: 38
+        x: 660
+        y: 1028
+        width: 8
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1078,10 +805,10 @@ TextureImporter:
       name: TailIdle_21
       rect:
         serializedVersion: 2
-        x: 1267
-        y: 1744
-        width: 7
-        height: 7
+        x: 667
+        y: 1030
+        width: 6
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1100,10 +827,10 @@ TextureImporter:
       name: TailIdle_22
       rect:
         serializedVersion: 2
-        x: 1269
-        y: 1739
+        x: 672
+        y: 1033
         width: 8
-        height: 7
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1122,10 +849,10 @@ TextureImporter:
       name: TailIdle_23
       rect:
         serializedVersion: 2
-        x: 753
-        y: 1702
-        width: 15
-        height: 16
+        x: 987
+        y: 1019
+        width: 16
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1144,10 +871,10 @@ TextureImporter:
       name: TailIdle_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1578
-        width: 41
-        height: 116
+        x: 699
+        y: 963
+        width: 19
+        height: 28
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1166,10 +893,10 @@ TextureImporter:
       name: TailIdle_25
       rect:
         serializedVersion: 2
-        x: 378
-        y: 1258
-        width: 394
-        height: 432
+        x: 705
+        y: 989
+        width: 12
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1188,10 +915,10 @@ TextureImporter:
       name: TailIdle_26
       rect:
         serializedVersion: 2
-        x: 946
-        y: 1667
-        width: 38
-        height: 22
+        x: 1672
+        y: 955
+        width: 25
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1210,10 +937,10 @@ TextureImporter:
       name: TailIdle_27
       rect:
         serializedVersion: 2
-        x: 1073
-        y: 1630
-        width: 148
-        height: 53
+        x: 704
+        y: 946
+        width: 12
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1232,10 +959,10 @@ TextureImporter:
       name: TailIdle_28
       rect:
         serializedVersion: 2
-        x: 1160
-        y: 1677
-        width: 8
-        height: 12
+        x: 1735
+        y: 927
+        width: 20
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1254,10 +981,10 @@ TextureImporter:
       name: TailIdle_29
       rect:
         serializedVersion: 2
-        x: 1169
-        y: 1671
-        width: 18
-        height: 14
+        x: 673
+        y: 907
+        width: 12
+        height: 21
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1276,10 +1003,10 @@ TextureImporter:
       name: TailIdle_30
       rect:
         serializedVersion: 2
-        x: 298
-        y: 1566
-        width: 145
-        height: 100
+        x: 1402
+        y: 874
+        width: 47
+        height: 41
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1298,10 +1025,10 @@ TextureImporter:
       name: TailIdle_31
       rect:
         serializedVersion: 2
-        x: 1235
-        y: 1655
-        width: 10
-        height: 10
+        x: 1603
+        y: 879
+        width: 16
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1320,9 +1047,9 @@ TextureImporter:
       name: TailIdle_32
       rect:
         serializedVersion: 2
-        x: 1393
-        y: 1646
-        width: 51
+        x: 1741
+        y: 909
+        width: 12
         height: 20
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -1342,10 +1069,10 @@ TextureImporter:
       name: TailIdle_33
       rect:
         serializedVersion: 2
-        x: 891
-        y: 1613
-        width: 28
-        height: 20
+        x: 1446
+        y: 638
+        width: 103
+        height: 237
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1364,10 +1091,10 @@ TextureImporter:
       name: TailIdle_34
       rect:
         serializedVersion: 2
-        x: 791
-        y: 1411
-        width: 203
-        height: 186
+        x: 1506
+        y: 836
+        width: 49
+        height: 58
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1386,10 +1113,10 @@ TextureImporter:
       name: TailIdle_35
       rect:
         serializedVersion: 2
-        x: 991
-        y: 1594
-        width: 13
-        height: 14
+        x: 1550
+        y: 829
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1408,10 +1135,10 @@ TextureImporter:
       name: TailIdle_36
       rect:
         serializedVersion: 2
-        x: 1354
-        y: 1575
-        width: 62
-        height: 20
+        x: 1549
+        y: 759
+        width: 10
+        height: 19
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1430,10 +1157,10 @@ TextureImporter:
       name: TailIdle_37
       rect:
         serializedVersion: 2
-        x: 276
-        y: 1222
-        width: 162
-        height: 326
+        x: 1554
+        y: 777
+        width: 17
+        height: 22
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1452,10 +1179,10 @@ TextureImporter:
       name: TailIdle_38
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1524
-        width: 57
-        height: 45
+        x: 1431
+        y: 743
+        width: 21
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1474,10 +1201,10 @@ TextureImporter:
       name: TailIdle_39
       rect:
         serializedVersion: 2
-        x: 86
-        y: 1156
-        width: 147
-        height: 187
+        x: 1164
+        y: 518
+        width: 103
+        height: 166
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1496,10 +1223,10 @@ TextureImporter:
       name: TailIdle_40
       rect:
         serializedVersion: 2
-        x: 513
-        y: 1198
-        width: 192
-        height: 183
+        x: 1274
+        y: 568
+        width: 49
+        height: 155
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1518,10 +1245,10 @@ TextureImporter:
       name: TailIdle_41
       rect:
         serializedVersion: 2
-        x: 1687
-        y: 1282
-        width: 9
-        height: 17
+        x: 1403
+        y: 669
+        width: 36
+        height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1540,10 +1267,10 @@ TextureImporter:
       name: TailIdle_42
       rect:
         serializedVersion: 2
-        x: 1689
-        y: 1265
-        width: 21
-        height: 47
+        x: 1575
+        y: 478
+        width: 306
+        height: 198
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1562,10 +1289,10 @@ TextureImporter:
       name: TailIdle_43
       rect:
         serializedVersion: 2
-        x: 1711
-        y: 1196
-        width: 7
-        height: 22
+        x: 628
+        y: 495
+        width: 44
+        height: 99
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1584,10 +1311,10 @@ TextureImporter:
       name: TailIdle_44
       rect:
         serializedVersion: 2
-        x: 2020
-        y: 1206
-        width: 22
-        height: 18
+        x: 1316
+        y: 530
+        width: 79
+        height: 69
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1606,10 +1333,10 @@ TextureImporter:
       name: TailIdle_45
       rect:
         serializedVersion: 2
-        x: 650
-        y: 1040
-        width: 8
-        height: 38
+        x: 1455
+        y: 542
+        width: 79
+        height: 45
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1628,10 +1355,10 @@ TextureImporter:
       name: TailIdle_46
       rect:
         serializedVersion: 2
-        x: 660
-        y: 1036
-        width: 13
-        height: 14
+        x: 1572
+        y: 585
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1650,10 +1377,10 @@ TextureImporter:
       name: TailIdle_47
       rect:
         serializedVersion: 2
-        x: 662
-        y: 1049
-        width: 19
-        height: 27
+        x: 628
+        y: 444
+        width: 44
+        height: 52
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1672,10 +1399,10 @@ TextureImporter:
       name: TailIdle_48
       rect:
         serializedVersion: 2
-        x: 671
-        y: 1046
-        width: 8
-        height: 8
+        x: 639
+        y: 493
+        width: 11
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1694,10 +1421,10 @@ TextureImporter:
       name: TailIdle_49
       rect:
         serializedVersion: 2
-        x: 1550
-        y: 957
-        width: 32
-        height: 98
+        x: 640
+        y: 468
+        width: 8
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1716,10 +1443,10 @@ TextureImporter:
       name: TailIdle_50
       rect:
         serializedVersion: 2
-        x: 636
-        y: 885
-        width: 56
-        height: 151
+        x: 659
+        y: 413
+        width: 26
+        height: 39
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1738,10 +1465,10 @@ TextureImporter:
       name: TailIdle_51
       rect:
         serializedVersion: 2
-        x: 653
-        y: 1032
-        width: 8
-        height: 9
+        x: 687
+        y: 429
+        width: 14
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1760,10 +1487,10 @@ TextureImporter:
       name: TailIdle_52
       rect:
         serializedVersion: 2
-        x: 660
-        y: 1028
-        width: 8
-        height: 10
+        x: 1509
+        y: 342
+        width: 77
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1782,10 +1509,10 @@ TextureImporter:
       name: TailIdle_53
       rect:
         serializedVersion: 2
-        x: 667
-        y: 1030
-        width: 6
-        height: 9
+        x: 1555
+        y: 265
+        width: 74
+        height: 27
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1804,10 +1531,10 @@ TextureImporter:
       name: TailIdle_54
       rect:
         serializedVersion: 2
-        x: 672
-        y: 1033
-        width: 8
-        height: 14
+        x: 1660
+        y: 242
+        width: 29
+        height: 21
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1826,10 +1553,10 @@ TextureImporter:
       name: TailIdle_55
       rect:
         serializedVersion: 2
-        x: 987
-        y: 1019
-        width: 16
-        height: 18
+        x: 1176
+        y: 204
+        width: 13
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1848,10 +1575,10 @@ TextureImporter:
       name: TailIdle_56
       rect:
         serializedVersion: 2
-        x: 699
-        y: 963
-        width: 19
-        height: 28
+        x: 1181
+        y: 214
+        width: 14
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1870,10 +1597,10 @@ TextureImporter:
       name: TailIdle_57
       rect:
         serializedVersion: 2
-        x: 705
-        y: 989
-        width: 12
-        height: 16
+        x: 1184
+        y: 188
+        width: 24
+        height: 34
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1892,10 +1619,10 @@ TextureImporter:
       name: TailIdle_58
       rect:
         serializedVersion: 2
-        x: 1672
-        y: 955
-        width: 25
-        height: 42
+        x: 1487
+        y: 182
+        width: 129
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1914,10 +1641,10 @@ TextureImporter:
       name: TailIdle_59
       rect:
         serializedVersion: 2
-        x: 704
-        y: 946
-        width: 12
-        height: 18
+        x: 1685
+        y: 202
+        width: 48
+        height: 29
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1936,10 +1663,10 @@ TextureImporter:
       name: TailIdle_60
       rect:
         serializedVersion: 2
-        x: 1735
-        y: 927
-        width: 20
-        height: 42
+        x: 1788
+        y: 127
+        width: 70
+        height: 98
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1958,10 +1685,10 @@ TextureImporter:
       name: TailIdle_61
       rect:
         serializedVersion: 2
-        x: 673
-        y: 907
-        width: 12
-        height: 21
+        x: 1201
+        y: 196
+        width: 8
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1980,10 +1707,10 @@ TextureImporter:
       name: TailIdle_62
       rect:
         serializedVersion: 2
-        x: 1402
-        y: 874
-        width: 47
-        height: 41
+        x: 1233
+        y: 193
+        width: 30
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2002,10 +1729,10 @@ TextureImporter:
       name: TailIdle_63
       rect:
         serializedVersion: 2
-        x: 1603
-        y: 879
-        width: 16
-        height: 38
+        x: 1773
+        y: 189
+        width: 11
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2024,10 +1751,10 @@ TextureImporter:
       name: TailIdle_64
       rect:
         serializedVersion: 2
-        x: 1741
-        y: 909
-        width: 12
-        height: 20
+        x: 1774
+        y: 182
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2046,10 +1773,10 @@ TextureImporter:
       name: TailIdle_65
       rect:
         serializedVersion: 2
-        x: 1446
-        y: 638
-        width: 103
-        height: 237
+        x: 1776
+        y: 170
+        width: 16
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2068,10 +1795,10 @@ TextureImporter:
       name: TailIdle_66
       rect:
         serializedVersion: 2
-        x: 1506
-        y: 836
-        width: 49
-        height: 58
+        x: 1666
+        y: 24
+        width: 86
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2090,9 +1817,9 @@ TextureImporter:
       name: TailIdle_67
       rect:
         serializedVersion: 2
-        x: 1550
-        y: 829
-        width: 8
+        x: 1790
+        y: 118
+        width: 11
         height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -2104,2008 +1831,6 @@ TextureImporter:
       bones: []
       spriteID: 36743ec94b5009b60800000000000000
       internalID: 7750701231989016419
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_68
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 759
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c3643f9ce5eef1ae0800000000000000
-      internalID: -1576279253673884100
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_69
-      rect:
-        serializedVersion: 2
-        x: 1554
-        y: 777
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b9f90fcb6a2c33530800000000000000
-      internalID: 3833621729212669851
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_70
-      rect:
-        serializedVersion: 2
-        x: 1431
-        y: 743
-        width: 21
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 801be74a37e2e5180800000000000000
-      internalID: -9124804720790163192
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_71
-      rect:
-        serializedVersion: 2
-        x: 1164
-        y: 518
-        width: 103
-        height: 166
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aec02c5d2220d6e80800000000000000
-      internalID: -8183882599223915286
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_72
-      rect:
-        serializedVersion: 2
-        x: 1274
-        y: 568
-        width: 49
-        height: 155
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31679b2d9aa6d43d0800000000000000
-      internalID: -3220800880882649581
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_73
-      rect:
-        serializedVersion: 2
-        x: 1403
-        y: 669
-        width: 36
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 26695d49c0c210990800000000000000
-      internalID: -7421602278381611422
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_74
-      rect:
-        serializedVersion: 2
-        x: 1575
-        y: 478
-        width: 306
-        height: 198
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1aa6748329b10dcb0800000000000000
-      internalID: -4841339284599903583
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_75
-      rect:
-        serializedVersion: 2
-        x: 628
-        y: 495
-        width: 44
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 500bd97603d2509d0800000000000000
-      internalID: -2808789106675568635
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_76
-      rect:
-        serializedVersion: 2
-        x: 1316
-        y: 530
-        width: 79
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 63051fd2b739b2f10800000000000000
-      internalID: 2246050996435374134
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_77
-      rect:
-        serializedVersion: 2
-        x: 1455
-        y: 542
-        width: 79
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a84102881315b8790800000000000000
-      internalID: -7526833079040600950
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_78
-      rect:
-        serializedVersion: 2
-        x: 1572
-        y: 585
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 62d90f6aaa8c5c700800000000000000
-      internalID: 560074363948277030
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_79
-      rect:
-        serializedVersion: 2
-        x: 628
-        y: 444
-        width: 44
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e678000f9b671ccd0800000000000000
-      internalID: -2539618173892655250
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_80
-      rect:
-        serializedVersion: 2
-        x: 639
-        y: 493
-        width: 11
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd5a322aa8872e550800000000000000
-      internalID: 6188641374781547996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_81
-      rect:
-        serializedVersion: 2
-        x: 640
-        y: 468
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f95427b044ef467d0800000000000000
-      internalID: -2925934289680710241
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_82
-      rect:
-        serializedVersion: 2
-        x: 659
-        y: 413
-        width: 26
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9ddb1970a47fe29f0800000000000000
-      internalID: -491183412010172967
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_83
-      rect:
-        serializedVersion: 2
-        x: 687
-        y: 429
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b6c87a6a4ef6c9220800000000000000
-      internalID: 2493991321495637099
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_84
-      rect:
-        serializedVersion: 2
-        x: 1509
-        y: 342
-        width: 77
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8aa04987cc9622e0800000000000000
-      internalID: -2150859391207691636
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_85
-      rect:
-        serializedVersion: 2
-        x: 1555
-        y: 265
-        width: 74
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c0bea6f784e15e890800000000000000
-      internalID: -7429498713553573108
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_86
-      rect:
-        serializedVersion: 2
-        x: 1121
-        y: 29
-        width: 212
-        height: 217
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: daad65f6d1fa96580800000000000000
-      internalID: -8833336653153641811
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_87
-      rect:
-        serializedVersion: 2
-        x: 1660
-        y: 242
-        width: 29
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0a28cac47d58ad6c0800000000000000
-      internalID: -4117831749526060384
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_88
-      rect:
-        serializedVersion: 2
-        x: 1404
-        y: 169
-        width: 228
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 30d56e7b5bf527520800000000000000
-      internalID: 2698324360827395331
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_89
-      rect:
-        serializedVersion: 2
-        x: 1685
-        y: 202
-        width: 48
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 45fd4a44aae53f0d0800000000000000
-      internalID: -3390262009090744492
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_90
-      rect:
-        serializedVersion: 2
-        x: 1773
-        y: 189
-        width: 11
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 020d348b71d28a7e0800000000000000
-      internalID: -1754102474961858528
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_91
-      rect:
-        serializedVersion: 2
-        x: 1801
-        y: 159
-        width: 57
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 993d1c618ef570980800000000000000
-      internalID: -8572777915257597031
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_92
-      rect:
-        serializedVersion: 2
-        x: 1631
-        y: 185
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4386cd1ac7c8c6a40800000000000000
-      internalID: 5362815723210827828
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_93
-      rect:
-        serializedVersion: 2
-        x: 1634
-        y: 153
-        width: 51
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5bb8254d08f66b60800000000000000
-      internalID: 7739145745561336668
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_94
-      rect:
-        serializedVersion: 2
-        x: 1774
-        y: 182
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e8ba505dc4d1e66a0800000000000000
-      internalID: -6454189000146703474
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_95
-      rect:
-        serializedVersion: 2
-        x: 1776
-        y: 137
-        width: 25
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 52b1ec2eb50b86ed0800000000000000
-      internalID: -2420490891017970907
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_96
-      rect:
-        serializedVersion: 2
-        x: 1130
-        y: 153
-        width: 8
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8616516104286e1e0800000000000000
-      internalID: -2168902958772297368
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_97
-      rect:
-        serializedVersion: 2
-        x: 1659
-        y: 129
-        width: 15
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ef7ec1207a7213a20800000000000000
-      internalID: 3040254821700265982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_98
-      rect:
-        serializedVersion: 2
-        x: 1663
-        y: 153
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5dc8ec4f97daf62c0800000000000000
-      internalID: -4436136368626823979
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_99
-      rect:
-        serializedVersion: 2
-        x: 1667
-        y: 151
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 61bc2ae6e2c0628f0800000000000000
-      internalID: -565751309624227050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_100
-      rect:
-        serializedVersion: 2
-        x: 1673
-        y: 143
-        width: 16
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e63e8c1379441660800000000000000
-      internalID: 7355584850152011490
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_101
-      rect:
-        serializedVersion: 2
-        x: 1801
-        y: 126
-        width: 20
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 03e2a8c97ba6c3e90800000000000000
-      internalID: -7044638380276437456
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_102
-      rect:
-        serializedVersion: 2
-        x: 1114
-        y: 126
-        width: 11
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a07d99d44aed9eca0800000000000000
-      internalID: -5987009432354433270
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_103
-      rect:
-        serializedVersion: 2
-        x: 1124
-        y: 129
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc26e7ba2b8617a00800000000000000
-      internalID: 752497729338237643
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_104
-      rect:
-        serializedVersion: 2
-        x: 1609
-        y: 5
-        width: 89
-        height: 141
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e69df65dd21e30d20800000000000000
-      internalID: 3243683743607544174
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_105
-      rect:
-        serializedVersion: 2
-        x: 1667
-        y: 100
-        width: 33
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 138028d946b7e3e10800000000000000
-      internalID: 2179314941763389489
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_106
-      rect:
-        serializedVersion: 2
-        x: 1670
-        y: 109
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05ac833a3946dbe80800000000000000
-      internalID: -8161256364464092592
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_107
-      rect:
-        serializedVersion: 2
-        x: 1709
-        y: 110
-        width: 19
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 73b475b8e6e1c1280800000000000000
-      internalID: -9071342089298031817
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_108
-      rect:
-        serializedVersion: 2
-        x: 1735
-        y: 88
-        width: 48
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 63514433d4a875440800000000000000
-      internalID: 4924556781730141494
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_109
-      rect:
-        serializedVersion: 2
-        x: 1736
-        y: 117
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a62c4c10b061ea10800000000000000
-      internalID: 1936935624251287209
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_110
-      rect:
-        serializedVersion: 2
-        x: 1741
-        y: 115
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d6bfa7c9d45f6dd0800000000000000
-      internalID: -2490678774577776936
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_111
-      rect:
-        serializedVersion: 2
-        x: 1777
-        y: 117
-        width: 20
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9994908c985ca6800800000000000000
-      internalID: 606514295391996313
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_112
-      rect:
-        serializedVersion: 2
-        x: 1789
-        y: 118
-        width: 15
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4bace093605093290800000000000000
-      internalID: -7910285746214352204
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_113
-      rect:
-        serializedVersion: 2
-        x: 1790
-        y: 106
-        width: 6
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aef2e28fa9374f1a0800000000000000
-      internalID: -6776664429859819542
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_114
-      rect:
-        serializedVersion: 2
-        x: 1667
-        y: 96
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d09c891b5ae0bdc0800000000000000
-      internalID: -3625140023041683248
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_115
-      rect:
-        serializedVersion: 2
-        x: 1670
-        y: 88
-        width: 16
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d78a49113d442b220800000000000000
-      internalID: 2500136416467789949
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_116
-      rect:
-        serializedVersion: 2
-        x: 1684
-        y: 95
-        width: 8
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 61b006560770331d0800000000000000
-      internalID: -3372343516651844842
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_117
-      rect:
-        serializedVersion: 2
-        x: 1690
-        y: 82
-        width: 17
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f70ce88750a1f7f0800000000000000
-      internalID: -580506579134314504
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_118
-      rect:
-        serializedVersion: 2
-        x: 1691
-        y: 99
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2cdb5fe33c5f172d0800000000000000
-      internalID: -3282572434452660798
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_119
-      rect:
-        serializedVersion: 2
-        x: 1708
-        y: 84
-        width: 22
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5d03aae7f75df3050800000000000000
-      internalID: 5782575190129651925
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_120
-      rect:
-        serializedVersion: 2
-        x: 1743
-        y: 93
-        width: 10
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb945a905f8f3f660800000000000000
-      internalID: 7418546742521842108
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_121
-      rect:
-        serializedVersion: 2
-        x: 1330
-        y: 66
-        width: 22
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: efa2b4bdd92c63950800000000000000
-      internalID: 6428539501362752254
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_122
-      rect:
-        serializedVersion: 2
-        x: 1669
-        y: 79
-        width: 21
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d3bbd4f46dbddc300800000000000000
-      internalID: 274116865839446845
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_123
-      rect:
-        serializedVersion: 2
-        x: 1685
-        y: 89
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4770c6bcc052729c0800000000000000
-      internalID: -3952149411111630988
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_124
-      rect:
-        serializedVersion: 2
-        x: 1737
-        y: 69
-        width: 27
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d8693d750ea7b4090800000000000000
-      internalID: -8049204805029882227
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_125
-      rect:
-        serializedVersion: 2
-        x: 1688
-        y: 79
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f601740e95de835c0800000000000000
-      internalID: -4235374479271325585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_126
-      rect:
-        serializedVersion: 2
-        x: 1700
-        y: 77
-        width: 10
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d43420a7352156d90800000000000000
-      internalID: -7105252687368535219
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_127
-      rect:
-        serializedVersion: 2
-        x: 1708
-        y: 82
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d3faf1a877037d520800000000000000
-      internalID: 2726701389372698429
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_128
-      rect:
-        serializedVersion: 2
-        x: 1708
-        y: 72
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6a8cf992ec8badc90800000000000000
-      internalID: -7144194663268759386
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_129
-      rect:
-        serializedVersion: 2
-        x: 1723
-        y: 74
-        width: 14
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae2e760d21e101780800000000000000
-      internalID: -8714432212807195926
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_130
-      rect:
-        serializedVersion: 2
-        x: 1309
-        y: 17
-        width: 32
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf49f07b08c3f20f0800000000000000
-      internalID: -1139625657176713988
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_131
-      rect:
-        serializedVersion: 2
-        x: 1335
-        y: 59
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c070d36c8bd0a0080800000000000000
-      internalID: -9220542199836637428
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_132
-      rect:
-        serializedVersion: 2
-        x: 1339
-        y: 23
-        width: 36
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf79046c3d7882cb0800000000000000
-      internalID: -4888508051876702212
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_133
-      rect:
-        serializedVersion: 2
-        x: 1651
-        y: 56
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a56c54542e641650800000000000000
-      internalID: 6202703689109235113
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_134
-      rect:
-        serializedVersion: 2
-        x: 1664
-        y: 54
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dd422029d0c53bc70800000000000000
-      internalID: 8985626894888215773
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_135
-      rect:
-        serializedVersion: 2
-        x: 1667
-        y: 64
-        width: 16
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 296b0fee6cf361230800000000000000
-      internalID: 3609142275028858514
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_136
-      rect:
-        serializedVersion: 2
-        x: 1675
-        y: 50
-        width: 14
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d9c2302f3cfd3a500800000000000000
-      internalID: 406414424065387677
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_137
-      rect:
-        serializedVersion: 2
-        x: 1688
-        y: 64
-        width: 9
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d19cea3faa308e6f0800000000000000
-      internalID: -655269713014765283
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_138
-      rect:
-        serializedVersion: 2
-        x: 1690
-        y: 60
-        width: 14
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: db8cdf397250aa6e0800000000000000
-      internalID: -1825641031400568643
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_139
-      rect:
-        serializedVersion: 2
-        x: 1697
-        y: 67
-        width: 11
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a2e873a6f43d1880800000000000000
-      internalID: -8638690276317535580
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_140
-      rect:
-        serializedVersion: 2
-        x: 1703
-        y: 50
-        width: 15
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 39b8966590cc15d30800000000000000
-      internalID: 4418537049903696787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_141
-      rect:
-        serializedVersion: 2
-        x: 1712
-        y: 65
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 155dbf09bfe9b5800800000000000000
-      internalID: 602249778490496337
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_142
-      rect:
-        serializedVersion: 2
-        x: 1730
-        y: 60
-        width: 11
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce3967749f82ad900800000000000000
-      internalID: 709924942375195628
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_143
-      rect:
-        serializedVersion: 2
-        x: 1280
-        y: 49
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 388d45bc5d21dc1e0800000000000000
-      internalID: -2176062335501412221
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_144
-      rect:
-        serializedVersion: 2
-        x: 1328
-        y: 51
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e2f21aa3992e87f20800000000000000
-      internalID: 3420733064729407278
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_145
-      rect:
-        serializedVersion: 2
-        x: 1710
-        y: 50
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f8ca23246effd83e0800000000000000
-      internalID: -2049700890965529457
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_146
-      rect:
-        serializedVersion: 2
-        x: 1718
-        y: 53
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 428607ce3b3c17760800000000000000
-      internalID: 7453954035808233508
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_147
-      rect:
-        serializedVersion: 2
-        x: 1292
-        y: 38
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4e49738410189250800000000000000
-      internalID: 5951524587861265998
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_148
-      rect:
-        serializedVersion: 2
-        x: 1643
-        y: 38
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7a166b887ec831ed0800000000000000
-      internalID: -2444455246673059417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_149
-      rect:
-        serializedVersion: 2
-        x: 1659
-        y: 29
-        width: 22
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8b5308d3d260bce00800000000000000
-      internalID: 1065952528178361784
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_150
-      rect:
-        serializedVersion: 2
-        x: 1676
-        y: 44
-        width: 11
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e353ddfd38b455670800000000000000
-      internalID: 8526804499264517438
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_151
-      rect:
-        serializedVersion: 2
-        x: 1687
-        y: 38
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28202ecc7f8d360b0800000000000000
-      internalID: -5736502941533994366
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_152
-      rect:
-        serializedVersion: 2
-        x: 1707
-        y: 33
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cdb058ee175d0d570800000000000000
-      internalID: 8489519982903102428
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_153
-      rect:
-        serializedVersion: 2
-        x: 1374
-        y: 30
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3499acdeac9c17530800000000000000
-      internalID: 3851081029788539203
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_154
-      rect:
-        serializedVersion: 2
-        x: 1490
-        y: 1
-        width: 120
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc99657e92a78e4f0800000000000000
-      internalID: -799254613464802869
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_155
-      rect:
-        serializedVersion: 2
-        x: 1625
-        y: 23
-        width: 11
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b25c9128a167c74f0800000000000000
-      internalID: -829658375119059669
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_156
-      rect:
-        serializedVersion: 2
-        x: 1643
-        y: 24
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 085f6e596b69b0c30800000000000000
-      internalID: 4326717577962648960
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_157
-      rect:
-        serializedVersion: 2
-        x: 1651
-        y: 25
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6396a9871f1fa1ae0800000000000000
-      internalID: -1577682700027139786
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: TailIdle_158
-      rect:
-        serializedVersion: 2
-        x: 1601
-        y: 7
-        width: 10
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba36f9f5fb8f99230800000000000000
-      internalID: 3646218874159850411
       vertices: []
       indices: 
       edges: []
@@ -4127,70 +1852,11 @@ TextureImporter:
       TailIdle_0: 5491202447841268258
       TailIdle_1: -5259537159240973965
       TailIdle_10: 8484986538956150613
-      TailIdle_100: 7355584850152011490
-      TailIdle_101: -7044638380276437456
-      TailIdle_102: -5987009432354433270
-      TailIdle_103: 752497729338237643
-      TailIdle_104: 3243683743607544174
-      TailIdle_105: 2179314941763389489
-      TailIdle_106: -8161256364464092592
-      TailIdle_107: -9071342089298031817
-      TailIdle_108: 4924556781730141494
-      TailIdle_109: 1936935624251287209
       TailIdle_11: 8881036741299163590
-      TailIdle_110: -2490678774577776936
-      TailIdle_111: 606514295391996313
-      TailIdle_112: -7910285746214352204
-      TailIdle_113: -6776664429859819542
-      TailIdle_114: -3625140023041683248
-      TailIdle_115: 2500136416467789949
-      TailIdle_116: -3372343516651844842
-      TailIdle_117: -580506579134314504
-      TailIdle_118: -3282572434452660798
-      TailIdle_119: 5782575190129651925
       TailIdle_12: 5188508277087931757
-      TailIdle_120: 7418546742521842108
-      TailIdle_121: 6428539501362752254
-      TailIdle_122: 274116865839446845
-      TailIdle_123: -3952149411111630988
-      TailIdle_124: -8049204805029882227
-      TailIdle_125: -4235374479271325585
-      TailIdle_126: -7105252687368535219
-      TailIdle_127: 2726701389372698429
-      TailIdle_128: -7144194663268759386
-      TailIdle_129: -8714432212807195926
       TailIdle_13: -3395284512453693712
-      TailIdle_130: -1139625657176713988
-      TailIdle_131: -9220542199836637428
-      TailIdle_132: -4888508051876702212
-      TailIdle_133: 6202703689109235113
-      TailIdle_134: 8985626894888215773
-      TailIdle_135: 3609142275028858514
-      TailIdle_136: 406414424065387677
-      TailIdle_137: -655269713014765283
-      TailIdle_138: -1825641031400568643
-      TailIdle_139: -8638690276317535580
       TailIdle_14: -3705672551034936042
-      TailIdle_140: 4418537049903696787
-      TailIdle_141: 602249778490496337
-      TailIdle_142: 709924942375195628
-      TailIdle_143: -2176062335501412221
-      TailIdle_144: 3420733064729407278
-      TailIdle_145: -2049700890965529457
-      TailIdle_146: 7453954035808233508
-      TailIdle_147: 5951524587861265998
-      TailIdle_148: -2444455246673059417
-      TailIdle_149: 1065952528178361784
       TailIdle_15: 318969283353473309
-      TailIdle_150: 8526804499264517438
-      TailIdle_151: -5736502941533994366
-      TailIdle_152: 8489519982903102428
-      TailIdle_153: 3851081029788539203
-      TailIdle_154: -799254613464802869
-      TailIdle_155: -829658375119059669
-      TailIdle_156: 4326717577962648960
-      TailIdle_157: -1577682700027139786
-      TailIdle_158: 3646218874159850411
       TailIdle_16: -3131730262470892640
       TailIdle_17: -8640485506758264612
       TailIdle_18: -1970117848004167396
@@ -4248,41 +1914,9 @@ TextureImporter:
       TailIdle_65: 4871228086996070530
       TailIdle_66: 4484038095014552998
       TailIdle_67: 7750701231989016419
-      TailIdle_68: -1576279253673884100
-      TailIdle_69: 3833621729212669851
       TailIdle_7: -5494759939568110118
-      TailIdle_70: -9124804720790163192
-      TailIdle_71: -8183882599223915286
-      TailIdle_72: -3220800880882649581
-      TailIdle_73: -7421602278381611422
-      TailIdle_74: -4841339284599903583
-      TailIdle_75: -2808789106675568635
-      TailIdle_76: 2246050996435374134
-      TailIdle_77: -7526833079040600950
-      TailIdle_78: 560074363948277030
-      TailIdle_79: -2539618173892655250
       TailIdle_8: -6513732713579846893
-      TailIdle_80: 6188641374781547996
-      TailIdle_81: -2925934289680710241
-      TailIdle_82: -491183412010172967
-      TailIdle_83: 2493991321495637099
-      TailIdle_84: -2150859391207691636
-      TailIdle_85: -7429498713553573108
-      TailIdle_86: -8833336653153641811
-      TailIdle_87: -4117831749526060384
-      TailIdle_88: 2698324360827395331
-      TailIdle_89: -3390262009090744492
       TailIdle_9: 5676705448404288466
-      TailIdle_90: -1754102474961858528
-      TailIdle_91: -8572777915257597031
-      TailIdle_92: 5362815723210827828
-      TailIdle_93: 7739145745561336668
-      TailIdle_94: -6454189000146703474
-      TailIdle_95: -2420490891017970907
-      TailIdle_96: -2168902958772297368
-      TailIdle_97: 3040254821700265982
-      TailIdle_98: -4436136368626823979
-      TailIdle_99: -565751309624227050
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

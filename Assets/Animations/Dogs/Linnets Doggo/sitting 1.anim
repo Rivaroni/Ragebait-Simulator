@@ -303,7 +303,7 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 21300000, guid: 8a4f5357d67a949c69bda3db70f0117c, type: 3}
+      value: {fileID: 21300000, guid: 93cef4df5d6fb45fe9b05705aa5704e5, type: 3}
     attribute: m_Sprite
     path: Body
     classID: 212
@@ -393,7 +393,7 @@ AnimationClip:
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
     - {fileID: 21300000, guid: ab6076fe0c91d48c7987e7b3390a7634, type: 3}
-    - {fileID: 21300000, guid: 8a4f5357d67a949c69bda3db70f0117c, type: 3}
+    - {fileID: 21300000, guid: 93cef4df5d6fb45fe9b05705aa5704e5, type: 3}
     - {fileID: 21300000, guid: bee20f0e941de408791788700c3beb4f, type: 3}
     - {fileID: 21300000, guid: bee20f0e941de408791788700c3beb4f, type: 3}
     - {fileID: 21300000, guid: bee20f0e941de408791788700c3beb4f, type: 3}

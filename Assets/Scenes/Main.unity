@@ -846,7 +846,6 @@ GameObject:
   - component: {fileID: 321198201}
   - component: {fileID: 321198203}
   - component: {fileID: 321198205}
-  - component: {fileID: 321198204}
   - component: {fileID: 321198206}
   m_Layer: 0
   m_Name: Hand
@@ -904,12 +903,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: dffe60fd2d9de43328f79cd710096192, type: 3}
+  m_Sprite: {fileID: 4974382331528349050, guid: fd5080346380b4a32aa76b304af9811d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 10, y: 10}
+  m_Size: {x: 1.728282, y: 3.232}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -922,13 +921,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 321198200}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.3420201, y: 0, z: 0, w: 0.9396927}
-  m_LocalPosition: {x: -0.07, y: -3.98, z: 1.98}
-  m_LocalScale: {x: 0.5672157, y: 0.5672157, z: 0.5672157}
+  m_LocalRotation: {x: 0.36793643, y: -0, z: -0, w: 0.929851}
+  m_LocalPosition: {x: 0.1, y: -3.34, z: 4.61}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 40, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 43.177, y: 0, z: 0}
 --- !u!114 &321198203
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -941,15 +940,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 588fa4e64a5ef4c0f8c325f89feea605, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HandTap
-  openHand: {fileID: 21300000, guid: dffe60fd2d9de43328f79cd710096192, type: 3}
-  closedHand: {fileID: 21300000, guid: eceb8a27b4a4e488d81bf01c22dfb95a, type: 3}
+  openHand: {fileID: 4974382331528349050, guid: fd5080346380b4a32aa76b304af9811d, type: 3}
+  closedHand: {fileID: 4974382331528349050, guid: fd5080346380b4a32aa76b304af9811d, type: 3}
   handRenderer: {fileID: 321198201}
   treat: {fileID: 1562561091}
   treatPop: {fileID: 0}
   dog: {fileID: 350106356}
   flasher: {fileID: 321198205}
   juice: {fileID: 0}
-  popups: {fileID: 321198204}
+  popups: {fileID: 0}
   worldPopup: {fileID: 1358974445}
   reopenDelay: 0.45
   quickReopenDelay: 0.12
@@ -994,24 +993,6 @@ MonoBehaviour:
     amplitude: 0.2
     frequency: 26
     axisBias: {x: 1, y: 0.25, z: 0}
---- !u!114 &321198204
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 321198200}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5bccc0908126f491780e53818bc81678, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PopupSpawner
-  popupPrefab: {fileID: 1463764858091137754, guid: 1fa8c41e4d503498f90cade49cfdf152, type: 3}
-  spawnPoint: {fileID: 321198202}
-  popupParent: {fileID: 1153466300}
-  popupOffset: {x: 1.35, y: 1.85, z: 0}
-  usePooling: 1
-  prewarmCount: 8
 --- !u!114 &321198205
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2711,7 +2692,7 @@ MonoBehaviour:
   - {fileID: 1021575086}
   - {fileID: 1300681497}
   fullHeart: {fileID: 21300000, guid: f3bb87553d9cf4ca78ed17d03efe43bf, type: 3}
-  emptyHeart: {fileID: 21300000, guid: 707035abd76934ac9b641b6d3f4326fa, type: 3}
+  emptyHeart: {fileID: 21300000, guid: c598edba9eff841ad8df25bc70db02bd, type: 3}
   punchStrength: {x: 0.4, y: 0.4, z: 0}
   punchDuration: 0.28
   shakeStrength: {x: 8, y: 4, z: 0}
@@ -4673,7 +4654,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8a4f5357d67a949c69bda3db70f0117c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 93cef4df5d6fb45fe9b05705aa5704e5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6169,7 +6150,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ab6076fe0c91d48c7987e7b3390a7634, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6322,10 +6303,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 6
+  m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c775aee9bc3564a85a90fccf3807efdc, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 21300000, guid: ca55e47b05a6d43648f026beea7e2c26, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.95686275}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -6342,13 +6323,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1562561091}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.33165672, y: -0.083555676, z: 0.22956738, w: 0.9112196}
-  m_LocalPosition: {x: 0.02, y: -3.01, z: 1.84}
-  m_LocalScale: {x: 0.36454466, y: 0.36454466, z: 0.36454466}
+  m_LocalRotation: {x: 0.19905145, y: -0.06004817, z: 0.2825045, w: 0.9364635}
+  m_LocalPosition: {x: 0.01, y: -3.26, z: 1.65}
+  m_LocalScale: {x: 0.032354224, y: 0.032354224, z: 0.032354224}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 40, y: 0, z: 28.281}
+  m_LocalEulerAnglesHint: {x: 24, y: 0, z: 33.574}
 --- !u!114 &1562561094
 MonoBehaviour:
   m_ObjectHideFlags: 0
